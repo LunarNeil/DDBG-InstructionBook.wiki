@@ -42,17 +42,21 @@ _Post-Postscript:_
 
 Representatives are also instructed to disregard entirely unsubstantiated reports that the Doom of the Smoking Maw still lurks under the mountain.  Such fanciful superstitions do not meet with Council approval. 
 
-# Setting Up
+# First Time Setup
 Before getting the Expedition underway, The Council of Thanes demands you follow these protocols, in this order, to ensure a successful beginning to their grand endeavor.  Generously included is a reference diagram to illustrate an example of proper setup of Council property.
-* Choose an appropriate playing surface, such as a large table.
-* Sort the Components according to type as shown in the Component Manifest.  Players may want to shuffle each card deck as well.
-* Place the Town Tiles in the center of the playing surface.  Make sure the Town side is facing Town side up.  New players should arrange the Town Tiles in the recommended layout shown on the reference diagram.
-* Determine the player turn order.  New players should take turns in clockwise order starting with the most experienced tabletop game player.
-* Every player in order selects one Guild to control and takes possession of the appropriate Guild Registration reference card.  Turn this card with "Contract and Liabilities" face up.  This side contains a Crew Manifest which specifies which Dwarves, Resources and Guild Assets the player should take into their hand now.
-* When every player has chosen a Guild please remove and safely store all remaining Guild Components.
-* Every player in order places the Dwarves and Resources as specified by the Crew Manifest.
-* Every player in order receives Coins equal to the Funding shown in the Crew Manifest.
-* Play Begins.  The Mountain Events phase is skipped this Round and play begins in the Work Hours phase.
+
+1. Determine Turn Order.
+1. Every Player chooses one Guild to represent and takes the appropriate Guild Registration Card.
+1. Gather the assets listed on the Crew Manifest and place	them in a pile near where you are seated.	
+1. Place the Town Tiles as shown at one end of the table.
+1. Stack the Tunnel Tiles according to value and place them adjacent to the town as shown.
+1. Every Player places their assets on the Town as listed on their Guild Registration Reference Card.
+1. Place the Monster Map at one end of the table and create a pile of monsters near to it.
+1. Add the Doom to the Doom track.  The starting space for the Doom should have a number that matches the number of Players in the game.
+1. All unclaimed assets constitute the bank of available money, resources, gems and such.
+1. Shuffle the deck of Item Cards.
+1. Shuffle the deck of Event Cards.
+1. Play Begins directly in the Work Hours action phase.
 
 # Summary of Play
 The Game of Delve Deeper takes place over many Rounds of daily activity, called Workdays.  Workdays are divided into three phases performed in the following rotation:
