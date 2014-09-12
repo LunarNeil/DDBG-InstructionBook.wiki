@@ -1,5 +1,8 @@
 The Instruction Booklet page is as close an approximation as we can get to the final state of the instructions that will ship with the game.  Rules should precise, simple, and concise.  There should be as few of them as possible.  They should also be fun.
 
+## > Component List
+_Here would be a picture of all the game contents, with labels to identify the components._
+
 # Delve Deeper! _The Board Game_
 * Social Strategy Game for 3-5 with expansions for up to 7 players
 * Playing time: 45 to 60 minutes
@@ -38,9 +41,6 @@ The King has assured the Council that His Majesty would not implore Guild Repres
 _Post-Postscript:_
 
 Representatives are also instructed to disregard entirely unsubstantiated reports that the Doom of the Smoking Maw still lurks under the mountain.  Such fanciful superstitions do not meet with Council approval. 
-
-## > Component List
-_Here would be a picture of all the game contents, with labels to identify the components._
 
 # Setting Up
 Before getting the Expedition underway, The Council of Thanes demands you follow these protocols, in this order, to ensure a successful beginning to their grand endeavor.  Generously included is a reference diagram to illustrate an example of proper setup of Council property.
