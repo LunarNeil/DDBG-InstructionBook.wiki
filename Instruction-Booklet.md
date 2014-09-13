@@ -39,19 +39,11 @@ Before getting the Expedition underway, The Council of Thanes demands you follow
 1. Play Begins directly in the Work Hours action phase.
 
 # Summary of Play
-The Game of Delve Deeper takes place over many Rounds of daily activity, called Workdays.  Workdays are divided into three phases performed in the following rotation:
+Workdays are divided into three phases phases performed in the following order:
 
 1. **Events** (_skipped on Round 1_)
 1. **Work**
 1. **Tally**
-
-The Mountain Events phase is an upkeep phase where a new Event card is drawn, Monsters take an action, and any new Supplies or Dwarves arrive.
-
-The Work Hours phase is the primary player action phase, and the only phase where the players take Turns in order.  During this phase the players will move Dwarves to tasks or place them in Jobs, Trade or Buy items and resources, or cause Mishaps to occur during the turn of a rival Guild.
-
-The Production Tally phase is a scoring phase where players are rewarded for the works completed, and are given an opportunity to hire new Dwarves, issue Work Orders to other Guilds, or bring Guild disputes before the Tribunal for arbitration.
-
-When the Tally phase ends a new Workday begins and the Round starts over with a new Mountain Events phase.  Play continues in this manner until one player wins or all players lose.
 
 # Walkthrough of a Workday
 Learning all the Rules to Delve Deeper is done best by playing out a Workday with all the bells and whistles.  Game Owners are encouraged to follow the the Walkthrough as practice before playing with friends for the first time, and new players can use this as a step by step guide to learning the rules as you play.
