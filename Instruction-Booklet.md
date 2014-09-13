@@ -1,12 +1,12 @@
 The Instruction Booklet page is as close an approximation as we can get to the final state of the instructions that will ship with the game.  Rules should precise, simple, and concise.  There should be as few of them as possible.  They should also be fun.
 
-## > Component List
-_Here would be a picture of all the game contents, with labels to identify the components._
-
 # Delve Deeper! _The Board Game_
 * Social Strategy Game for 3-5 with expansions for up to 7 players
 * Playing time: 45 to 60 minutes
 * Designed by Lunar Giant Studios, based on the Delve Deeper series
+
+## > Component List
+_Here would be a picture of all the game contents, with labels to identify the components._
 
 ## > Once Upon A Time...
 The Mountain of the Smoking Maw was a mighty stronghold of the Dwarven Kingdom. The gate was broad and thick, the city rich and prosperous, and the mines below overflowing with magic Gems of a rare and wondrous kind. The people were happy and the kindness of the mountain was such that the Dwarves praised it above all others, and worked great magics into the stone with hammer and song.
