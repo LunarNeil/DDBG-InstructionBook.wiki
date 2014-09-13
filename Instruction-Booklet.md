@@ -8,39 +8,19 @@ _Here would be a picture of all the game contents, with labels to identify the c
 * Playing time: 45 to 60 minutes
 * Designed by Lunar Giant Studios, based on the Delve Deeper series
 
-## > Once Upon A Time...
-The Mountain of the Smoking Maw was once a mighty stronghold of the Dwarven Kingdom.  The walls were high and strong, the city rich and prosperous, and deep below the mines overflowed magic Gems of a rare and treasured kind.  The kindness of the mountain was such that the Dwarves praised it above all others, and worked great magics into the stone with their songs and shared labor.
+Once Upon A Time...
+The Mountain of the Smoking Maw was a mighty stronghold of the Dwarven Kingdom. The gate was broad and thick, the city rich and prosperous, and the mines below overflowing with magic Gems of a rare and wondrous kind. The people were happy and the kindness of the mountain was such that the Dwarves praised it above all others, and worked great magics into the stone with hammer and song.
 
-Then one day a black shadow spread across the Mountainside and the Dwarves were struck by the Dragon Curse.  Greed and mistrust grew between the folk of the Smoking Maw, dark cracks forming in the body of the mountain, and deep rumblings could be felt in the stone.  The mountain grew sick with foul creatures as the Dwarves fought for Gems and glory and forgot the songs they sung.
+Then one day a dark shadow spread across the mountainside and the Dwarves were struck by the Dragon Curse. Greed grew in the hearts of the mountain folk and cruelty replaced their happiness. Long did they live in the dark shadow, growing more miserly and miserably with every day, until at last the Doom came... and all was smoke, and fire, and silence...
 
-Then the Doom came and all was blackness and the mountain was silent once more.
+The Delve Deeper Boardgame recounts retaking of the Mountain of the Smoking Maw centuries later by a grand expedition organized by the Council of Thanes.
 
-## > Game Objective
-By: Office of the Council Scrivener
+Players are dwarves, representatives of the several Guilds commissioned by the Council to rebuild the great Mountain Hold and recover the vast treasures lost within.  This mission is intended to be one of caution and cooperation: to improve conditions in the mine and satisfy the demands of the Council without waking the monsters that sleep in dark places below. 
 
-Congratulations, Volunteer!
+With the limited resources provided by the Council such balance can only be achieved through each Guild's selfless commitment to make the mountain an obedient and productive colony.  If not, then reckless exploitation of the mountain will ultimately awaken the Doom once more.
 
-By order of the Council of Thanes, a Grand Expedition to the Mountain of the Smoking Maw shall set forth to reopen the rich Gem mines and recover the vast treasures that have been lost within.  You shall have the great honor of volunteering for this expedition as a Guild Representative and selflessly assisting in this most perilous and profitable adventure!
-
-Every Guild has a special talent to assist the Expedition, and the Representatives will need to work together to ensure the safety of the mine.  Dangers do abound however, and working too quickly will awaken creatures that lurk in dark places, even if it would allow for great treasure and huge caches of Gems to be uncovered.  It is imperative that immense possibility of personal gain be pushed aside and allow only a selfless duty to the Expedition and the Council guide your actions.
-
-The Council of Thanes assures every Guild Representative that the Expedition Overseers will frown upon any subversive tactics, and has granted Council approval for a Tribunal to arbitrate any unlikely disputes between Expedition members.
-
-Do your duty and the Council of Thanes shall reward you for your sacrifices!  Probably!
-
-With warmest regards,
-
-* **Thane Corwarth by Order of the Council of Thanes**
-
-_Postscript:_
-
-Representatives are instructed to disregard the admittedly well-documented rumors about, and Royal Letters to the effect of, a deal whereby His Royal Majesty King Alberon will grant the title of Thane and subsequent Lordship of the Smoking Maw Mountain to any one Representative in exchange for an illicit tribute of Gems equal to half the Council quota.
-
-The King has assured the Council that His Majesty would not implore Guild Representatives to conspire against the Council, sabotage production, falsify expenses, cheat, threaten, bribe or generally operate in complete self-interest despite a facade of complete innocence.
-
-_Post-Postscript:_
-
-Representatives are also instructed to disregard entirely unsubstantiated reports that the Doom of the Smoking Maw still lurks under the mountain.  Such fanciful superstitions do not meet with Council approval. 
+To complicate matters, the King has offered the representatives a better deal: deliver a grand enough tribute and His Royal Majesty will grant the title of Thane and Lordship of the Smoking Maw.  Surely one or more rival Guilds will use their influence to tilt the balance in their favor, unless you manage to do it first.
+So Representative, are you ready to take up the challenge and Delve Deeper?
 
 # First Time Setup
 Before getting the Expedition underway, The Council of Thanes demands you follow these protocols, in this order, to ensure a successful beginning to their grand endeavor.  Generously included is a reference diagram to illustrate an example of proper setup of Council property.
