@@ -1,4 +1,4 @@
-The Instruction Booklet page is as close an approximation as we can get to the final state of the instructions that will ship with the game.  Rules should precise, simple, and concise.  There should be as few of them as possible.  They should also be fun.
+The Instruction Booklet page is as close an approximation as we can get to the final state of the instructions that will ship with the game.  Rules should precise, simple, and concise.
 
 # Delve Deeper! _The Board Game_
 * Social Strategy Game for 3-5 with expansions for up to 7 players
@@ -9,9 +9,9 @@ The Instruction Booklet page is as close an approximation as we can get to the f
 _Here would be a picture of all the game contents, with labels to identify the components._
 
 ## > Once Upon A Time...
-The Mountain of the Smoking Maw was a mighty stronghold of the Dwarven Kingdom. The gate was broad and thick, the city rich and prosperous, and the mines below overflowing with magic Gems of a rare and wondrous kind. The people were happy and the kindness of the mountain was such that the Dwarves praised it above all others, and worked great magics into the stone with hammer and song.
+The Mountain of the Smoking Maw was a mighty stronghold of the Dwarven Kingdom. The gate was broad and thick, the city rich and prosperous, and the mines below overflowing with magic Gems of a rare and wondrous kind. The people were happy and the kindness of the mountain was such that the dwarves praised it above all others, and worked great magics into the stone with hammer and song.
 
-Then one day a dark shadow spread across the mountainside and the Dwarves were struck by the Dragon Curse. Greed grew in the hearts of the mountain folk and cruelty replaced their happiness. Long did they live in the dark shadow, growing more miserly and miserably with every day, until at last the Doom came... and all was smoke, and fire, and silence...
+Then one day a dark shadow spread across the mountainside and the dwarves were struck by the Dragon Curse. Greed grew in the hearts of the mountain folk and cruelty replaced their happiness. Long did they live in the dark shadow, growing more miserly and miserably with every day, until at last the Doom came... and all was smoke, and fire, and silence...
 
 The Delve Deeper Boardgame recounts retaking of the Mountain of the Smoking Maw centuries later by a grand expedition organized by the Council of Thanes.
 
@@ -20,14 +20,15 @@ Players are dwarves, representatives of the several Guilds commissioned by the C
 With the limited resources provided by the Council such balance can only be achieved through each Guild's selfless commitment to make the mountain an obedient and productive colony.  If not, then reckless exploitation of the mountain will ultimately awaken the Doom once more.
 
 To complicate matters, the King has offered the representatives a better deal: deliver a grand enough tribute and His Royal Majesty will grant the title of Thane and Lordship of the Smoking Maw.  Surely one or more rival Guilds will use their influence to tilt the balance in their favor, unless you manage to do it first.
+
 So Representative, are you ready to take up the challenge and Delve Deeper?
 
 # First Time Setup
-Before getting the Expedition underway, The Council of Thanes demands you follow these protocols, in this order, to ensure a successful beginning to their grand endeavor.  Generously included is a reference diagram to illustrate an example of proper setup of Council property.
+_Here would be a picture of the game set up properly, with labels to identify the components._
 
 1. Determine Turn Order.
 1. Every Player chooses one Guild to represent and takes the appropriate Guild Registration Card.
-1. Gather the assets listed on the Crew Manifest and place	them in a pile near where you are seated.	
+1. Gather the assets listed on the Crew Manifest and place them in a pile near where you are seated.	
 1. Place the Town Tiles as shown at one end of the table.
 1. Stack the Tunnel Tiles according to value and place them adjacent to the town as shown.
 1. Every Player places their assets on the Town as listed on their Guild Registration Reference Card.
@@ -38,18 +39,22 @@ Before getting the Expedition underway, The Council of Thanes demands you follow
 1. Shuffle the deck of Event Cards.
 1. Play Begins directly in the Work Hours action phase.
 
-# Summary of Play
+# Walkthrough of a Workday
 Workdays are divided into three phases phases performed in the following order:
-
-1. **Events** (_skipped on Round 1_)
+1. **Event** (_skipped on Round 1_)
 1. **Work**
 1. **Tally**
 
-# Walkthrough of a Workday
-Learning all the Rules to Delve Deeper is done best by playing out a Workday with all the bells and whistles.  Game Owners are encouraged to follow the the Walkthrough as practice before playing with friends for the first time, and new players can use this as a step by step guide to learning the rules as you play.
+The **Event** phase is when new Event cards are drawn, the Monsters move, and any new Supplies or Work Crews arrive.  This phase sets up the new challenges you face that Workday.
 
-## > Mountain Event Phase
-The Mountain Events phase simulates the passage of time and generates new challenges for Expedition to overcome during Work Hours.  Dark forces will wake and move within the mine, and new Dwarves and supplies will also arrive at the end of this upkeep phase.  When beginning a new game the Mountain Event phase is skipped on the first Round.  The Guild Representative that the player represents is assumed to have arrived during the Supply step of the first Mountain Event phase.
+The **Work** phase is when Guilds take turns moving units and making trades.
+
+The **Tally** phase is when daily production is scored and official Council business settled.  This phase is the last opportunity for Representatives to conduct business, smuggle out messages or draft a Work Order before the day ends and a new Event phase begins.
+
+## > Event Phase
+Your first task of the new day will be to hear the Event reports.  These daily dispatches will alert you to problems in the mine, new Council demands, monsters sightings and other dire portents.  The Council will also dispatch a supply caravan to deliver new Supplies during these morning hours, and depart in the evening with the treasures recovered during the day.
+
+Sidebar//This phase is skipped on your first Workday, as you and the other Guild Representatives will arrive with the supply caravan just before Work hours begin.
 
 #### Step 1: Resolve Event Cards
 Event cards depict interesting events in the mines and around the Smoking Maw.  One new Event card is drawn at the beginning of each new Workday, and all expired cards are discarded as this occurs.  After the draws and discards are complete then the text for all Event cards currently in play is read aloud and the effects are resolved as described.  Monster movement described on Event cards is held until all other effects can be resolved first.
@@ -97,74 +102,55 @@ Events will occasionally ask the players to check the Doom level.  Look at the n
 #### Step 4: Dwarven Supply Caravans
 Dwarven Skyship Caravans organized by the Council will arrive every Workday at the very end of the Mountain Events phase.  The Caravan brings new Supply cards and new Dwarves to the board.  New Dwarves begin at the Mine Entrance.  New Supplies will replace any remaining Supply cards at the Market.  When all new items have been delivered the Work Hours begin.
 
-## > Work Hours Phase
+## > Work Phase
+The Work hours are when mine laboring, item crafting, wage earning, and trading are performed.  Conducting any of these tasks will require the management of your work crews, either in town or in the mines.  Naturally, your crews will expect payment for the work they do, but will work as much as you pay them for.  Crews who hold wage-earning jobs require no additional payment, and ma actually turn a profit for the Guild, but will be unable to perform any work on a day they staff a position.
 
-Starting with the first player, and continuing in the order of play, each player plays one turn by taking actions and conducting trade.  That Guild continues their turn until the player quits work or exhausts all available actions and trade offers.  The Work Phase continues in this way until all players all players have taken a turn.
+Sidebar//Work Crew activity may be done in any order, but only on your Turn during the Work phase.  Actions which do not require work crews may be conducted at any point, including other Phases and the Turn of another player.
 
-Players can take many different actions during their turn.  Some actions may even be taken during the turn of any player.  Players may interrupt an action to discard Sabotage tokens and trigger a Mishap at any time during the Work phase.  Black Market trades may be conducted at any time.
+Sidebar//Players may at any time conduct "Black Market" trades directly with fellow players: these are quite literally under the table deals!  Representatives can exchange, promise, sell, give, or loan absolutely anything except their work crews.  These agreements are unofficial and non-binding, so expect deception and dishonesty from your rival Guild Representatives.
 
-Detailed information about the things to consider doing during Work Hours can be found below.
+#### >> Things You Can Do #0: Getting Work out of Work Crews
+Icons for Skilled Work are seen in two places: the Work Requirements of various Tasks and the Skill Summary of your Work Crews:
 
-#### Things You Can Do #1: Complete Tasks
-Tasks are actions which require the allocation of Dwarf work to complete.  Tasks can be worked upon by any number of Dwarves in one turn and must be completed before any benefit is gained.
+Sidebar//Tasks and Demands will indicate the type of skilled work required and where the work must be performed.  When enough work has been provided to meet the requirements then the Task or Demand is resolved immediately.
 
-Task completion requirements are given in terms of work icons to be allocated.  Work may be allocated when a Dwarf is paid to take an action.  The amount of work a Dwarf can allocate per action is shown on the Guild Registration reference chart.  Tasks are immediately completed when the work allocated meets or exceeds the completion requirements.
+Sidebar//The Guild Registration reference card lists the unique work crews that Guild has access to, as well as their skills.  The skilled work icon indicates the type of work and the number indicates the the amount of skilled work those crews will perform for a single payment.
 
-* **Skilled Work and Dwarven Actions**
- * Dwarves allocate several skill points of work for every action they take.
- * Dwarves demand 1 Coin per action.
- * Dwarves will only allocate work during an action.
- * The amount of skilled work a Dwarf can contribute per action is dictated by the class.
- * Work is allocated per individual action.  Dwarves may not save up work between actions.
- * Work may be allocated in any order during an action.
- * This includes movement.  Dwarves may move and work interchangeably or divide work between multiple tasks.
- * Dwarves may take as many actions per turn as the player wishes to pay for.
- * **Threat Exemption:**  Dwarves will flee from a Combat Encounter without demanding payment.
+Sidebar//Guilds may have access to special tasks that only they can begin. The effects of these "trade secrets" are listed on the Guild Registration reference card along with the requirements, which may include access to a specific locations or the expertise of specialized work crews.  Once started these tasks operate as normal.
 
-Beginning a task requires the player to designate a tile where the Task should be done.  It may also require an initial allocation of Dwarf work and sometimes the expenditure of additional resources.  Some tasks are considered "trade secrets" and may only be begun by Dwarves of a certain Guild.  Once begun, any Dwarf may contribute to the completion of the task if they have the appropriate skill.
+#### >> Things You Can Do #1: Mining and Resource Extraction
+Mining allows Workers and other specialized units to collect Ore from tunnels in the mine.  Most tunnels enter play with Gold or Iron Ore resource tokens placed on them, as well as work icons that indicate how much effort is required to extract those resources.  When a work crew performs the necessary amount of work they may take possession of the Ore token.
 
-While similar to a task, combat resolution is a special situation with unique rules.  Detailed information on Monster Encounters and Combat may be found below.
+Sidebar//Treasure Chests and Ore are resource items and may be hauled up to town, dropped in a tunnel, or added to a Mine Cart for easy transport. Ore can be turned in for a small reward during the Tally phase, or may be refined into more valuable items and building materials.
 
-* **Task Examples**
- * Tasks are very interactive with the map, and often adds something to the mine or moves something around.  
- * Tunneling is a task that adds tiles to the map.
- * Mining is a task that removes resources from a tile.
- * Moving is a task that reorganizes the Dwarves on the map.
- * Forging is a specialized Makers Guild task that allow a new Item card to be drawn.
- * Sabotage is a task that creates a Guild specific form of sabotage.
+#### >> Things You Can Do #2: Add Tunnels to the Map
+Tunneling expands the mine and allows the Expedition to delve deeper into the mountain.  Tunnels come in several shapes, divided into stacks during setup with the "rubble" face visible.  Players may take from any stack when placing a tunnel. Before placing a new tunnel a fee must be paid, as indicated by the resource icons on the "rubble" face.  Tunnels may then be placed with the following constraints:
 
-#### Things You Can Do #2: Occupy Jobs
-Jobs are special work assignments that require a Dwarf to staff a map location instead of allocating work to tasks.  Jobs can be occupied by a Dwarf of any type, but many Job benefits increase when Staffed possess certain skills.
+* The new tunnel is added to the map with "rubble" face up.
+* The tunnel must be adjacent to at least two other mine tiles. 
+* Place the tunnel so as to create an unbroken landscape with respect to adjacent pathways, stone walls, and colored depth indicators.
+* One of the adjacent tiles must contain a Worker or work crew capable of mining work.
+* There must be an unobstructed pathway between the adjacent region and the new tunnel.
 
-* **Understanding Jobs**
- * Jobs can be thought of as passive tasks: Like a Task, Jobs are best staffed by Dwarves with high levels of the matching skills, but any Dwarf can help in a pinch.
- * Unlike a task, a Dwarf is not required to take actions.  In fact, Staff _must not_ take any actions during Work Hours other than working at their Job, or their earned Job benefits are negated until a new Workday begins.
- * Staff must be in position at the beginning of the Workday and remain there until the end of the Workday for benefits to be earned.
+Work crews may only enter a "rubble" filled tunnel in order to allocate work toward clearing it.  When enough work has been provided to meet the indicated requirements the tunnel is flipped over.  The first time this occurs the player will place an appropriate resource token on every indicated resource marker.  The cleared tunnel may now be mined and traversed.
 
-The benefits a Job provides the Guild responsible for staffing it come in three forms: control, wages, and upgrades:
+#### Things You Can Do #3: Trade on the Open Market
+The Open Market is the central location in Town, and where resources may be spent to purchase items and services from the locations that surround it.  The Skyship Docks will receive a new caravan shipment of items on most Event phases, the Council Office will issue Work Orders for a price, and several production Buildings generate resources or provide simple services.
 
-* **Control Privileges**
- * Map Locations which provide Jobs can be controlled by the Guilds that staff them.
- * Control Privileges are unlocked when a majority of the Job spaces have been occupied.
- * Control requires agreement of the controlling Guilds.
- * Agreement is to be assessed by way of simple majority vote.
- * Votes are allocated by number of Dwarves in a location.
- * Voting is suspended if a single Guild gains a majority of the total Job spaces.
- * Detailed Information on the way services can be modified is provided below.
-* **Daily Wage**
- * Wages are additional Guild income earned for staffing a Job.  
- * Wages are earned by every Dwarf at a Job.
- * Wages do not increase with skill.
- * Wages are location specific.
- * **Control Privileges** do not allow the Controlling Guild to steal wages from other Guilds.
-* **Location Upgrade**
- * Locations may specify a staffing work requirement and a service upgrade.
- * Meeting or exceeding that requirement with the total skilled work of the staff unlocks the upgrade.
+Trading on the open market requires a Broker, which is a dwarf unit of any type assigned to stand in the market and conduct trades. Dwarves operating as a broker become Busy and are therefore not able to perform any other actions for that Work phase. Guild Representatives may negotiate to have Brokers from another Guild conduct trades for them, removing the need to place units in the market if such an agreement can be reached.
 
-#### Things You Can Do #3: Trade
-Trade is a player activity which does not require Dwarf actions.  Trading can occur between players or on the Open Market, which is region of Town where the stores and workshops are located.  The Open Market allows players to spend Coins to purchase items.  The Black Market allows players to trade anything they want without rules or fixed prices.
+Sidebar//Brokers with the Barter skill will earn coins whenever their Guild completes a trade on the Open Market. Assigning multiple Brokers with Bartering skills causes each Broker to generate coins when their Guild conducts Market trade.
 
-At the end of the Workday a Market Auction will dispose of any items left on the Open Market.  Players may make bids, and the highest bid wins the item.  Any remaining items are returned to the Item deck.
+Sidebar//Advanced Rule: Award turn order by Broker number, and allow Guilds to sell or trade turn orders. 
+
+#### Things You Can Do #4: Staff Jobs and Control Buildings
+The Town has many buildings which provide wage earning jobs for Guilds to staff with their work crews.  Buildings with skilled workers will improve these services and unlock new tasks for the building to perform. The desired work type is indicated at the job site, along with the work levels needed to unlock new actions.
+
+Wages are provided at a flat rate just for filling an empty job. Dwarves staffing a job become Busy and are therefore not able to perform any other actions for that Work phase.
+
+Sidebar//In addition to earning wages and improving services, the first Guild to staff a building may opt to staff the Manager job.  Guilds who control the Manager of a building can control the building output until they abandon management or another Guild seizes control from them.
+
+Sidebar//Control allows a Guild to choose the daily production of a building and force other representatives to negotiate the price of services, but withholding services entirely will certainly result in a hearing before the Tribunal.  Guilds will often begin the game with control of one or more buildings.
 
 #### Things You Can Do #3: Create Sabotage
 Sabotage is special task that leaves a Sabotage token behind.  Sabotage is conducted during your turn like any other task, but the Sabotage token may be discarded by the owner at any time to trigger a mishap on that tile.  Mishaps are mine accidents that normally result from Guild Sabotage.
