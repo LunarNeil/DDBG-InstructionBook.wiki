@@ -112,12 +112,14 @@ Icons for Skilled Work are seen in two places: the Work Requirements of various 
 
 Sidebar//Tasks and Council Demands will indicate the type of skilled work required and where the work must be performed.  The Task or Demand is resolved immediately when enough work has been allocate to meet the requirements.
 
-Sidebar//The Crew Summary displays numbered icons which indicate the type and0amount of skilled work a Work Crew can provide. Work always requires payment first. As indicated on the Crew Summary, Workers charge a few Iron Coins for work while all varieties of Specialist charge a Gold Coin for work.
+Sidebar//The Crew Summary displays numbered icons which indicate the type and amount of skilled work a Work Crew can provide. Work always requires payment first. As indicated on the Crew Summary, Workers charge a few Iron Coins for work while all varieties of Specialist charge a Gold Coin for work.
 
 Sidebar//Guilds may have access to special tasks that only they can begin. The effects of these "trade secrets" are listed on the Guild Registration reference card along with the requirements, which may include access to a specific locations or the expertise of specialized work crews.  Once started these tasks operate as normal.
 
 #### >> Things You Can Do #1: Mining
 Mining allows Workers and other specialized units to collect Ore from tunnels in the mine.  Most tunnels enter play with Gold or Iron Ore resource tokens placed on them, as well as work icons that indicate how much effort is required to extract those resources.  When a work crew performs the necessary amount of work they may take possession of the Ore token.
+
+Sidebar//Hauling is the menial task of dragging a heavy item around the map. Work Crews can haul Ore chunks, treasure chests, unconscious Dwarves, and other heavy objects. Hauling is paid for like other work, but the distance an object may be hauled is limited by the movement range of the Dwarf in question. Several Dwarves may work together to transport an object long distances in the manner of a "bucket brigade."
 
 Sidebar//Treasure Chests and Ore are resource items and may be hauled up to town, dropped in a tunnel, or added to a Mine Cart for easy transport. Ore can be turned in for a small reward during the Tally phase, or may be refined into more valuable items and building materials.
 
@@ -160,7 +162,7 @@ The Council of Thanes regrets to inform you that no warriors have been deployed 
 Lithograph//
 All warfare is based upon a direct application of force. When you are weaker, you must strike where your enemy is weak. When you are stronger, you must strike where your enemy is strong. Like axe to wood or pick to stone, the right tool and the right point can split any foe. If you know your strength and the strength of your enemy, victory is assured. 
 
-Lithograph Illustration//Dwarves who have come in contact with the Enemy are Engaged in combat. While engaged thus the Dwarves may choose only between fight or retreat.  No other action is possible while the Dwarven spirit is thus Engaged.
+Lithograph Illustration//Dwarves who have come in contact with the Enemy are Engaged in combat. While engaged thus the Dwarves may choose only between fight or retreat.  No other action is possible while the Dwarven spirit is thus Engaged, not even hauling!
 
 Lithograph Illustration//Dwarves are natural warriors, and may share space with other Dwarves of any banner.  Enemy forces group in petty warbands which jostle for space and cannot abide the presence of another rival band, though they can push through to join an attack.
 
