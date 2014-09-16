@@ -54,6 +54,8 @@ The **Tally** phase is when daily production is scored and official Council busi
 ## > Event Phase
 Your first task of the new day will be to read the Event Reports brought to your desk. The Event Reports are daily dispatches which alert you to problems in the mine, new Council demands, monsters sightings and other dire portents. Each Workday begins with at least one new Event Report being read.
 
+Once all Event Reports have been read the Representative may begin their workday.
+
 Sidebar//This phase is skipped on your first Workday, as you and the other Guild Representatives will arrive with the supply caravan just before Work hours begin.
 
 Sidebar//Draw and read the new Event Report text aloud to begin the new Workday. Discard any day-old reports from the Smoking Post, then resolve the effects of any Event Reports still in play. When resolving Event effects, hold the Monster Activity for last.
@@ -71,7 +73,22 @@ Sidebar// There are several types of Event Reports with different discard behavi
 * **The Council Mandate** gives a formal demand that the Expedition perform some task before a specific time.
  * Discard Council mandates when the time has expired or the demand is fulfilled.
 
-#### Step 2: Resolve Monster Activity
+#### >> Caravan Notice: Daily Import/Export Shipments
+Representative,
+
+The Council has arranged for a continuing Skyship caravan presence ensure mail, registered colonists and new expedition supplies arrive on a daily basis. This caravan will also export goods nightly following the Tally phase.
+
+Three new Supply crates will be delivered each morning, and may be purchased during Work Hours for a reasonable fair market price.
+
+Sidebar//After the Event Reports have been resolved, draw and flip three Item Cards. These are the new supplies of the day.  Meeting a Council Mandate may result in additional crates being shipped.
+
+Sidebar//New Work Crews and other Smuggling are placed at the Docks at this time. If the caravan does not deliver supplies that day then delay the arrival of your contraband until new supplies are unloaded.
+
+Look for the Skyship caravan to disembark after your Event Reports have been delivered, just before the Workday begins, weather permitting.
+
+Sidebar//Failing a Council Mandate can effect your supply shipments as well.
+
+#### >> Event: Monster Activity
 Monsters normally only show themselves in the mine when triggered by an Event card.   When an Event card triggers an attack it will also specify what number of Monster groups, called Mobs, are to be placed on the map.  It will also specify how to pick the Mobs that appear and where to place them.  Mobs must emerge into the mine from tiles that have Spawn Point art on them, but will choose the Spawn Point they emerge from based upon the target of their attack.
 
 Detailed information about the Monster Encounters and Combat can be found in the Work Phase rules.
@@ -92,7 +109,7 @@ Once a monster occupies a Mob space it cannot be removed for any reason other th
 
 Mobs that are not entirely eliminated remain on attack until they capture an incapacitated Dwarf, their Mob leader is killed or only the Mob leader remains.  Mobs on retreat or with a captured Dwarf in tow will avoid Dwarves and move at full speed to accessible Lairs.  Once they reach an open Lair the Mob is removed from the Mine.  Removed Monsters should be returned to the monster pile and an equal number of new monsters added as normal for Monster growth.  Captured Dwarves are also added to the monster pile and await rescue or ransom.
 
-#### Step 3: Doom Tracking
+#### >> Event: Doom Tracking
 The Doom is a gigantic abomination responsible for destroying the first Smoking Maw settlement, and is rumored to dwell below the mines even still.  If the Doom were to be drawn to the settlement ruins, where the Mining Town has been constructed, it would obliterate the camp and surely claim the lives of the entire Expedition.
 
 * **Doom Is Upon You**
@@ -104,11 +121,6 @@ The Doom is a gigantic abomination responsible for destroying the first Smoking 
 Tracking the upward progress of the Doom is done using the Doom Path, a numerical track styled as a map of the mountain.  The Doom begins on the space with the same rank as the number of players at the table.  The larger the player count, the deeper the Doom begins.  It will travel upwards along the path whenever an Event card or Guild Work specifies that the Doom rises.
 
 Events will occasionally ask the players to check the Doom level.  Look at the number on the space which the Doom currently occupies.  That is the Doom level.
-
-#### Step 4: Dwarven Supply Caravans
-The Council will also dispatch a supply caravan to deliver new Supplies during these morning hours, and depart in the evening with the treasures recovered during the day.
-
-Dwarven Skyship Caravans organized by the Council will arrive every Workday at the very end of the Mountain Events phase.  The Caravan brings new Supply cards and new Dwarves to the board.  New Dwarves begin at the Mine Entrance.  New Supplies will replace any remaining Supply cards at the Market.  When all new items have been delivered the Work Hours begin.
 
 ## > Work Phase
 The Work hours are when mine laboring, wage earning, trading and combat are resolved. These tasks will require your work crews to take action in town or in the mines.  Naturally, your crews will expect payment for the work they do, but will work as much as you pay them for.
