@@ -165,30 +165,25 @@ Lithograph Illustration//Dwarves are natural warriors, and may share space with 
 
 Lithograph Illustration//Naturally the Dwarves and their Enemies will not share space on the battlefield.
 
-Lithograph Illustration//Combat always involves a contest of Combat Skill and Endurance.  When the Combat Skill of one party exceeds the other by several marks there will be Wounding Strikes encountered that land upon their enemy. These Wounds may be ignored by the stout hearted, but once they exceed the Endurance of a warrior, that warrior will fall.
+Lithograph Illustration//Combat always involves a contest of Strikes and Blocks. Blocks are defensive moves which reduce the Strikes of an opposed party. Strikes are offensive moves which can either Wound or reduce opposed Strikes like a Block.  
 
-Lithograph Illustration//Dwarves who are felled in simple combat do not die, but fall into a deep stony sleep. Enemies are fond of carrying these inert Dwarven warriors off to their lairs for ransoming.
+Lithograph Illustration//Every blow which cannot be deflected will land a Wound upon the enemy.
+
+Lithograph Illustration//Warriors will fall when their Wounds exceed their Endurance. Enemy Leaders allow their minions to fall before taking Wound themselves. Dwarven Warriors choose how the Wounds fall among their sturdy band.
+
+Lithograph Illustration//Dwarves who are felled in mere skirmishes will not die, but fall into a deep stony sleep. Enemies are fond of carrying these inert Warriors off to their lairs for ransoming.
 
 Lithograph Illustration//Dwarves, however, do not take prisoners.
 
-
-When two parties exchange blows the party which suffers the most Wounds will lose ground before the victor, should the victor choose to advance.
+Lithograph Illustration//Dwarves may be roused from the stone sleep by hauling them home for generous amounts of strong drink and bed rest.
 
 Lithograph Illustration//The Many Melee Maneuvers
-* The Charge: Engage an Enemy two or more spaces away: +1 Crush Damage per unit
+* The Charge: Engage an Enemy two or more spaces away: +1 Strike per unit
 * The Escape: Dwarves take a move action before attack: -3 Coins, add to Dragon Hoard
 * The Advance: Victor takes the space of the Loser and deals 1 additional Wound.
 * The Retreat: Loser retreats to an adjacent tile or is destroyed.
 
-
-There are three kinds of damage, or damage elements.  First is Metal, or Weapon Damage.  Second is Rock, or Crush Damage.  Third is Fire, or Blast Damage.  Outgoing Damage of one type will negate an equal amount of incoming Damage of that same type.  Only an amount in excess can Wound.  The exception is Fire or Blast Damage, which does not negate or defend against its own element.
-
-* **Wounds** are points of damage that have not been negated during the Encounter.
- * Unless stated otherwise, a unit will become incapacitated after suffering a Wound.  Some monsters and Dwarven warriors have additional toughness and can suffer several Wounds before becoming incapacitated.
- * Wounded units can take no actions, but may be Hauled like ore.
- * Wounded units cannot be Hauled by units engaged in combat.  
-
-Players choose how to allocate Wounds among their combat party.  Monsters normally allocate Wounds to Minions first, then Warriors, then Bosses and Big Bosses.  Unconscious units will recover after drinking at the Inn.  Items and special Talents may also heal the Wounded and awaken those rendered Unconscious.
+The Council trusts that this will have been helpful.
 
 ## > Production Tally Phase
 The Production Tally phase represents the end of the working day, when the Council Overseers of the Expedition count up how productive the mine has been this day and issue payment accordingly. During this phase the players run down the Production Tally Checklist to claim what work they did that day.
