@@ -40,6 +40,7 @@ _Here would be a picture of the game set up properly, with labels to identify th
 
 # Walkthrough of a Workday
 Workdays are divided into three phases phases performed in the following order:
+
 1. **Event** (_skipped on Round 1_)
 1. **Work**
 1. **Tally**
