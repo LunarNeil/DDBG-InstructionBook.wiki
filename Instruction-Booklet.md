@@ -1,5 +1,3 @@
-The Instruction Booklet page is as close an approximation as we can get to the final state of the instructions that will ship with the game.  Rules should precise, simple, and concise.
-
 # Delve Deeper! _The Board Game_
 * Social Strategy Game for 3-5 with expansions for up to 7 players
 * Playing time: 45 to 60 minutes
@@ -26,7 +24,7 @@ So Representative, are you ready to take up the challenge and Delve Deeper?
 # First Time Setup
 _Here would be a picture of the game set up properly, with labels to identify the components._
 
-1. Determine Turn Order.
+1. Determine initial Turn Order.
 1. Every Player chooses one Guild to represent and takes the appropriate Guild Registration Card.
 1. Gather the assets listed on the Crew Manifest and place them in a pile near where you are seated.	
 1. Place the Town Tiles as shown at one end of the table.
@@ -36,6 +34,7 @@ _Here would be a picture of the game set up properly, with labels to identify th
 1. Add the Doom to the Doom track.  The starting space for the Doom should have a number that matches the number of Players in the game.
 1. All unclaimed assets constitute the bank of available money, resources, gems and such.
 1. Shuffle the deck of Item Cards.
+1. Shuffle the deck of Treasure Cards.
 1. Shuffle the deck of Event Cards.
 1. Play Begins directly in the Work Hours action phase.
 
@@ -103,27 +102,25 @@ Events will occasionally ask the players to check the Doom level.  Look at the n
 Dwarven Skyship Caravans organized by the Council will arrive every Workday at the very end of the Mountain Events phase.  The Caravan brings new Supply cards and new Dwarves to the board.  New Dwarves begin at the Mine Entrance.  New Supplies will replace any remaining Supply cards at the Market.  When all new items have been delivered the Work Hours begin.
 
 ## > Work Phase
-The Work hours are when mine laboring, item crafting, wage earning, and trading are performed.  Conducting any of these tasks will require the management of your work crews, either in town or in the mines.  Naturally, your crews will expect payment for the work they do, but will work as much as you pay them for.  Crews who hold wage-earning jobs require no additional payment, and ma actually turn a profit for the Guild, but will be unable to perform any work on a day they staff a position.
+The Work hours are when mine laboring, wage earning, trading and combat are resolved. These tasks will require your work crews to take action in town or in the mines.  Naturally, your crews will expect payment for the work they do, but will work as much as you pay them for.
 
 Sidebar//Work Crew activity may be done in any order, but only on your Turn during the Work phase.  Actions which do not require work crews may be conducted at any point, including other Phases and the Turn of another player.
 
-Sidebar//Players may at any time conduct "Black Market" trades directly with fellow players: these are quite literally under the table deals!  Representatives can exchange, promise, sell, give, or loan absolutely anything except their work crews.  These agreements are unofficial and non-binding, so expect deception and dishonesty from your rival Guild Representatives.
-
 #### >> Things You Can Do #0: Getting Work out of Work Crews
-Icons for Skilled Work are seen in two places: the Work Requirements of various Tasks and the Skill Summary of your Work Crews:
+Icons for Skilled Work are seen in two places: the Work Requirements of various tasks and the Work Crew Summary on the Guild Registration reference card:
 
-Sidebar//Tasks and Demands will indicate the type of skilled work required and where the work must be performed.  When enough work has been provided to meet the requirements then the Task or Demand is resolved immediately.
+Sidebar//Tasks and Council Demands will indicate the type of skilled work required and where the work must be performed.  The Task or Demand is resolved immediately when enough work has been allocate to meet the requirements.
 
-Sidebar//The Guild Registration reference card lists the unique work crews that Guild has access to, as well as their skills.  The skilled work icon indicates the type of work and the number indicates the the amount of skilled work those crews will perform for a single payment.
+Sidebar//The Crew Summary displays numbered icons which indicate the type and0amount of skilled work a Work Crew can provide. Work always requires payment first. As indicated on the Crew Summary, Workers charge a few Iron Coins for work while all varieties of Specialist charge a Gold Coin for work.
 
 Sidebar//Guilds may have access to special tasks that only they can begin. The effects of these "trade secrets" are listed on the Guild Registration reference card along with the requirements, which may include access to a specific locations or the expertise of specialized work crews.  Once started these tasks operate as normal.
 
-#### >> Things You Can Do #1: Mining and Resource Extraction
+#### >> Things You Can Do #1: Mining
 Mining allows Workers and other specialized units to collect Ore from tunnels in the mine.  Most tunnels enter play with Gold or Iron Ore resource tokens placed on them, as well as work icons that indicate how much effort is required to extract those resources.  When a work crew performs the necessary amount of work they may take possession of the Ore token.
 
 Sidebar//Treasure Chests and Ore are resource items and may be hauled up to town, dropped in a tunnel, or added to a Mine Cart for easy transport. Ore can be turned in for a small reward during the Tally phase, or may be refined into more valuable items and building materials.
 
-#### >> Things You Can Do #2: Add Tunnels to the Map
+#### >> Things You Can Do #2: Tunneling
 Tunneling expands the mine and allows the Expedition to delve deeper into the mountain.  Tunnels come in several shapes, divided into stacks during setup with the "rubble" face visible.  Players may take from any stack when placing a tunnel. Before placing a new tunnel a fee must be paid, as indicated by the resource icons on the "rubble" face.  Tunnels may then be placed with the following constraints:
 
 * The new tunnel is added to the map with "rubble" face up.
@@ -134,46 +131,55 @@ Tunneling expands the mine and allows the Expedition to delve deeper into the mo
 
 Work crews may only enter a "rubble" filled tunnel in order to allocate work toward clearing it.  When enough work has been provided to meet the indicated requirements the tunnel is flipped over.  The first time this occurs the player will place an appropriate resource token on every indicated resource marker.  The cleared tunnel may now be mined and traversed.
 
-#### Things You Can Do #3: Trade on the Open Market
+#### >> Things You Can Do #3: Open Market Trading 
 The Open Market is the central location in Town, and where resources may be spent to purchase items and services from the locations that surround it.  The Skyship Docks will receive a new caravan shipment of items on most Event phases, the Council Office will issue Work Orders for a price, and several production Buildings generate resources or provide simple services.
 
-Trading on the open market requires a Broker, which is a dwarf unit of any type assigned to stand in the market and conduct trades. Dwarves operating as a broker become Busy and are therefore not able to perform any other actions for that Work phase. Guild Representatives may negotiate to have Brokers from another Guild conduct trades for them, removing the need to place units in the market if such an agreement can be reached.
+Trading on the open market requires a Broker, which is a dwarf unit of any type assigned to stand in the market and conduct trades. Guild Representatives may negotiate to have Brokers from another Guild conduct trades for them, removing the need to place units in the market if such an agreement can be reached.
 
-Sidebar//Brokers with the Barter skill will earn coins whenever their Guild completes a trade on the Open Market. Assigning multiple Brokers with Bartering skills causes each Broker to generate coins when their Guild conducts Market trade.
+Sidebar//Busywork: Dwarves operating as a broker become Busy and are therefore not able to perform any other actions for that Work phase.
+
+Sidebar//Brokers with the Barter skill will earn coins whenever their Guild completes a trade on the Open Market. Assigning multiple brokers with Bartering skills causes each broker to generate coins when their Guild conducts Market trade, potentially even generating more coins than the cost of the item! 
+
+Sidebar//Players may at any time conduct "Black Market" trades directly with fellow players: these are quite literally under the table deals!  Representatives can loan, exchange, give or sell absolutely anything except their work crews. These agreements are unofficial and non-binding, so expect deception and dishonesty from your rival Guild Representatives.
 
 Sidebar//Advanced Rule: Award turn order by Broker number, and allow Guilds to sell or trade turn orders. 
 
-#### Things You Can Do #4: Staff Jobs and Control Buildings
-The Town has many buildings which provide wage earning jobs for Guilds to staff with their work crews.  Buildings with skilled workers will improve these services and unlock new tasks for the building to perform. The desired work type is indicated at the job site, along with the work levels needed to unlock new actions.
+#### >> Things You Can Do #4: Wage Earning
+Production Buildings surrounding the Open Market provide wage earning jobs that can be occupied by work crews.  Wages are earned just for occupying a job. However, production buildings with skilled workers may offer improved services and unlock new production actions. The desired work skill is indicated at the job site, along with the work levels needed for improvement.
 
-Wages are provided at a flat rate just for filling an empty job. Dwarves staffing a job become Busy and are therefore not able to perform any other actions for that Work phase.
+Sidebar//Busywork: Dwarves staffing a job become Busy and are therefore not able to perform any other actions for that Work phase.
 
 Sidebar//In addition to earning wages and improving services, the first Guild to staff a building may opt to staff the Manager job.  Guilds who control the Manager of a building can control the building output until they abandon management or another Guild seizes control from them.
 
 Sidebar//Control allows a Guild to choose the daily production of a building and force other representatives to negotiate the price of services, but withholding services entirely will certainly result in a hearing before the Tribunal.  Guilds will often begin the game with control of one or more buildings.
 
-#### Things You Can Do #3: Create Sabotage
-Sabotage is special task that leaves a Sabotage token behind.  Sabotage is conducted during your turn like any other task, but the Sabotage token may be discarded by the owner at any time to trigger a mishap on that tile.  Mishaps are mine accidents that normally result from Guild Sabotage.
+#### >> Things You Can Do #5: Combat Resolution
+The Council of Thanes regrets to inform you that no warriors have been deployed the defense of the new Smoking Maw settlement.  However, this lithograph print from The Art of Melee by Asmund Axebraid has been generously provided in order to educate you how to defend yourself in the unlikely case of hostilities.
 
-The Mishap effects that result from Sabotage are listed on the Guild Registration reference card.  Not all Guilds have the ability to perform sabotage tasks and may use other methods to harass their rivals.
+Lithograph//
+All warfare is based upon a direct application of force. When you are weaker, you must strike where your enemy is weak. When you are stronger, you must strike where your enemy is strong. Like axe to wood or pick to stone, the right tool and the right point can split any foe. If you know your strength and the strength of your enemy, victory is assured. 
 
-Some Event cards will trigger sabotage without Guild input.
+Lithograph Illustration//Dwarves who have come in contact with the Enemy are Engaged in combat. While engaged thus the Dwarves may choose only between fight or retreat.  No other action is possible while the Dwarven spirit is thus Engaged.
 
-#### Things You Can Do #4: Resolve Combat Encounters
-Combat Encounters take place whenever Dwarves and Monsters occupy adjacent tiles.  If a Combat Encounter is generated in the middle of Player turn, such as rushing a Dwarf past a pile of Goblins and occupying an adjacent tile in the midst of movement, then the units involved end their actions to resolve combat.  Monsters may be fought by Dwarves with combat skills, or fled from.  Dwarves who are defeated in combat are rendered unconscious.  Unconscious Dwarves will be dragged away and imprisoned by the victorious Monsters.  Dwarves do not take Monsters prisoner, however.
+Lithograph Illustration//Dwarves are natural warriors, and may share space with other Dwarves of any banner.  Enemy forces group in petty warbands which jostle for space and cannot abide the presence of another rival band, though they can push through to join an attack.
 
-* **Moments in a Combat Encounter**
- * Combat Encounters do not have turns or phases.  However, there are several different points within an Encounter that may be referenced by various Dwarven and Monstrous abilities.  These are in order:
- * Charge: Monsters or Dwarves are "charging" into combat if they move more than one tile before entering a Combat Encounter.  There is no generic benefit to making a charge.
-* Flee: Dwarves may flee from an attacker before an attack is made.  Fleeing units drop whatever they are carrying, including valuable equipment which must be replaced at Guild expense.  Trash three Coins whenever a unit flees combat and move that unit as far as one action will carry it.
- * Attack or Exchange: This is when damage and wounds are assessed.
- * Advance or Retreat: When the combat is resolved the winner has the option to press the attack with an advance.  The loser must retreat into an adjacent tile or suffer an additional Wound.
+Lithograph Illustration//Naturally the Dwarves and their Enemies will not share space on the battlefield.
 
-Combat Encounters are competitions between parties of Monsters and Dwarves on adjacent tiles.  Whichever party can generate more wounds in a single exchange of blows is declared the winner.  Ties are awarded to the Dwarves.
+Lithograph Illustration//Combat always involves a contest of Combat Skill and Endurance.  When the Combat Skill of one party exceeds the other by several marks there will be Wounding Strikes encountered that land upon their enemy. These Wounds may be ignored by the stout hearted, but once they exceed the Endurance of a warrior, that warrior will fall.
 
-* **Damage** is dealt during the attack.  Every point of damage is a potential Wound.
- * Combat Skills and some Combat Tasks generate Damage during Combat Encounters.
- * Damage may be allocated between multiple Mobs if multiple Mobs are adjacent.
+Lithograph Illustration//Dwarves who are felled in simple combat do not die, but fall into a deep stony sleep. Enemies are fond of carrying these inert Dwarven warriors off to their lairs for ransoming.
+
+Lithograph Illustration//Dwarves, however, do not take prisoners.
+
+
+When two parties exchange blows the party which suffers the most Wounds will lose ground before the victor, should the victor choose to advance.
+
+Lithograph Illustration//The Many Melee Maneuvers
+* The Charge: Engage an Enemy two or more spaces away: +1 Crush Damage per unit
+* The Escape: Dwarves take a move action before attack: -3 Coins, add to Dragon Hoard
+* The Advance: Victor takes the space of the Loser and deals 1 additional Wound.
+* The Retreat: Loser retreats to an adjacent tile or is destroyed.
+
 
 There are three kinds of damage, or damage elements.  First is Metal, or Weapon Damage.  Second is Rock, or Crush Damage.  Third is Fire, or Blast Damage.  Outgoing Damage of one type will negate an equal amount of incoming Damage of that same type.  Only an amount in excess can Wound.  The exception is Fire or Blast Damage, which does not negate or defend against its own element.
 
@@ -183,8 +189,6 @@ There are three kinds of damage, or damage elements.  First is Metal, or Weapon 
  * Wounded units cannot be Hauled by units engaged in combat.  
 
 Players choose how to allocate Wounds among their combat party.  Monsters normally allocate Wounds to Minions first, then Warriors, then Bosses and Big Bosses.  Unconscious units will recover after drinking at the Inn.  Items and special Talents may also heal the Wounded and awaken those rendered Unconscious.
-
-These dangerous Combat Encounters may be thought of as a "task" which your Dwarven fighters must complete by assigning the kind of damage appropriate for the foe.  The Damage output of a Monster Mob usually varies only with Event card draws, so Players will always have the upper hand in a fight.  However, Mobs come in large numbers and combined will have a great deal of potential damage.  Knowing how to divide your forces and how to counter and allocate damage will give you the edge in Combat despite the raw numbers in favor of the Monsters.
 
 ## > Production Tally Phase
 The Production Tally phase represents the end of the working day, when the Council Overseers of the Expedition count up how productive the mine has been this day and issue payment accordingly. During this phase the players run down the Production Tally Checklist to claim what work they did that day.
