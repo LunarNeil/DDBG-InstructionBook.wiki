@@ -52,18 +52,24 @@ The **Work** phase is when Guilds take turns moving units and making trades.
 The **Tally** phase is when daily production is scored and official Council business settled.  This phase is the last opportunity for Representatives to conduct business, smuggle out messages or draft a Work Order before the day ends and a new Event phase begins.
 
 ## > Event Phase
-Your first task of the new day will be to hear the Event reports.  These daily dispatches will alert you to problems in the mine, new Council demands, monsters sightings and other dire portents.  The Council will also dispatch a supply caravan to deliver new Supplies during these morning hours, and depart in the evening with the treasures recovered during the day.
+Your first task of the new day will be to read the Event Reports brought to your desk. The Event Reports are daily dispatches which alert you to problems in the mine, new Council demands, monsters sightings and other dire portents. Each Workday begins with at least one new Event Report being read.
 
 Sidebar//This phase is skipped on your first Workday, as you and the other Guild Representatives will arrive with the supply caravan just before Work hours begin.
 
-#### Step 1: Resolve Event Cards
-Event cards depict interesting events in the mines and around the Smoking Maw.  One new Event card is drawn at the beginning of each new Workday, and all expired cards are discarded as this occurs.  After the draws and discards are complete then the text for all Event cards currently in play is read aloud and the effects are resolved as described.  Monster movement described on Event cards is held until all other effects can be resolved first.
+Sidebar//Draw and read the new Event Report text aloud to begin the new Workday. Discard any day-old reports from the Smoking Post, then resolve the effects of any Event Reports still in play. When resolving Event effects, hold the Monster Activity for last.
 
-* **Event Cards**
- * There are several types of Event cards with different discard behaviors.
- * **Quests** remain in play forever unless the Expedition can satisfy their discard requirements.  Quest cards add dangers which can be removed by player action.  Completing the Quest will lead to a reward for the Guild responsible.
- * **Demands** remain in play for a set number of new Workdays.  Demand cards add additional Work requirements for the players to satisfy.  Failure to meet a Demand will result in a detrimental effect, but otherwise poses no threat.  Satisfying the Demand will lead to a reward for the entire Expedition.
- * Every other type of Event card is discarded at the beginning of the following Workday when a new Event card is drawn.
+Sidebar// There are several types of Event Reports with different discard behaviors.
+* **The Smoking Post** deals with local news of the day.
+ * Discard any Smoking Post dispatches at the beginning of the next Workday.
+* **The Night Watch** deals with disasters and monster movement.
+ * Discard any Night Watchman dispatches at the beginning of the next Workday.
+* **Wanted!** deals with monster quest postings.
+ * Discard any Wanted! dispatches only when the quest has been completed or somehow ruined.
+* **The Pewter Dragon Press** deals with rumor quest postings.
+ * Discard any Pewter Dragon dispatches when the quest is fulfilled.
+ * Pewter Dragon cards may be taken by a single player if that player wins an unofficial auction against all better offers.
+* **The Council Mandate** gives a formal demand that the Expedition perform some task before a specific time.
+ * Discard Council mandates when the time has expired or the demand is fulfilled.
 
 #### Step 2: Resolve Monster Activity
 Monsters normally only show themselves in the mine when triggered by an Event card.   When an Event card triggers an attack it will also specify what number of Monster groups, called Mobs, are to be placed on the map.  It will also specify how to pick the Mobs that appear and where to place them.  Mobs must emerge into the mine from tiles that have Spawn Point art on them, but will choose the Spawn Point they emerge from based upon the target of their attack.
@@ -100,6 +106,8 @@ Tracking the upward progress of the Doom is done using the Doom Path, a numerica
 Events will occasionally ask the players to check the Doom level.  Look at the number on the space which the Doom currently occupies.  That is the Doom level.
 
 #### Step 4: Dwarven Supply Caravans
+The Council will also dispatch a supply caravan to deliver new Supplies during these morning hours, and depart in the evening with the treasures recovered during the day.
+
 Dwarven Skyship Caravans organized by the Council will arrive every Workday at the very end of the Mountain Events phase.  The Caravan brings new Supply cards and new Dwarves to the board.  New Dwarves begin at the Mine Entrance.  New Supplies will replace any remaining Supply cards at the Market.  When all new items have been delivered the Work Hours begin.
 
 ## > Work Phase
