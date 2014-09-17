@@ -99,20 +99,20 @@ Goblins are common pests in established mines. Secretive unless provoked, an inf
 
 **Wildlife Management Plan: Goblin**
 * Repellant: Strategically place Faerie Lanterns to provide a pleasing light that improves morale and keeps pests away from your mine operations.
- * Isolation: Find and seal possible entry points such as lairs, pits, and cracks to help your mine stay secure against these pests. The use of sturdy Black Iron Gates is recommended.
+* Isolation: Find and seal possible entry points such as lairs, pits, and cracks to help your mine stay secure against these pests. The use of sturdy Black Iron Gates is recommended.
 * Removal: If monstrous wildlife is already in your mine, kill and control the monster population according to clan and kingdom regulations, using environmentally responsible techniques.  See below.
 
 **Wildlife Removal Implementation: Goblin**
 * Goblins can be a risk to your property. They may be small, but they can cause big problems for you and your workers. To be truly effective, a treatment must penetrate and destroy the unseen goblin town as well as remove the visible infestation. Keeping goblins away is not a one-time event, it is regular maintenance.
-* Goblin towns are often organized around a charismatic Final Boss and a small number of Mini-Boss henchmen. Eradicating the entirety of this goblin leadership can greatly reduce the frequency and severity of raids.
-* Goblin raids are large numbers of raiding parties and a powerful instigator, known as the raid Boss. Identifying and eliminating the raid Boss will scatter the remaining goblins.
-* Goblin raiding parties can emerge from unsealed entry points like lairs, pits or cracks.
+ * Goblin towns are often organized around a charismatic Final Boss and a small number of Mini-Boss henchmen. Eradicating the entirety of this goblin leadership can greatly reduce the frequency and severity of raids.
+ * Goblin raids are large numbers of raiding parties and a powerful instigator, known as the raid Boss. Identifying and eliminating the raid Boss will scatter the remaining goblins.
+ * Goblin raiding parties can emerge from unsealed entry points like lairs, pits or cracks.
 
 **Wildlife Behavior Assessment: Goblin**
 * When goblin populations are large, a hierarchy develops within a burrow. Stronger individuals become dominant bosses, while weaker ones are subordinate minions. Furtive goblin burrows become raucous goblin towns, and more goblins flock to the resulting excitement.
-* Goblins exhibit aggressive behavior when threatened, and will form raiding parties to pillage mining operations and potentially capture Dwarves for ransoming.
-* Raiding Parties are ranked by social dominance and will not share space with other raiding parties, though will still allow movement through their space. Raiding parties act in order of rank.
-* Raiding parties target the nearest accessible Dwarf they can see, and will move at full speed to reach a space adjacent to their target. This target is then Engaged in combat and must either flee or fight for its life.
+ * Goblins exhibit aggressive behavior when threatened, and will form raiding parties to pillage mining operations and potentially capture Dwarves for ransoming.
+ * Raiding Parties are ranked by social dominance and will not share space with other raiding parties, though will still allow movement through their space. Raiding parties act in order of rank.
+ * Raiding parties target the nearest accessible Dwarf they can see, and will move at full speed to reach a space adjacent to their target. This target is then Engaged in combat and must either flee or fight for its life.
 
 #### >> Event: Doom Tracking
 The Doom is a gigantic abomination responsible for destroying the first Smoking Maw settlement, and is rumored to dwell below the mines even still.  If the Doom were to be drawn to the settlement ruins, where the Mining Town has been constructed, it would obliterate the camp and surely claim the lives of the entire Expedition.
