@@ -92,26 +92,27 @@ Sidebar//Failing a Council Mandate can effect your supply shipments as well.
 Inspection Agent: Toki Boartooth, Mountain Ranger
 
 Initial (common) Pest Assessment:
+* [x] Dragon (Assessment shelved by order of the Council)
 * [x] Goblin
 
 Goblins are common pests in established mines. Secretive unless provoked, an infestation of this sort can go unnoticed until an attack is triggered by Dwarven activity. Attacks are unpredictable, and careful monitoring of Event Reports is recommended.
 
-Wildlife Management Plan:
+**Wildlife Management Plan: Goblin**
 * Repellant: Strategically place Faerie Lanterns to provide a pleasing light that improves morale and keeps pests away from your mine operations.
  * Isolation: Find and seal possible entry points such as lairs, pits, and cracks to help your mine stay secure against these pests. The use of sturdy Black Iron Gates is recommended.
 * Removal: If monstrous wildlife is already in your mine, kill and control the monster population according to clan and kingdom regulations, using environmentally responsible techniques.  See below.
 
-Wildlife Removal Implementation:
+**Wildlife Removal Implementation: Goblin**
 * Goblins can be a risk to your property. They may be small, but they can cause big problems for you and your workers. To be truly effective, a treatment must penetrate and destroy the unseen goblin town as well as remove the visible infestation. Keeping goblins away is not a one-time event, it is regular maintenance.
-* Goblin raiding parties emerge from unsealed entry points like lairs, pits or cracks.
-* Goblin raids are more common when goblin town populations are high.
+* Goblin towns are often organized around a charismatic Final Boss and a small number of Mini-Boss henchmen. Eradicating the entirety of this goblin leadership can greatly reduce the frequency and severity of raids.
 * Goblin raids are large numbers of raiding parties and a powerful instigator, known as the raid Boss. Identifying and eliminating the raid Boss will scatter the remaining goblins.
-* Goblin towns are often organized around a charismatic Final Boss and a small number of Mini-Boss henchmen. Eradicating the entirety of this goblin leadership can greatly reduce the frequency and severity of attacks.
+* Goblin raiding parties can emerge from unsealed entry points like lairs, pits or cracks.
 
-* **Mob Movement**
- * Monster movement range is given in "tiles per action" like Dwarf movement.  Monsters normally get one action per Round, but additional actions would allow Monsters to multiply their movement range accordingly.  
- * Monsters in a mob must act as a single unit and share the same tile.  Mobs will not share tiles with other Mobs, but they may move through other Monster occupied tiles.  When multiple Mobs are acting at once they resolve their movement in order from highest to lowest rank.
- * Mobs on attack will take the shortest route possible towards any Dwarf within Mob movement range and occupy the nearest adjacent tile.  Monsters prefer to surround a single target rather than split their forces.  If a Mob cannot reach any Dwarves this turn then it will end its turn as close as possible to the nearest accessible Dwarf.  If there are no Dwarves accessible then the Mob will return to the nearest Lair and escape.
+**Wildlife Behavior Assessment: Goblin**
+* When goblin populations are large, a hierarchy develops within a burrow. Stronger individuals become dominant bosses, while weaker ones are subordinate minions. Furtive goblin burrows become raucous goblin towns, and more goblins flock to the resulting excitement.
+* Goblins exhibit aggressive behavior when threatened, and will form raiding parties to pillage mining operations and potentially capture Dwarves for ransoming.
+* Raiding Parties are ranked by social dominance and will not share space with other raiding parties, though will still allow movement through their space. Raiding parties act in order of rank.
+* Raiding parties target the nearest accessible Dwarf they can see, and will move at full speed to reach a space adjacent to their target. This target is then Engaged in combat and must either flee or fight for its life.
 
 #### >> Event: Doom Tracking
 The Doom is a gigantic abomination responsible for destroying the first Smoking Maw settlement, and is rumored to dwell below the mines even still.  If the Doom were to be drawn to the settlement ruins, where the Mining Town has been constructed, it would obliterate the camp and surely claim the lives of the entire Expedition.
