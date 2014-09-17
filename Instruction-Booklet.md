@@ -88,8 +88,9 @@ Look for the Skyship caravan to disembark after your Event Reports have been del
 
 Sidebar//Failing a Council Mandate can effect your supply shipments as well.
 
-#### >> Attached: Free Wildlife Inspection re: Mountain of the Smoking Maw
-Inspection Agent: Toki Boartooth, Mountain Ranger
+#### >> Attached: Free Wildlife Inspection
+* Inspection Site: Mountain of the Smoking Maw
+* Inspection Agent: Toki Boartooth, Mountain Ranger
 
 Initial (common) Pest Assessment:
 * [x] Dragon (Assessment shelved by order of the Council)
