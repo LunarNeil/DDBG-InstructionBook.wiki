@@ -30,7 +30,7 @@ _Here would be a picture of the game set up properly, with labels to identify th
 1. Place the Town Tiles as shown at one end of the table.
 1. Stack the Tunnel Tiles according to value and place them adjacent to the town as shown.
 1. Every Player places their assets on the Town as listed on their Guild Registration Reference Card.
-1. Place the Monster Map at one end of the table and create a pile of monsters near to it.
+1. Place the Goblin Town card at one end of the table and create a pile of monsters near to it.
 1. Add the Doom to the Doom track.  The starting space for the Doom should have a number that matches the number of Players in the game.
 1. All unclaimed assets constitute the bank of available money, resources, gems and such.
 1. Shuffle the deck of Item Cards.
@@ -88,26 +88,30 @@ Look for the Skyship caravan to disembark after your Event Reports have been del
 
 Sidebar//Failing a Council Mandate can effect your supply shipments as well.
 
-#### >> Event: Monster Activity
-Monsters normally only show themselves in the mine when triggered by an Event card.   When an Event card triggers an attack it will also specify what number of Monster groups, called Mobs, are to be placed on the map.  It will also specify how to pick the Mobs that appear and where to place them.  Mobs must emerge into the mine from tiles that have Spawn Point art on them, but will choose the Spawn Point they emerge from based upon the target of their attack.
+#### >> Attached: Free Wildlife Inspection re: Mountain of the Smoking Maw
+Inspection Agent: Toki Boartooth, Mountain Ranger
 
-Detailed information about the Monster Encounters and Combat can be found in the Work Phase rules.
+Initial (common) Pest Assessment:
+* [x] Goblin
 
-Monsters muster their forces in the safety of hidden lairs, as represented by the Mob Map reference card.  Each monster faction has their own Mob Map to be tracked separately.  The Mob Map is a simple numerical track styled as a series of monster lairs.  This numbered track is divided into spaces.  Each numbered space is assigned to a certain kind of Monster and ranked according to which Mobs each monster belongs.
+Goblins are common pests in established mines. Secretive unless provoked, an infestation of this sort can go unnoticed until an attack is triggered by Dwarven activity. Attacks are unpredictable, and careful monitoring of Event Reports is recommended.
 
-When an Effect adds new monsters the track fills up in ascending numerical order.  The new monsters will always match the type assigned to the space they appear on.
+Wildlife Management Plan:
+* Repellant: Strategically place Faerie Lanterns to provide a pleasing light that improves morale and keeps pests away from your mine operations.
+ * Isolation: Find and seal possible entry points such as lairs, pits, and cracks to help your mine stay secure against these pests. The use of sturdy Black Iron Gates is recommended.
+* Removal: If monstrous wildlife is already in your mine, kill and control the monster population according to clan and kingdom regulations, using environmentally responsible techniques.  See below.
 
-* **Mob Combat Readiness**
- * Mobs only enter the mine when at full strength.  Mobs with less than a full roster are ignored when choosing attackers.
-
-Once a monster occupies a Mob space it cannot be removed for any reason other than joining an Attack.  Mobs must reach full size before joining an Attack.  Monsters will not slide up or down the track to fill available spaces in other Mobs.  This may even result in fewer Mobs being deployed despite enough Monsters to fill available spaces.
+Wildlife Removal Implementation:
+* Goblins can be a risk to your property. They may be small, but they can cause big problems for you and your workers. To be truly effective, a treatment must penetrate and destroy the unseen goblin town as well as remove the visible infestation. Keeping goblins away is not a one-time event, it is regular maintenance.
+* Goblin raiding parties emerge from unsealed entry points like lairs, pits or cracks.
+* Goblin raids are more common when goblin town populations are high.
+* Goblin raids are large numbers of raiding parties and a powerful instigator, known as the raid Boss. Identifying and eliminating the raid Boss will scatter the remaining goblins.
+* Goblin towns are often organized around a charismatic Final Boss and a small number of Mini-Boss henchmen. Eradicating the entirety of this goblin leadership can greatly reduce the frequency and severity of attacks.
 
 * **Mob Movement**
  * Monster movement range is given in "tiles per action" like Dwarf movement.  Monsters normally get one action per Round, but additional actions would allow Monsters to multiply their movement range accordingly.  
  * Monsters in a mob must act as a single unit and share the same tile.  Mobs will not share tiles with other Mobs, but they may move through other Monster occupied tiles.  When multiple Mobs are acting at once they resolve their movement in order from highest to lowest rank.
  * Mobs on attack will take the shortest route possible towards any Dwarf within Mob movement range and occupy the nearest adjacent tile.  Monsters prefer to surround a single target rather than split their forces.  If a Mob cannot reach any Dwarves this turn then it will end its turn as close as possible to the nearest accessible Dwarf.  If there are no Dwarves accessible then the Mob will return to the nearest Lair and escape.
-
-Mobs that are not entirely eliminated remain on attack until they capture an incapacitated Dwarf, their Mob leader is killed or only the Mob leader remains.  Mobs on retreat or with a captured Dwarf in tow will avoid Dwarves and move at full speed to accessible Lairs.  Once they reach an open Lair the Mob is removed from the Mine.  Removed Monsters should be returned to the monster pile and an equal number of new monsters added as normal for Monster growth.  Captured Dwarves are also added to the monster pile and await rescue or ransom.
 
 #### >> Event: Doom Tracking
 The Doom is a gigantic abomination responsible for destroying the first Smoking Maw settlement, and is rumored to dwell below the mines even still.  If the Doom were to be drawn to the settlement ruins, where the Mining Town has been constructed, it would obliterate the camp and surely claim the lives of the entire Expedition.
