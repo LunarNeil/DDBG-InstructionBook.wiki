@@ -104,14 +104,14 @@ Goblins are common pests in established mines. Secretive unless provoked, an inf
 * Removal: If monstrous wildlife is already in your mine, kill and control the monster population according to clan and kingdom regulations, using environmentally responsible techniques.  See below.
 
 **Wildlife Removal Implementation: Goblin**
-* Goblins can be a risk to your property. They may be small, but they can cause big problems for you and your workers. To be truly effective, a treatment must penetrate and destroy the unseen goblin town as well as remove the visible infestation. Keeping goblins away is not a one-time event, it is regular maintenance.
-* Goblin towns are often organized around a charismatic Final Boss and a small number of Mini-Boss henchmen. Eradicating the entirety of this goblin leadership can greatly reduce the frequency and severity of raids.
-* Goblin raids are large numbers of raiding parties and a powerful instigator, known as the raid Boss. Identifying and eliminating the raid Boss will scatter the remaining goblins.
-* Goblin raiding parties can emerge from unsealed entry points like lairs, pits or cracks.
+* Goblins can be a risk to your property. They may be small, but they can cause big problems for you and your workers. To be truly effective, a treatment must penetrate and destroy the unseen goblin burrows as well as remove the visible infestation. Keeping goblins away is not a one-time event, it is regular maintenance.
 
 **Wildlife Behavior Assessment: Goblin**
 * When goblin populations are large, a hierarchy develops within a burrow. Stronger individuals become dominant bosses, while weaker ones are subordinate minions. Furtive goblin burrows become raucous goblin towns, and more goblins flock to the resulting excitement.
-* Goblins exhibit aggressive behavior when threatened, and will form raiding parties to pillage mining operations and potentially capture Dwarves for ransoming.
+* Goblin raids commonly target Dwarven workers for attack. The unconscious workers are then hauled away to the goblin burrow or town to be ransomed for a sizable amount of treasure.
+* Goblin raiding parties may also be drawn to treasure and Dwarven devices. Treasure will be stolen, and devices wrecked and pieces hauled away as trophies.
+* Goblin raids appear as large numbers of raiding parties and a powerful instigator, known as the raid Boss. Identifying and eliminating the raid Boss will scatter the raid, and reduce the frequency and severity of subsequent attacks.
+* Goblin raiding parties can emerge from unsealed entry points like lairs, pits or cracks.
 * Raiding Parties are ranked by social dominance and will not share space with other raiding parties, though will still allow movement through their space. Raiding parties act in order of rank.
 * Raiding parties target the nearest accessible Dwarf they can see, and will move at full speed to reach a space adjacent to their target. This target is then Engaged in combat and must either flee or fight for its life.
 
