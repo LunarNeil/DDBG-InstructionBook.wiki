@@ -65,6 +65,8 @@ Sidebar// There are several types of Event Reports with different discard behavi
  * Discard any Smoking Post dispatches at the beginning of the next Workday.
 * **The Night Watch** deals with disasters and monster movement.
  * Discard any Night Watchman dispatches at the beginning of the next Workday.
+* **Portents Weekly** deals with mystic signs and prophecy.
+ * Discard any Portents Weekly dispatches only when a new Portents Weekly is drawn.
 * **Wanted!** deals with monster quest postings.
  * Discard any Wanted! dispatches only when the quest has been completed or somehow ruined.
 * **The Pewter Dragon Press** deals with rumor quest postings.
@@ -98,21 +100,42 @@ Initial (common) Pest Assessment:
 
 Goblins are common pests in established mines. Secretive unless provoked, an infestation of this sort can go unnoticed until an attack is triggered by Dwarven activity. Goblin raids are by nature unpredictable, and careful monitoring of Event Reports is recommended.
 
+Sidebar//Event Reports include word of goblin drumming and population growth. When resolving an Event Report:
+
+Sidebar//Add a number of new Goblin Tokens to the population chart equal to the number indicated in the Event Report. When the Goblin Tokens fill an entire burrow it will advance the Deep Drums marker and can potentially trigger a raid.
+
+Sidebar//Move the Deep Drums Marker up or down along the activity chart by the number indicated in the Event Report. If the Deep Drums Marker reaches the end of the activity chart, and a Raid Boss is present on the population chart, a raid has now been triggered.
+
 **Wildlife Management Plan: Goblin**
 * Repellant: Strategically place Faerie Lanterns to provide a pleasing light that improves morale and keeps pests away from your mine operations.
 * Isolation: Find and seal possible entry points such as lairs, pits, and cracks to help your mine stay secure against these pests. The use of sturdy Black Iron Gates is recommended.
 * Removal: If monstrous wildlife is already in your mine, kill and control the monster population according to clan and kingdom regulations, using environmentally responsible techniques.  See below.
 
-**Wildlife Behavior Assessment: Goblin**
-* When goblin populations are large, a hierarchy develops within a burrow. Stronger individuals become dominant bosses, while weaker ones are subordinate minions. Furtive goblin burrows become raucous goblin towns, and more goblins flock to the resulting excitement.
-* Goblin raids commonly target the nearest visible Dwarven worker for attack, and will move at full speed to reach a space adjacent to their target. This target is then Engaged in combat and must either flee or fight for its life. If worker is beaten unconscious then they will be hauled away to the goblin burrow or town to be ransomed for a sizable amount of treasure.
+Sidebar//Lanterns cast light that blocks line of sight. Dwarves next to a Faerie Lantern are visible, but work crews with a Lantern between them and all goblins are ignored until a monster spots the Dwarf.
+
+Sidebar//Black Iron Gates are barriers that block movement when shut. Dwarves cannot pass through a shut gate either. Gates must be shut and latched for them to bar entry, and may be destroyed by certain monsters.
+
+**Behavior Assessment: Goblin**
+* When goblin populations are large, a hierarchy develops within a burrow. Stronger individuals become dominant Bosses, while weaker ones are subordinate Minions. Furtive goblin burrows become raucous goblin towns, and more goblins flock to the resulting excitement.
+* Goblin attacks have two varieties: Lair Defense and Raids.
+ * Lair Defenses occur when Dwarves disturb burrows while no drumming or Bosses are present. Without the leadership of the drums and Bosses, each burrow fends for itself, and only attacks when threatened. Avoid noisy activity near a lair, pit or crack entry point and Lair Defenses will not occur.
+ * Raids occur when drumming reaches a frenzied levels and a powerful raid Boss is present. Raiding parties from each connected burrow will rally around the Boss and attack at their command. Raids are conducted at the whims of these Bosses, and eliminating the Boss will end the raid.
+
+**DESIGN PROBLEM:** How to display Raid Bosses?  See The Very Bottom.
+
+**Raid Movement and Objectives**
+* Goblin raids appear as large numbers of raiding parties and a powerful instigator, known as the raid Boss. Identifying and eliminating the raid Boss with Warriors will scatter the raid, and reduce the frequency and severity of subsequent attacks.
+* Goblin raids commonly target the nearest visible Dwarven worker for attack, and will move at full speed to reach a space adjacent to their target. That target is then Engaged in combat. (#)
+* Raiding Parties are ranked by dominance and will not share spaces, but will allow movement through their space. Parties can be "pushed" to an adjacent empty space by higher ranked parties attempting to move to the occupied space. This can cause great confusion in the enemy ranks, something Dwarves are quick to exploit.
  * Goblin raiding parties may also be drawn to treasure and Dwarven devices. Treasure will be stolen, and devices wrecked and pieces hauled away as trophies.
-* Goblin raids appear as large numbers of raiding parties and a powerful instigator, known as the raid Boss. Identifying and eliminating the raid Boss will scatter the raid, and reduce the frequency and severity of subsequent attacks.
 * Goblin raiding parties can emerge from unsealed entry points like lairs, pits or cracks.
-* Raiding Parties are ranked by social dominance and will not share space with other raiding parties, though will still allow movement through their space. Raiding parties act in order of rank.
+* Raid Bosses prefer the larger entry points, such as a disused dragon pit. Take note of these locations as they can allow your Warriors to travel back to the source of the goblin attacks.
+
+Sidebar// (#) See the "Combat Resolution" section of the Work phase for more information.
 
 **Wildlife Removal Implementation: Goblin**
 * Goblins can be a risk to your property. They may be small, but they can cause big problems for you and your workers. To be truly effective, a treatment must penetrate and destroy the unseen goblin burrows as well as remove the visible infestation. Keeping goblins away is not a one-time event, it is regular maintenance.
+* After a raid Boss has been slain remaining goblin forces will be temporarily in disarray. This is your best opportunity to send Warriors into the burrows and eliminate the End Boss of the goblin town. Explosives and liquid fire are recommended for final cleanup.
 
 #### >> Event: Doom Tracking
 The Doom is a gigantic abomination responsible for destroying the first Smoking Maw settlement, and is rumored to dwell below the mines even still.  If the Doom were to be drawn to the settlement ruins, where the Mining Town has been constructed, it would obliterate the camp and surely claim the lives of the entire Expedition.
@@ -301,3 +324,14 @@ The Bridge to the Low Roads scenario requires the Low Road tiles included in the
 # Clarifications
 
 # Card Text
+
+# The Very Bottom
+How to describe Raid Bosses? Bosses are valuable because without them there's no elegant way of introducing monster special abilities or behaviors. Bosses can have a short list of abilities and behaviors that they do, and a visible reference for the Boss removes the need to memorize any of these additional rules.
+
+So the question is where to put that data.
+* Put them on the Goblin Town card? Would make them easily referenced and easy to keep track of, but may take up a lot of space.
+* Put them on individual Monster cards? Easy to reference and less space, but adds new cards to keep track of.
+* Put them on "Wanted!" Event Report dispatches? Linked with existing mechanics and easy to track, but makes drawing them random, which I don't like.
+
+My preference would be to have them on the Goblin Town card, but I'm still fuzzy about how much stuff we'll want to stick on there. Monster behavior is still the most open-ended aspect of the game. I feel that cards may end up being desirable, not only because they would let us add variation to the monster behaviors (and strengths, for games with many players) but because it will be easier to add expansion Monster Cards than whole new Monster Town Reference Cards.
+
