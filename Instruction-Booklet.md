@@ -60,6 +60,8 @@ Sidebar//This phase is skipped on your first Workday, as you and the other Guild
 
 Sidebar//Draw and read the new Event Report text aloud to begin the new Workday. Discard any day-old reports from the Smoking Post, then resolve the effects of any Event Reports still in play. When resolving Event effects, advance the Doom Marker first and hold the Monster Activity for last.
 
+Sidebar//If the Doom Marker ever reaches the end of the Doom Track, the game is ended. For more information on the End of the Mine scenarios, turn to page XX.
+
 Sidebar// There are several types of Event Reports with different discard behaviors.
 * **The Smoking Post** deals with local news of the day.
  * Discard any Smoking Post dispatches at the beginning of the next Workday.
@@ -134,23 +136,6 @@ Sidebar// (#) See the "Combat Resolution" section of the Work phase for more inf
 **Wildlife Removal Implementation: Goblin**
 * Goblins can be a risk to your property. They may be small, but they can cause big problems for you and your workers. To be truly effective, a treatment must penetrate and destroy the unseen goblin burrows as well as remove the visible infestation. Keeping goblins away is not a one-time event, it is regular maintenance.
 * After a raid Boss has been slain remaining goblin forces will be temporarily in disarray. This is your best opportunity to send Warriors into the burrows and eliminate the End Boss of the goblin town. Explosives and liquid fire are recommended for final cleanup.
-
-#### >> Royal Notice: Dire Portents
-At the insistence of His Royal Majesty the King the following nonsense has been added for your convenience:
-
-#### >> DOOM: Is it Upon... You?
-The Mountain of the Smoking Maw is a cursed and foreboding place where the dead rest uneasily and the ancient Doom still gnaws at the roots of the mountain. Legend says that the Doom of the Maw rests deep below the very center of the ruined mountain hold, where the Expedition seeks to rebuild.
-
-We of the Runecast Circle have sent you this Magic Map to track the Doom as it rises. If an Event Report includes signs and portents of doom, you must advance the Doom Marker upwards to track the Doom. If the Doom Marker ever reaches the topmost position on the map Doom will be upon you momentarily.
-
-If you worry that Doom is upon you or someone you love, check for these symptoms:
-
-* Has that special something left your daily life?
-* Has an ancient and unknowable horror risen from the depths?
-* Has every town tile been flipped to reveal a charred ruin?
-* Has every life within the town been ended in a cataclysmic inferno?
-
-If you have answered yes to three of these questions, you are Doomed. The mine is lost! Escape to the surface is impossible, and no more supplies or work crews can arrive. Without exception, every dwarf in the ruined town is removed from the board. The Doom comes for you, though the Guild Representative with the most accumulated wealth may declare themselves the richest corpse under the mountain.
 
 ## > Work Phase
 The Work hours are when mine laboring, wage earning, trading and combat are resolved. These tasks will require your work crews to take action in town or in the mines.  Naturally, your crews will expect payment for the work they do, but will work as much as you pay them for.
@@ -322,6 +307,23 @@ At this point, the game either ends or continues according to the optional "Brid
 * The Guild with the highest total value of Treasure may claim a victory of sorts.
 
 The Bridge to the Low Roads scenario requires the Low Road tiles included in the Runecasters Circle expansion.
+
+#### >> Royal Notice: Dire Portents
+At the insistence of His Royal Majesty the King the following nonsense has been added for your convenience:
+
+#### >> DOOM: Is it Upon... You?
+The Mountain of the Smoking Maw is a cursed and foreboding place where the dead rest uneasily and the ancient Doom still gnaws at the roots of the mountain. Legend says that the Doom of the Maw rests deep below the very center of the ruined mountain hold, where the Expedition seeks to rebuild.
+
+We of the Runecast Circle have sent you this Magic Map to track the Doom as it rises. If an Event Report includes signs and portents of doom, you must advance the Doom Marker upwards to track the Doom. If the Doom Marker ever reaches the topmost position on the map Doom will be upon you momentarily.
+
+If you worry that Doom is upon you or someone you love, check for these symptoms:
+
+* Has that special something left your daily life?
+* Has an ancient and unknowable horror risen from the depths?
+* Has every town tile been flipped to reveal a charred ruin?
+* Has every life within the town been ended in a cataclysmic inferno?
+
+If you have answered yes to three of these questions, you are Doomed. The mine is lost! Escape to the surface is impossible, and no more supplies or work crews can arrive. Without exception, every dwarf in the ruined town is removed from the board. The Doom comes for you, though the Guild Representative with the most accumulated wealth may declare themselves the richest corpse under the mountain.
 
 # Clarifications
 
