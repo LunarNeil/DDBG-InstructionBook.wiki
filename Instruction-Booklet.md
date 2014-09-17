@@ -96,7 +96,7 @@ Initial (common) Pest Assessment:
 * [x] Dragon (Assessment shelved by order of the Council)
 * [x] Goblin
 
-Goblins are common pests in established mines. Secretive unless provoked, an infestation of this sort can go unnoticed until an attack is triggered by Dwarven activity. Attacks are unpredictable, and careful monitoring of Event Reports is recommended.
+Goblins are common pests in established mines. Secretive unless provoked, an infestation of this sort can go unnoticed until an attack is triggered by Dwarven activity. Goblin raids are by nature unpredictable, and careful monitoring of Event Reports is recommended.
 
 **Wildlife Management Plan: Goblin**
 * Repellant: Strategically place Faerie Lanterns to provide a pleasing light that improves morale and keeps pests away from your mine operations.
