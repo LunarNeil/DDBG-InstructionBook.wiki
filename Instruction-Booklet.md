@@ -58,15 +58,13 @@ Once all Event Reports have been read the Representative may begin their workday
 
 Sidebar//This phase is skipped on your first Workday, as you and the other Guild Representatives will arrive with the supply caravan just before Work hours begin.
 
-Sidebar//Draw and read the new Event Report text aloud to begin the new Workday. Discard any day-old reports from the Smoking Post, then resolve the effects of any Event Reports still in play. When resolving Event effects, hold the Monster Activity for last.
+Sidebar//Draw and read the new Event Report text aloud to begin the new Workday. Discard any day-old reports from the Smoking Post, then resolve the effects of any Event Reports still in play. When resolving Event effects, advance the Doom Marker first and hold the Monster Activity for last.
 
 Sidebar// There are several types of Event Reports with different discard behaviors.
 * **The Smoking Post** deals with local news of the day.
  * Discard any Smoking Post dispatches at the beginning of the next Workday.
 * **The Night Watch** deals with disasters and monster movement.
  * Discard any Night Watchman dispatches at the beginning of the next Workday.
-* **Portents Weekly** deals with mystic signs and prophecy.
- * Discard any Portents Weekly dispatches only when a new Portents Weekly is drawn.
 * **Wanted!** deals with monster quest postings.
  * Discard any Wanted! dispatches only when the quest has been completed or somehow ruined.
 * **The Pewter Dragon Press** deals with rumor quest postings.
@@ -137,18 +135,22 @@ Sidebar// (#) See the "Combat Resolution" section of the Work phase for more inf
 * Goblins can be a risk to your property. They may be small, but they can cause big problems for you and your workers. To be truly effective, a treatment must penetrate and destroy the unseen goblin burrows as well as remove the visible infestation. Keeping goblins away is not a one-time event, it is regular maintenance.
 * After a raid Boss has been slain remaining goblin forces will be temporarily in disarray. This is your best opportunity to send Warriors into the burrows and eliminate the End Boss of the goblin town. Explosives and liquid fire are recommended for final cleanup.
 
-#### >> Event: Doom Tracking
-The Doom is a gigantic abomination responsible for destroying the first Smoking Maw settlement, and is rumored to dwell below the mines even still.  If the Doom were to be drawn to the settlement ruins, where the Mining Town has been constructed, it would obliterate the camp and surely claim the lives of the entire Expedition.
+#### >> Royal Notice: Dire Portents
+At the insistence of His Royal Majesty the King the following nonsense has been added for your convenience:
 
-* **Doom Is Upon You**
- * If the Doom reaches the end of the path it enters the Town space and triggers the end of normal play.
- * At this point the Town tiles are flipped over to reveal the Ruined Town and the Doom is transferred from the Doom track to the Ruined Mine Entrance.  All Dwarves on the Town tiles are removed from the game and all Supply steps cease.
- * The Mine is lost.  Escape through the front Entrance is impossible.  The only hope for any survivors is to escape through the the long-abandoned Low Roads below the Mines before the Doom reaches them.
- * Detailed information about the Low Road Escape scenario can be found below.
+#### >> DOOM: Is it Upon... You?
+The Mountain of the Smoking Maw is a cursed and foreboding place where the dead rest uneasily and the ancient Doom still gnaws at the roots of the mountain. Legend says that the Doom of the Maw rests deep below the very center of the ruined mountain hold, where the Expedition seeks to rebuild.
 
-Tracking the upward progress of the Doom is done using the Doom Path, a numerical track styled as a map of the mountain.  The Doom begins on the space with the same rank as the number of players at the table.  The larger the player count, the deeper the Doom begins.  It will travel upwards along the path whenever an Event card or Guild Work specifies that the Doom rises.
+We of the Runecast Circle have sent you this Magic Map to track the Doom as it rises. If an Event Report includes signs and portents of doom, you must advance the Doom Marker upwards to track the Doom. If the Doom Marker ever reaches the topmost position on the map Doom will be upon you momentarily.
 
-Events will occasionally ask the players to check the Doom level.  Look at the number on the space which the Doom currently occupies.  That is the Doom level.
+If you worry that Doom is upon you or someone you love, check for these symptoms:
+
+* Has that special something left your daily life?
+* Has an ancient and unknowable horror risen from the depths?
+* Has every town tile been flipped to reveal a charred ruin?
+* Has every life within the town been ended in a cataclysmic inferno?
+
+If you have answered yes to three of these questions, you are Doomed. The mine is lost! Escape to the surface is impossible, and no more supplies or work crews can arrive. Without exception, every dwarf in the ruined town is removed from the board. The Doom comes for you, though the Guild Representative with the most accumulated wealth may declare themselves the richest corpse under the mountain.
 
 ## > Work Phase
 The Work hours are when mine laboring, wage earning, trading and combat are resolved. These tasks will require your work crews to take action in town or in the mines.  Naturally, your crews will expect payment for the work they do, but will work as much as you pay them for.
@@ -334,4 +336,3 @@ So the question is where to put that data.
 * Put them on "Wanted!" Event Report dispatches? Linked with existing mechanics and easy to track, but makes drawing them random, which I don't like.
 
 My preference would be to have them on the Goblin Town card, but I'm still fuzzy about how much stuff we'll want to stick on there. Monster behavior is still the most open-ended aspect of the game. I feel that cards may end up being desirable, not only because they would let us add variation to the monster behaviors (and strengths, for games with many players) but because it will be easier to add expansion Monster Cards than whole new Monster Town Reference Cards.
-
