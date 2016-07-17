@@ -1,4 +1,5 @@
 # Delve Deeper! _The Board Game_
+This name has got to change since the link to the original is tenuous and very negative.
 * Social Strategy Game for 3-5 with expansions for up to 7 players
 * Playing time: 45 to 60 minutes
 * Designed by Lunar Giant Studios, based on the Delve Deeper series
