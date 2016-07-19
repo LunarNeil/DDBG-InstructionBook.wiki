@@ -15,5 +15,5 @@ Bankers
 Merchants
 * import items
 
-Priests
+### Priests
 * buy votes
