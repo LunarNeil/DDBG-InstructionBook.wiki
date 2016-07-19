@@ -1,14 +1,14 @@
 Welcome to the DDBG-InstructionBook wiki!
 
 Miners
- --
+* --
 Hunters
- --
+* --
 Industrialists
- --
+* --
 Bankers
- create money
+* create money
 Merchants
- import items
+* import items
 Priests
- buy votes
+* buy votes
