@@ -1,19 +1,23 @@
 Welcome to the DDBG-InstructionBook wiki!
 
-Miners
-* --
+Abilities for the Heroic Representatives have to exist beyond the Representatives because it's possible a game won't have all six of the Representatives.  Guilds without representation will still be present, but have no leadership and organization, and so must be able to get controlled via the Town structures.  But when those representatives are present then those structures must also be there, so the players own them, manage their economy, and posses special abilities to make them better or more efficient.
 
-Hunters
-* --
+This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.
 
-Industrialists
-* --
+### Workers
+* TOWN: organize?
 
-Bankers
-* create money
+### Adventurers
+* TOWN: Level Up!  (the Adventurers can spend gold to improve capabilities and upgrade the monsters)
 
-Merchants
-* import items
+### Royalty
+* TOWN: invest in infrastructure and employ people?
+
+### Bankers
+* TOWN: can create money from other money, like alchemy?
+
+### Merchants
+* TOWN: merchants can add things to the market and assign values?
 
 ### Priests
-* buy votes
+* TOWN: can buy seats on the council? maybe they can buy the judge?  NPC?
