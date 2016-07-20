@@ -5,7 +5,7 @@ Abilities for the Heroic Representatives have to exist beyond the Representative
 This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.
 
 ### Workers
-* TOWN: organize?
+* TOWN: Meet in the Bar
 
 ### Adventurers
 * TOWN: Level Up!  (the Adventurers can spend gold to improve capabilities and upgrade the monsters)
