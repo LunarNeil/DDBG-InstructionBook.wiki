@@ -4,6 +4,17 @@ Abilities for the Heroic Representatives have to exist beyond the Representative
 
 This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.
 
+
+R The Duke -- military
+R The Princess -- foreign affairs
+R The Bastard -- civic disasters
+R The Priest -- religion
+C The Mercenary -- land use
+C The Banker -- finance
+C The Merchant -- trade
+C The Philosopher -- counci
+
+
 ### Workers
 * TOWN: be poor?
 
