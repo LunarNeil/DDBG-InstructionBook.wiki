@@ -16,7 +16,7 @@ C The Philosopher -- counci
 
 
 ### Workers
-* TOWN: be poor?
+* TOWN: be poor? It is entirely plausible that the workers have no representation. These are very low status workers. If they have any degree of class consciousness then it probably is coming in externally. If they have a guild or union then it will certainly be under near uniform assault. 
 
 ### Adventurers
 * TOWN: Level Up!  (the Adventurers can spend gold to improve capabilities and upgrade the monsters at the Tavern/Inn)
