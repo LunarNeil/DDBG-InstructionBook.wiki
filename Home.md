@@ -12,8 +12,18 @@ R The Priest -- religion
 C The Mercenary -- land use
 C The Banker -- finance
 C The Merchant -- trade
-C The Philosopher -- counci
+C The Philosopher -- council
 
+R The Duke -- military
+R The Princess -- foreign affairs
+R The Bastard -- civic disasters
+R The Priest -- religion
+C The Mercenary -- land use
+C The Banker -- finance
+C The Merchant -- trade
+C The Philosopher -- council
+
+Crafters
 
 ### Workers
 * TOWN: be poor? It is entirely plausible that the workers have no representation. These are very low status workers. If they have any degree of class consciousness then it probably is coming in externally. If they have a guild or union then it will certainly be under near uniform assault. 
