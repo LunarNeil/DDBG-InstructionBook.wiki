@@ -14,14 +14,14 @@ C The Banker -- finance
 C The Merchant -- trade
 C The Philosopher -- council
 
-R The Duke -- military
-R The Princess -- foreign affairs
-R The Bastard -- civic disasters
-R The Priest -- religion
-C The Mercenary -- land use
-C The Banker -- finance
-C The Merchant -- trade
-C The Philosopher -- council
+R The Duke -- military (he has force of arms as well as the right to command)
+R The Princess -- foreign affairs (often by her own hand)
+R The Bastard -- civic disasters (though not by his own hand)
+R The Priest -- religion (the faith in general, and presumably a great deal of tradition)
+C The Mercenary -- land use (I forget a bit about what this meant, though presumably it had to deal with estates, rebellions, invasions, etc)
+C The Banker -- finance (this does exist)
+C The Merchant -- trade (does this exist?)
+C The Smith -- council (as it stands, the proles and potentially some kind of manufacturing)
 
 Crafters
 
