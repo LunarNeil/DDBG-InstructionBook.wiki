@@ -4,16 +4,21 @@ Abilities for the Heroic Representatives have to exist beyond the Representative
 
 This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.
 
+R The Duke -- military (he has force of arms as well as the right to command)
+R The Princess -- foreign affairs (often by her own hand)
+R The Bastard -- civic disasters (though not by his own hand)
+R The Priest -- religion (the faith in general, and presumably a great deal of tradition)
+C The Mercenary -- land use (I forget a bit about what this meant, though presumably it had to deal with estates, rebellions, invasions, etc)
+C The Banker -- finance (this does exist)
+C The Merchant -- trade (does this exist?)
+C The Philosopher-- council (meant to be some kind of war hero like Marcus Aurelius)
 
-R The Duke -- military
-R The Princess -- foreign affairs
-R The Bastard -- civic disasters
-R The Priest -- religion
-C The Mercenary -- land use
-C The Banker -- finance
-C The Merchant -- trade
-C The Philosopher -- council
+Who doesn't fit?
 
+The Prince does not fit here. That makes it harder to organize power and struggle around a central theme.
+The Duke fits just fine, though he probably has some reduced function
+
+G The Ring -- objective (this is your goal)
 R The Duke -- military (he has force of arms as well as the right to command)
 R The Princess -- foreign affairs (often by her own hand)
 R The Bastard -- civic disasters (though not by his own hand)
