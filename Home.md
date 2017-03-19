@@ -23,7 +23,7 @@ The Remake:
 * C The Banker -- finance (mostly unchanged except for higher status)
 * C The Merchant -- trade + crafting (now the skilled labor guild and representative of the lower middle class)
 * C The Mercenary -- land use (now the adventurer guild and very low in the class status)
-* C The Philosopher-- council (now a kind of unskilled labor leader that tries to lead the people to democracy)
+* C The Philosopher -- council (now a kind of unskilled labor leader that tries to lead the people to democracy)
 
 Crafters
 
