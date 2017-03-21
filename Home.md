@@ -25,8 +25,6 @@ The Remake:
 * C The Mercenary -- land use (now the adventurer guild and very low in the class status)
 * C The Philosopher -- council (now a kind of unskilled labor leader that tries to lead the people to democracy)
 
-Crafters
-
 ### Workers
 * TOWN: be poor? It is entirely plausible that the workers have no representation. These are very low status workers. If they have any degree of class consciousness then it probably is coming in externally. If they have a guild or union then it will certainly be under near uniform assault. 
 
