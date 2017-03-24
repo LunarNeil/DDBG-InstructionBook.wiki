@@ -15,14 +15,18 @@ C The Philosopher-- council (meant to be some kind of war hero like Marcus Aurel
 
 The Remake:
 
-* G The Ring -- objective (replaces The Prince) the Ring is not a player, but an objective. Similar to how the Prince allowed for a centralization of power and activity, the Ring motivates a lot of activity and focuses it on a single object.
-* R The Duke -- military (replaces The Duke)
+* G The Monster -- objective (replaces The Prince) the Monster is not a player, but an objective. Similar to how the Prince and the king of France allowed for a centralization of power and activity, the Monster motivates a lot of activity and focuses it on a single object. Also, once the Monster goes down, things are really going to hit the fan.
+
+* R The Thorin -- expedition/map? (replaces The Duke) the Thorin provides several of the same functions of the Duke in theory, being a nominal leader and obvious power player, and the obvious authority. But in this case they may be most valuable as an expedition leader who manages the map, kinda like the game-master. In this case, they'd lose the military aspect and swap it to the Mercenary.
+
 * R The Princess -- foreign affairs (often by her own hand)
 * R The Bastard -- civic disasters (though not by his own hand)
+
 * R The Priest -- religion + tradition (mostly unchanged except for higher status)
+
 * C The Banker -- finance (mostly unchanged except for higher status)
 * C The Merchant -- trade + crafting (now the skilled labor guild and representative of the lower middle class)
-* C The Mercenary -- land use (now the adventurer guild and very low in the class status)
+* C The Adventurer -- military/combat (replaces The Mercenary) the Adventurer is the leader of a band of typical D&D protagonists who want to murder enemies and gain riches for themselves. They wouldn't mind a bit of political elevation at all either! These are dangerous folks to have around, but potentially invaluable warriors if they can be controlled. Extra dangerously, they swap roles with the Duke, giving them greater purview over combat encounters. This is acceptable balance because the Adventurers themselves are combat monsters, but vulnerable to exploration hazards, which the Thorin now controls.
 * C The Philosopher -- council (now a kind of unskilled labor leader that tries to lead the people to democracy)
 
 ### Workers
