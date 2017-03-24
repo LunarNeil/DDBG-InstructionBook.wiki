@@ -24,10 +24,10 @@ The Remake:
 
 * R The Priest -- religion + tradition (mostly unchanged except for higher status)
 
-* C The Banker -- finance (mostly unchanged except for higher status)
-* C The Merchant -- trade + crafting (now the skilled labor guild and representative of the lower middle class)
+* C The Banker -- finance (mostly unchanged except for higher status) the Banker is the obvious dark horse of the struggle, especially when the conquest phase of the game dies down and the town's prospects are more and more driven by economy. Bankers provide a really valuable service, but they can really put the screws to everyone else. What they do is also complex enough that they're hard to oversee without regulations.
+* C The Merchant -- trade + crafting (now the skilled labor guild and representative of the lower middle class) the Merchant is a mix between craftsman and intrepid merchant. Their job is to manage the trade game and also to provide the expedition with items, and their character benefits from growing what we might consider the lower middle class prospects of craftsfolk. They are not "the rabble" but they are in a precarious position.
 * C The Adventurer -- military/combat (replaces The Mercenary) the Adventurer is the leader of a band of typical D&D protagonists who want to murder enemies and gain riches for themselves. They wouldn't mind a bit of political elevation at all either! These are dangerous folks to have around, but potentially invaluable warriors if they can be controlled. Extra dangerously, they swap roles with the Duke, giving them greater purview over combat encounters. This is acceptable balance because the Adventurers themselves are combat monsters, but vulnerable to exploration hazards, which the Thorin now controls.
-* C The Philosopher -- council (now a kind of unskilled labor leader that tries to lead the people to democracy)
+* C The Philosopher -- council (now a kind of unskilled labor leader that tries to lead the people to democracy) the Philosopher is the yet unchanged leader of the common folk. In this case the common folk are volunteer soldiers who are primarily unskilled laborers in their domestic capacity. Mobilizing them is really dangerous to everyone.
 
 ### Workers
 * TOWN: be poor? It is entirely plausible that the workers have no representation. These are very low status workers. If they have any degree of class consciousness then it probably is coming in externally. If they have a guild or union then it will certainly be under near uniform assault. 
