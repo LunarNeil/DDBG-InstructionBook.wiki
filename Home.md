@@ -22,7 +22,7 @@ The Remake:
 * R The Princess -- foreign affairs (often by her own hand)
 * R The Bastard -- civic disasters (though not by his own hand)
 
-* R The Priest -- religion + tradition (mostly unchanged except for higher status)
+* R The Priest -- religion + tradition + politics + media (inflated but not radically changed) the Priest is the head of a much more massive portion of the culture, in great part due to the expanded political participation of the lower tiers. The primary role for the Priest is to generate consent and to maintain the status quo.
 
 * C The Banker -- finance (mostly unchanged except for higher status) the Banker is the obvious dark horse of the struggle, especially when the conquest phase of the game dies down and the town's prospects are more and more driven by economy. Bankers provide a really valuable service, but they can really put the screws to everyone else. What they do is also complex enough that they're hard to oversee without regulations.
 
