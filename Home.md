@@ -17,7 +17,14 @@ C The Philosopher-- council (meant to be some kind of war hero like Marcus Aurel
 
 The Remake:
 
-* G The Monster -- objective (replaces The Prince) the Monster is not a player, but an objective. Similar to how the Prince and the king of France allowed for a centralization of power and activity, the Monster motivates a lot of activity and focuses it on a single object. Also, once the Monster goes down, things are really going to hit the fan.
+ruler
+aristocracy
+money
+military
+bureaucrat
+bank
+police
+workers
 
 * R The Thorin -- expedition/map? (replaces The Duke) the Thorin provides several of the same functions of the Duke in theory, being a nominal leader and obvious power player, and the obvious authority. But in this case they may be most valuable as an expedition leader who manages the map, kinda like the game-master. In this case, they'd lose the military aspect and swap it to the Mercenary.
 
@@ -34,8 +41,10 @@ The Remake:
 
 * C The Philosopher -- council (now a kind of unskilled labor leader that tries to lead the people to democracy) the Philosopher is the yet unchanged leader of the common folk. In this case the common folk are volunteer soldiers who are primarily unskilled laborers in their domestic capacity. Mobilizing them is really dangerous to everyone, and this fellow will often have a bit of a soviet flair to them. Dangerous and conspiratorial, like other military leaders in the game, the only reason you do not just murder this guy is because you cannot just murder people. Does provide a valuable function though.
 
+* G The Monster -- objective (replaces The Prince) the Monster is not a player, but an objective. Similar to how the Prince and the king of France allowed for a centralization of power and activity, the Monster motivates a lot of activity and focuses it on a single object. Also, once the Monster goes down, things are really going to hit the fan.
+
 ### Workers
-* TOWN: be poor? It is entirely plausible that the workers have no representation. These are very low status workers. If they have any degree of class consciousness then it probably is coming in externally. If they have a guild or union then it will certainly be under near uniform assault. 
+* TOWN: be poor? It is entirely plausible that the workers have no representation. These are very low status workers. If they have any degree of class consciousness then it probably is coming in externally. If they have a guild or union then it will certainly be under near uniform assault.
 
 ### Adventurers
 * TOWN: Level Up!  (the Adventurers can spend gold to improve capabilities and upgrade the monsters at the Tavern/Inn)
