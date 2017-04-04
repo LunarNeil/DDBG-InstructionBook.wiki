@@ -26,21 +26,22 @@ bank
 police
 workers
 
+#0 Kings (to die and leave a mess)
 #1 Generals (to enforce loyalty)
 #2 Aristocrats (when legitimacy confers power)
-#3 Oligarchs (when natural resources are absent)
-#4 Bureaucrats (to enforce policy)
-#5 Soldiers (to serve generals)
-#6 Revolutionaries (to overthrow order)
+#3 Bureaucrats (to enforce policy)
+#4 Oligarchs (when natural resources are absent)
+#5 Revolutionaries (to overthrow order)
 
+* R The King -- (#0 the Kings) -- plot, not a player character
 * R The Duke -- (#1 the Generals) -- military
+* C The Mercenary -- (#1 Generals) -- land use
 * R The Princess -- (#2 the Aristocrats) -- foreign affairs
 * R The Bastard -- (#2 the Aristocrats) -- civic disasters
-* C The Banker -- (#3 the Oligarchs) -- finance
-* C The Merchant -- (#3 the Oligarchs) -- trade
-* R The Priest -- (#4 the Bureaucrats) -- tradition
-* C The Mercenary -- (#5 the Soldiers) -- land use
-* C The Philosopher -- (#6 the Revolutionaries) -- council
+* R The Priest -- (#3 the Bureaucrats) -- tradition
+* C The Banker -- (#4 the Oligarchs) -- finance
+* C The Merchant -- (#4 the Oligarchs) -- trade
+* C The Philosopher -- (#5 the Revolutionaries) -- council
 
 * R The Thorin -- expedition/map? (replaces The Duke) the Thorin provides several of the same functions of the Duke in theory, being a nominal leader and obvious power player, and the obvious authority. But in this case they may be most valuable as an expedition leader who manages the map, kinda like the game-master. In this case, they'd lose the military aspect and swap it to the Mercenary.
 
