@@ -33,11 +33,11 @@ workers
 #4 Oligarchs (when natural resources are absent)
 #5 Revolutionaries (to overthrow order)
 
-* R The King -- (#0 the Kings) -- plot, not a player character
-* R The Duke -- (#1 the Generals) -- military
+* R The King -- (#0 the Kings) -- dead, plot, not a player character
+* R The Authority-- (#1 the Generals) -- military
 * C The Mercenary -- (#1 Generals) -- land use
-* R The Princess -- (#2 the Aristocrats) -- foreign affairs
-* R The Bastard -- (#2 the Aristocrats) -- civic disasters
+* R The Courtier -- (#2 the Aristocrats) -- foreign affairs
+* R The Wildcard -- (#2 the Aristocrats) -- civic disasters
 * R The Priest -- (#3 the Bureaucrats) -- tradition
 * C The Banker -- (#4 the Oligarchs) -- finance
 * C The Merchant -- (#4 the Oligarchs) -- trade
