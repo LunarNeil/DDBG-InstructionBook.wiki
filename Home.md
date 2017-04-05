@@ -27,17 +27,17 @@ police
 workers
 
 #0 Kings (to die and leave a mess)
-#1 Generals (to enforce loyalty)
-#2 Aristocrats (when legitimacy confers power)
+#1 Aristocrats (when legitimacy confers power)
+#2 Generals (to enforce loyalty)
 #3 Bureaucrats (to enforce policy)
 #4 Oligarchs (when natural resources are absent)
 #5 Revolutionaries (to overthrow order)
 
 * R The King -- (#0 the Kings) -- dead, plot, not a player character
-* R The Authority-- (#1 the Generals) -- military
-* C The Mercenary -- (#1 Generals) -- land use
-* R The Courtier -- (#2 the Aristocrats) -- foreign affairs
-* R The Wildcard -- (#2 the Aristocrats) -- civic disasters
+* R The Authority -- (#1 the Aristocrats) -- military
+* R The Courtier -- (#1 the Aristocrats) -- foreign affairs
+* R The Wildcard -- (#1 the Aristocrats) -- civic disasters
+* C The Mercenary -- (#2 Generals) -- land use
 * R The Priest -- (#3 the Bureaucrats) -- tradition
 * C The Banker -- (#4 the Oligarchs) -- finance
 * C The Merchant -- (#4 the Oligarchs) -- trade
