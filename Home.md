@@ -34,11 +34,11 @@ workers
 #5 Revolutionaries (to overthrow order)
 
 * R The King -- (#0 the Kings) -- dead, plot, not a player character
-* R The Authority -- (#1 the Aristocrats) -- military
-* R The Courtier -- (#1 the Aristocrats) -- foreign affairs
+* R The Duke -- (#1 the Aristocrats) -- military
+* R The Heir -- (#1 the Aristocrats) -- foreign affairs
 * R The Wildcard -- (#1 the Aristocrats) -- civic disasters
 * C The Mercenary -- (#2 Generals) -- land use
-* R The Priest -- (#3 the Bureaucrats) -- tradition
+* R The Sage -- (#3 the Bureaucrats) -- tradition
 * C The Banker -- (#4 the Oligarchs) -- finance
 * C The Merchant -- (#4 the Oligarchs) -- trade
 * C The Philosopher -- (#5 the Revolutionaries) -- council
