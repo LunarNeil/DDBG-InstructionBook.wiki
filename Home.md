@@ -35,8 +35,8 @@ workers
 
 * R The King -- (#0 the Kings) -- dead, plot, not a player character
 * R The Duke -- (#1 the Aristocrats) -- military
-* R The Heir -- (#1 the Aristocrats) -- foreign affairs
-* R The Wildcard? -- (#1 the Aristocrats) -- civic disasters
+* R The Heir -- (#1 the Aristocrats) -- civic disasters
+* R The Courtier -- (#1 the Aristocrats) -- foreign affairs
 * C The Mercenary -- (#2 Generals) -- land use
 * R The Priest -- (#3 the Bureaucrats) -- tradition
 * C The Banker -- (#4 the Oligarchs) -- finance
