@@ -41,7 +41,7 @@ workers
 * R The Priest -- (#3 the Bureaucrats) -- tradition
 * C The Banker -- (#4 the Oligarchs) -- finance
 * C The Merchant -- (#4 the Oligarchs) -- trade
-* C The Philosopher -- (#5 the Revolutionaries) -- council
+* C The Revolutionary -- (#5 the Revolutionaries) -- council
 
 * R The Thorin -- expedition/map? (replaces The Duke) the Thorin provides several of the same functions of the Duke in theory, being a nominal leader and obvious power player, and the obvious authority. But in this case they may be most valuable as an expedition leader who manages the map, kinda like the game-master. In this case, they'd lose the military aspect and swap it to the Mercenary.
 
