@@ -33,15 +33,19 @@ workers
 #4 Oligarchs (when natural resources are absent)
 #5 Revolutionaries (to overthrow order)
 
-* R The King -- (#0 the Kings) -- dead, plot, not a player character
-* R The Duke -- (#1 the Aristocrats) -- military
-* R The Child -- (#1 the Aristocrats) --  foreign affairs
-* R The Vizier -- (#1 the Aristocrats) -- civic disasters
-* C The Sellsword -- (#2 Generals) -- land use
-* R The Priest -- (#3 the Bureaucrats) -- tradition
-* C The Banker -- (#4 the Oligarchs) -- finance
-* C The Merchant -- (#4 the Oligarchs) -- trade
-* C The Revolutionary -- (#5 the Revolutionaries) -- council
+#### R The King -- (#0 the Kings) -- dead, plot, not a player character
+The King is Dead... long live, someone? My poor paragraph got eaten, but the gist of it is that the King was sans kingdom at the end. If the kingdom is to be reclaimed, it will be on the backs of other leaders. There is an opening for the heir to come along, but the heir is still a child. So someone will need to lead people to victory, and if you do... will you just hand it over to the kid?
+
+This makes it imperative that the heir do what they can to cultivate a loyal following, and that everyone else undermine the heir's claim to the throne, or at least do what they can to make themselves a more well-situated leader. Then, if they choose to seize the throne, they need to be well defended against reprisal.
+
+#### R The Duke -- (#1 the Aristocrats) -- military
+#### R The Child -- (#1 the Aristocrats) --  foreign affairs
+#### R The Sage-- (#1 the Aristocrats) -- civic disasters
+#### C The Sellsword -- (#2 Generals) -- land use
+#### R The Priest -- (#3 the Bureaucrats) -- tradition
+#### C The Banker -- (#4 the Oligarchs) -- finance
+#### C The Merchant -- (#4 the Oligarchs) -- trade
+#### C The Revolutionary -- (#5 the Revolutionaries) -- council
 
 * R The Thorin -- expedition/map? (replaces The Duke) the Thorin provides several of the same functions of the Duke in theory, being a nominal leader and obvious power player, and the obvious authority. But in this case they may be most valuable as an expedition leader who manages the map, kinda like the game-master. In this case, they'd lose the military aspect and swap it to the Mercenary.
 
