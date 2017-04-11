@@ -36,9 +36,9 @@ workers
 #### R The King -- (#0 the Kings) -- dead, plot, not a player character
 The King is Dead... long live, someone? My poor paragraph got eaten, but the gist of it is that the King was sans kingdom at the end. If the kingdom is to be reclaimed, it will be on the backs of other leaders. There is an opening for the heir to come along, but the heir is still a child. So someone will need to lead people to victory, and if you do... will you just hand it over to the kid?
 
-This makes it imperative that the heir do what they can to cultivate a loyal following, and that everyone else undermine the heir's claim to the throne, or at least do what they can to make themselves a more well-situated leader. Then, if they choose to seize the throne, they need to be well defended against reprisal.
-
 #### R The Duke -- (#1 the Aristocrats) -- military
+
+
 #### R The Child -- (#1 the Aristocrats) --  foreign affairs
 #### R The Sage-- (#1 the Aristocrats) -- civic disasters
 #### C The Sellsword -- (#2 Generals) -- land use
