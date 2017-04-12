@@ -6,13 +6,6 @@ Abilities for the Heroic Representatives have to exist beyond the Representative
 
 This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.                  
 
-#0 Kings (to die and leave a mess)
-#1 Aristocrats (when legitimacy confers power)
-#2 Generals (to enforce loyalty)
-#3 Bureaucrats (to enforce policy)
-#4 Oligarchs (when natural resources are absent)
-#5 Revolutionaries (to overthrow order)
-
 #### R The King -- (#0 the Kings) -- dead, plot, not a player character
 The King is Dead... long live, someone? My poor paragraph got eaten, but the gist of it is that the King was sans kingdom at the end. If the kingdom is to be reclaimed, it will be on the backs of other leaders. There is an opening for the heir to come along, but the heir is still a child. So someone will need to lead people to victory, and if you do... will you just hand it over to the kid?
 
