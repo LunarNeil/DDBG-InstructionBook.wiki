@@ -6,26 +6,6 @@ Abilities for the Heroic Representatives have to exist beyond the Representative
 
 This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.                  
 
-R The Duke -- military (he has force of arms as well as the right to command)
-R The Princess -- foreign affairs (often by her own hand)
-R The Bastard -- civic disasters (though not by his own hand)
-R The Priest -- religion (the faith in general, and presumably a great deal of tradition)
-C The Mercenary -- land use (I forget a bit about what this meant, though presumably it had to deal with estates, rebellions, invasions, etc)
-C The Banker -- finance (this does exist)
-C The Merchant -- trade (does this exist?)
-C The Philosopher-- council (meant to be some kind of war hero like Marcus Aurelius)
-
-The Remake:
-
-ruler
-aristocracy
-money
-military
-bureaucrat
-bank
-police
-workers
-
 #0 Kings (to die and leave a mess)
 #1 Aristocrats (when legitimacy confers power)
 #2 Generals (to enforce loyalty)
@@ -36,13 +16,19 @@ workers
 #### R The King -- (#0 the Kings) -- dead, plot, not a player character
 The King is Dead... long live, someone? My poor paragraph got eaten, but the gist of it is that the King was sans kingdom at the end. If the kingdom is to be reclaimed, it will be on the backs of other leaders. There is an opening for the heir to come along, but the heir is still a child. So someone will need to lead people to victory, and if you do... will you just hand it over to the kid?
 
-#### R The Duke -- (#1 the Aristocrats) -- military
+#### R The Duke -- (#1 the Aristocrats) -- military and combat
+The Duke is akin to Dain Ironfoot in this situation. They are a military commander, skilled warrior, experienced autocrat, and in possession of invaluable royal lineage that gives them an obvious path to the throne. They have portfolio to manage the military and combat component of the game, which makes them dangerous to cross. They lack in diplomatic skills and suffer from outsider status. That means that violence is the real currency that the Duke trades in. This is a strong hand, but it makes it impossible for every other player to realize the value of an alliance to weaken the military position of the Duke as much as possible.
 
+#### R The Heir -- (#1 the Aristocrats) --  foreign affairs
+The Heir is a child of the King, as yet untested as a warrior, commander, or politician. They are entirely isolated, with little they can control or command. What they can do is due to their natural gifts, which are substantial, a pool of goodwill, and the contracts and traditions which grant the Heir wide latitude over the affairs of the dead King. Their portfolio of foreign affairs is powerful from the perspective of a diplomat, which they surely are, but it does little to protect them from isolation within the group. The biggest leverage they have is the risk of calling down outside forces as a calamity. Resentment will follow the Heir and they must be quick to make allies and earn power of their own.
 
-#### R The Child -- (#1 the Aristocrats) --  foreign affairs
-#### R The Sage-- (#1 the Aristocrats) -- civic disasters
+#### R The Bastard -- (#1 the Aristocrats) --  civil disasters
+
 #### C The Sellsword -- (#2 Generals) -- land use
-#### R The Priest -- (#3 the Bureaucrats) -- tradition
+
+#### R The Sage -- (#3 the Bureaucrats) -- tradition
+The Sage is an adviser to the dead King and the brains of the expedition. They are a bureaucrat , not a warrior, and so their portfolio of contracts and tradition is mostly an annoyance to others. The Sage does not come from a royal line, though they are of noble birth, so their path to the throne runs only through good governance and stewardship. This makes them dangerous to the leadership and useful to everyone else, and they may be seen as a "best choice" leadership option by pragmatists.
+
 #### C The Banker -- (#4 the Oligarchs) -- finance
 #### C The Merchant -- (#4 the Oligarchs) -- trade
 #### C The Revolutionary -- (#5 the Revolutionaries) -- council
