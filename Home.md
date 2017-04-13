@@ -15,7 +15,8 @@ The Duke is akin to Dain Ironfoot in this situation. They are a military command
 #### R The Heir -- (#1 the Aristocrats) --  diplomacy and foreign affairs
 The Heir is a child of the King, as yet untested as a warrior, commander, or politician. They are entirely isolated, with little they can control or command. What they can do is due to their natural gifts, which are substantial, a pool of goodwill, and the contracts and traditions which grant the Heir wide latitude over the affairs of the dead King. Their portfolio of foreign affairs is powerful from the perspective of a diplomat, which they surely are, but it does little to protect them from isolation within the group. The biggest leverage they have is the risk of calling down outside forces as a calamity. Resentment will follow the Heir and they must be quick to make allies and earn power of their own.
 
-#### R The Strawboss-- (#1 the Aristocrats) --  civil disasters
+#### R The Bastard-- (#1 the Aristocrats) --  civil disasters
+Unlike the original, this one's not a bastard kid. He's just a bastard. Some kind of straw-boss to bully the workers, some kind of dishonorable rogue, some kind of guide with a map. This guy is here because he has to be, not because you want him to be. This opens him up to be effective and efficient, as well as more brazenly self-interested, because the rest of the party already knows this guy is trouble. To win as the Bastard requires you to be a _magnificent_ bastard as well, with cleverness and a long game, as well as a ruinous ally.
 
 #### C The Sellsword -- (#2 Generals) -- land use
 
