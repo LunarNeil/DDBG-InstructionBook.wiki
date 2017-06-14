@@ -1,2 +1,2 @@
-* [[Dwarfs]]
-* [[Goblins]]
+* Dwarfs
+* Goblins
