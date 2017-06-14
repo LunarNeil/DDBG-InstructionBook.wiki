@@ -7,9 +7,9 @@ Abilities for the Heroic Representatives have to exist beyond the Representative
 This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.
 
 #### List of Mechanisms (card decks, rulebooks, meeple boards)
-* Plot Deck: **The Fall** of the King
-* Plot Deck: **The Storybook** of the Heir
-* Plot Deck: **The Manifesto** of the Revolutionary
+* Plot Deck: **_The Fall_** of the King
+* Plot Deck: **_The Storybook_** of the Heir
+* Plot Deck: **_The Manifesto_** of the Revolutionary
 * Rulebook: The Book of War
 * Rulebook: The Great Codex
 * Event Deck: The Book of Secrets
