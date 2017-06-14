@@ -6,6 +6,13 @@ Abilities for the Heroic Representatives have to exist beyond the Representative
 
 This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.
 
+## Printable Box Breakdown
+* [[Rule Books]]
+* [[Card Decks]]
+* [[Tokens]]
+* [[Boards]]
+* [[Map Tiles]]
+
 #### List of Mechanisms (card decks, rulebooks, meeple boards)
 * Plot Deck: **_The Fall_** of the King (Expedition Setup)
 * Plot Deck: **_The Storybook_** of the Heir (Progression to Dragonfire Lose State)
