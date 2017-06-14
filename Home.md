@@ -10,6 +10,7 @@ This reinforces player agency but keeps people from losing control of portions o
 * [[Rule Books]]
 * [[Card Decks]]
 * [[Tokens]]
+* [[Figures]]
 * [[Boards]]
 * [[Map Tiles]]
 
