@@ -4,7 +4,30 @@ Welcome to the DDBG-InstructionBook wiki!
 
 Abilities for the Heroic Representatives have to exist beyond the Representatives because it's possible a game won't have all six of the Representatives.  Guilds without representation will still be present, but have no leadership and organization, and so must be able to get controlled via the Town structures.  But when those representatives are present then those structures must also be there, so the players own them, manage their economy, and posses special abilities to make them better or more efficient.
 
-This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.                  
+This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.
+
+#### List of Mechanisms (card decks, rulebooks, meeple boards)
+* Plot Deck: **The Fall** of the King
+* Plot Deck: **The Storybook** of the Heir
+* Plot Deck: **The Manifesto** of the Revolutionary
+* Rulebook: The Book of War
+* Rulebook: The Great Codex
+* Event Deck: The Book of Secrets
+* Event Deck: Goblin Siege
+* Event Deck: Fires From Below
+* Gear Deck: Dark Curses
+* Gear Deck: Glittering Treasures
+* Gear Deck: Items
+* Map Tiles: The Map of the Town
+* Map Tiles: The Map of the Mines
+* Map Tiles: The Map of the Dungeons
+* Map Tiles: The Map of the Caverns
+* Map Tiles: The Map of the Lair
+* Meeple Board: The Vault
+* Meeple Board: The Ledger
+* Meeple Board: Worker Morale
+
+## Characters
 
 #### R The King -- (#0 the Kings) -- dead, plot, not a player character
 The King is Dead, long live... someone? Instead of reclaiming his lands, the land has claimed another king. The heir is still a child, and however clever they may be, they are no warrior. If the kingdom is to be reclaimed, it will be on the backs of other leaders. So someone will need to lead people to victory, and if you do... will you just hand it over to the kid?
