@@ -14,11 +14,11 @@ Description
 * Health:
 * Movement:
 * Portfolio:
-### Warlord Abilities
+### _Warlord Abilities_
 Special Abilities and Upgrades
-### Warlord Rules
+### _Warlord Rules_
 Special Rules
-### Warlord Honors
+### _Warlord Honors_
 Starting Honors and Titles
 
 
