@@ -13,8 +13,8 @@ Description
 * Money:
 * Health:
 * Portfolio:
-#### Warlord Abilities
-#### Warlord Upgrades
+### Warlord Abilities
+### Warlord Upgrades
 
 
 ### The Heir (_the prince/ess_)
