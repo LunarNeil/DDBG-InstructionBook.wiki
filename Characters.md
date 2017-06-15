@@ -12,9 +12,13 @@ Description
 * Honor:
 * Money:
 * Health:
+* Movement:
 * Portfolio:
 ### Warlord Abilities
-### Warlord Upgrades
+Special Abilities and Upgrades
+
+### Warlord Rules
+Special Rules
 
 
 ### The Heir (_the prince/ess_)
