@@ -21,7 +21,6 @@ Special Rules
 ### _Warlord Honors_
 Starting Honors and Titles
 
-***
 ## The Heir (_the prince/ess_)
 Description
 * Honor:
