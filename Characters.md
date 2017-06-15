@@ -9,15 +9,17 @@
 
 ## The Warlord (_the duke_)
 Description
-* Honor:
-* Money:
-* Health:
-* Movement:
-* Portfolio:
+* Honor: 5
+* Money: 10
+* Health: 10
+* Portfolio: *_The Book of War_*
 ### _Warlord Abilities_
-Special Abilities and Upgrades
+* Ability 1
+* Ability 2
+* Ability 3
 ### _Warlord Rules_
-Special Rules
+* Special Rule 1
+* Special Rule 1
 ### _Warlord Honors_
 Starting Honors and Titles
 
