@@ -16,9 +16,10 @@ Description
 * Portfolio:
 ### Warlord Abilities
 Special Abilities and Upgrades
-
 ### Warlord Rules
 Special Rules
+### Warlord Honors
+Starting Honors and Titles
 
 
 ### The Heir (_the prince/ess_)
