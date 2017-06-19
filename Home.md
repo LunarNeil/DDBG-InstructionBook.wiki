@@ -7,7 +7,8 @@ Abilities for the Heroic Representatives have to exist beyond the Representative
 This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.
 
 ## Printable Box Breakdown
-* [[Characters]]
+* [[Heroes]]
+* [[Minor Characters]]
 * [[Rule Books]]
 * [[Card Decks]]
 * [[Tokens]]
