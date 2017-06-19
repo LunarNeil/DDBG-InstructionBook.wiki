@@ -22,7 +22,7 @@ Description
 #### _Warlord Honors_
 Starting Honors and Titles
 
-#### _Warlord Setup Assets_
+##### Warlord Setup Assets
 * Honor: 5
 * Money: 10
 * Portfolio: *_The Book of War_*
