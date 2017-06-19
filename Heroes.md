@@ -15,7 +15,8 @@ Description
 * Movement:
 * Health: 
 
-#### _Warlord Rules_
+#### _Warlord Progression_
+* Honor Track
 * Special Rule 1
 * Special Rule 2
 
