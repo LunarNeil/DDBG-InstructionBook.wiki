@@ -9,34 +9,24 @@
 
 ## The Warlord (_the duke_)
 Description
-* Honor: 5
-* Money: 10
-* Health: 10
-* Portfolio: *_The Book of War_*
 ### _Warlord Abilities_
-* Ability 1
-* Ability 2
-* Ability 3
+* Combat:
+* Movement:
+* Health: 
+
 ### _Warlord Rules_
 * Special Rule 1
 * Special Rule 1
+
 ### _Warlord Honors_
 Starting Honors and Titles
 
-## The Heir (_the prince/ess_)
-Description
-* Honor:
-* Money:
-* Health:
-* Movement:
-* Portfolio:
-### _Heir Abilities_
-Special Abilities and Upgrades
-### _Heir Rules_
-Special Rules
-### _Heir Honors_
-Starting Honors and Titles
+### _Warlord Setup Assets_
+* Honor: 5
+* Money: 10
+* Portfolio: *_The Book of War_*
 
+## The Heir (_the prince/ess_)
 ## The Chancellor (_the bastard_)
 ## The Sage (_the priest_)
 ## The Adventurer (_the mercenary_)
