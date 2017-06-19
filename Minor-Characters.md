@@ -1,4 +1,4 @@
-### Sten Axebeard (_the generic_)
+## Sten Axebeard (_the generic_)
 Fluff text
 
 #### _Abilities_
