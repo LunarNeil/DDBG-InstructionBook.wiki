@@ -1,4 +1,23 @@
+* **The Warlord** (_the guard_)
+* **The Heir** (_the prophet_)
+* **The Chancellor** (_the courtier_)
+* **The Sage** (_the senator_)
+* **The Adventurer** (_the mercenary_)
+* **The Banker** (_the trader_)
+* **The Merchant** (_the shopkeeper_)
+* **The Revolutionary** (_the inkeeper_)
+
+## Sten Axebeard (_the poet_)
+## Sten Axebeard (_the smith_)
+## Sten Axebeard (_the foreman_)
+## Sten Axebeard (_the trader_)
+## Sten Axebeard (_the rogue_)
+## Sten Axebeard (_the guard_)
+## Sten Axebeard (_the _)
 ## Sten Axebeard (_the generic_)
+## Sten Axebeard (_the generic_)
+## Sten Axebeard (_the courtier_)
+## Sten Axebeard (_the politician_)
 Fluff text
 
 #### _Abilities_
