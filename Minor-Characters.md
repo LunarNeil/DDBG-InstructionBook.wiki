@@ -1,38 +1,34 @@
 # Locations
 
-### The Noble Quarter
-* **the politician** Government seat
-* the courtier Government seat Sten Axebeard (_the physician_) Hospital
-* the priest Church
-* the monk Monastery
-* Sten Axebeard (_the guard_) Fortification
-* Sten Axebeard (_the poet_) University
+* Government seat
+* Hospital
+* Church
+* Monastery
+* Fortifications
+* University
 * Offices
 * Baths
 * Vault
 * Bridge
-### The Town
-* the trader Roofed Market
-* **The Merchant** (_the shopkeeper_)
-* Foreign Merchant housing
+* Roofed Market
+* Shops
+* Foreign Merchant Housing
 * Guild Hall
 * Workshops, Mill
-* Sten Axebeard (_the smith_) Workshops, Smithy
+* Workshops, Smithy
 * Workshops, Masonry
 * Workshops, Carpentry
 * Workshops, Baker
-* Workshops, Beer (Tavern)
+* Workshops, Beer
+* Inn/Tavern
 * Tithe Barn
 * Warehouse 
 * Stables
 * Kennel
-### The Dust District
-* Sten Axebeard (_the foreman_)
-* Inn
 * Foundry
 * Furnace
 * Factory
-* (_the rogue_) Almshouse
+* Almshouse
 
 #### _Abilities_
 * Gold:
