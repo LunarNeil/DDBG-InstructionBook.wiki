@@ -1,41 +1,38 @@
-* **The Warlord** (_the guard_)
-* **The Heir** (_the prophet_)
-* **The Chancellor** (_the courtier_)
-* **The Sage** (_the senator_)
-* **The Adventurer** (_the mercenary_)
-* **The Banker** (_the trader_)
-* **The Merchant** (_the shopkeeper_)
-* **The Revolutionary** (_the inkeeper_)
+# Locations
 
+### The Noble Quarter
 * **the politician** Government seat
 * the courtier Government seat Sten Axebeard (_the physician_) Hospital
-* the trader Roofed Market
 * the priest Church
 * the monk Monastery
-* (_the rogue_) Almshouse
 * Sten Axebeard (_the guard_) Fortification
 * Sten Axebeard (_the poet_) University
-* Sten Axebeard (_the foreman_)
-* Bridge
-* Foreign Merchant housing
 * Offices
-* Stables
-* Kennel
 * Baths
-* Warehouse 
-* Tithe Barn
 * Vault
+* Bridge
+### The Town
+* the trader Roofed Market
+* **The Merchant** (_the shopkeeper_)
+* Foreign Merchant housing
+* Guild Hall
 * Workshops, Mill
 * Sten Axebeard (_the smith_) Workshops, Smithy
 * Workshops, Masonry
 * Workshops, Carpentry
 * Workshops, Baker
 * Workshops, Beer (Tavern)
+* Tithe Barn
+* Warehouse 
+* Stables
+* Kennel
+### The Dust District
+* Sten Axebeard (_the foreman_)
 * Inn
-* Guild Hall
 * Foundry
 * Furnace
 * Factory
+* (_the rogue_) Almshouse
 
 #### _Abilities_
 * Gold:
