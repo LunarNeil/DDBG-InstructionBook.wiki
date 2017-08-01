@@ -43,6 +43,17 @@ This reinforces player agency but keeps people from losing control of portions o
 * Marginalize the Population
 * Increase Military Spending
 
+## Game Mechanics Box
+* Upkeep Phase that mulches money and checks status of workers and systems. Meeples on squares may level up, get paid, transform, or rebel. Rules dictating the placement of workers create a simulation of pressures on society.
+
+* Meeples that identify class and ideology.
+* Timed turns with a day/night cycle, though indoors, so mostly a workday cycle.
+* Start with erodible democratic institutions like a Senate and a Council.
+* Coal, Steel, Gold, Treasure, Labor, Time -- the economy.
+* Iron, Blood, Gold, Fire, Honor -- the attributes
+
+
+
 ## Printable Box Breakdown
 * [[Heroes]]
 * [[Minor Characters]]
