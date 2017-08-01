@@ -6,18 +6,31 @@ Abilities for the Heroic Representatives have to exist beyond the Representative
 
 This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.
 
-* Powerful central authority has all the portfolios.
+* Powerful central authority (King) has all the portfolios and vast powers.
 * Portfolios must be transferable.
-* Assignment of individuals to positions of importance.
+* Divide up the populace into Factional Interest groups.
+* Many state actors capable of vying for power.
+* Players can win if their goals are repeatedly successful.
 * Competition between autocratic and democratic impulses.
-* Divide up the populace into interest groups.
+* Small areas of authority that grow by power transfer.
+* Creation of a bureaucratic state.
+* State functions are not automated, must be actively maintained.
+* Gold and resources are not automatically generated, must be created.
+* Resources to create positive outcomes are limited.
+* Positive outcomes required to avoid threats and maintain power.
+* Assignment of individuals to positions of importance.
+* Internal and external threats keep state unbalanced.
 * Build a game board from the center using Catan tiles.
 * Gold greases all the wheels.
 * Wealth generation comes from conquest or mining.
+* Destroy security in the workplace.
 * Economic redesign allows for wealth redistribution.
+* Financialization of the Economy.
+* Board created by tile placement.
+* Board shows the Game State.
+* Meeples placed on board like worker placement.
 
 ## Principles of the Concentration of Wealth and Power
-
 * Reduce Democracy
 * Shape Ideology
 * Redesign the Economy
@@ -28,6 +41,7 @@ This reinforces player agency but keeps people from losing control of portions o
 * Keep the Rabble in line
 * Manufacture Consent
 * Marginalize the Population
+* Increase Military Spending
 
 ## Printable Box Breakdown
 * [[Heroes]]
