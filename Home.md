@@ -6,6 +6,29 @@ Abilities for the Heroic Representatives have to exist beyond the Representative
 
 This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.
 
+* Powerful central authority has all the portfolios.
+* Portfolios must be transferable.
+* Assignment of individuals to positions of importance.
+* Competition between autocratic and democratic impulses.
+* Divide up the populace into interest groups.
+* Build a game board from the center using Catan tiles.
+* Gold greases all the wheels.
+* Wealth generation comes from conquest or mining.
+* Economic redesign allows for wealth redistribution.
+
+## Principles of the Concentration of Wealth and Power
+
+* Reduce Democracy
+* Shape Ideology
+* Redesign the Economy
+* Shift the Burden
+* Attack Solidarity
+* Run the Regulators
+* Engineer Elections
+* Keep the Rabble in line
+* Manufacture Consent
+* Marginalize the Population
+
 ## Printable Box Breakdown
 * [[Heroes]]
 * [[Minor Characters]]
