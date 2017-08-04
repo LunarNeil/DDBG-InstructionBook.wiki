@@ -45,8 +45,10 @@ This reinforces player agency but keeps people from losing control of portions o
 
 ## Game Mechanics Box
 * Upkeep Phase that mulches money and checks status of workers and systems. Meeples on squares may level up, get paid, transform, or rebel. Rules dictating the placement of workers create a simulation of pressures on society.
-
+* Politicians/Leaders/Representatives whose votes can be purchased or influenced by money. Possibly a limited number of seats, which must be won, and that is where the influence of money comes in. Some politicians will be easy to pay off, some will be harder. Some will be more popular, some less. Some have strong views, some will have weaker views. Some will have a higher amount of loyalty, some less. This will naturally lead to the senate being filled primarily by those who are most advantageous to the people in power, or the people who have the money capable of getting them elected.
 * Meeples that identify class and ideology.
+* Rings that identify the ones in charge of the Dwarves as well as the Goblins?
+* Conquered Goblin Horde becomes a colonized force?
 * Timed turns with a day/night cycle, though indoors, so mostly a workday cycle.
 * Start with erodible democratic institutions like a Senate and a Council.
 * Coal, Steel, Gold, Treasure, Labor, Time -- the economy.
