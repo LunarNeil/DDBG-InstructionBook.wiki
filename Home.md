@@ -47,14 +47,16 @@ This reinforces player agency but keeps people from losing control of portions o
 * Upkeep Phase that mulches money and checks status of workers and systems. Meeples on squares may level up, get paid, transform, or rebel. Rules dictating the placement of workers create a simulation of pressures on society.
 * Politicians/Leaders/Representatives whose votes can be purchased or influenced by money. Possibly a limited number of seats, which must be won, and that is where the influence of money comes in. Some politicians will be easy to pay off, some will be harder. Some will be more popular, some less. Some have strong views, some will have weaker views. Some will have a higher amount of loyalty, some less. This will naturally lead to the senate being filled primarily by those who are most advantageous to the people in power, or the people who have the money capable of getting them elected.
 * Meeples that identify class and affiliation. For example, the labor class is one group, but made up of two groups: Hammers and Pickaxed. So things that effect the labor class will effect both, but there's room to break up their solidarity. In addition to the generic members of each class are unique models that represent one of the important characters--the ones paired with AI cards that help to dictate their actions. These characters can be taken as player characters, and may be affiliated with a class or a faction, or they may be totally independent in some rare cases. Some are leaders of their factions and can swing opinion in the favor of those who maintain their loyalty.
-* 1- Labor Class, Hammer Workers
-* 2- Labor Class, Pickaxe Workers
+* 1- Laborers with Hammers
+* 2- Laborers with Pickaxes
 * 3- Warrior Elite
 * 4- Capitalists
-* 5- House of Stone (Hastings)
-* 6- House of Iron (Greys)
-* Rings that identify the ones in charge of the Dwarves as well as the Goblins?
-* Conquered Goblin Horde becomes a colonized force?
+* 5- Noble House of Iron (Greys)
+* 6- Noble House of Stone (Hastings)
+* 7- Noble House of Gold (King's House)
+* Faction breakdown: House of Gold - King, Heir, Warlord. House of Stone - Blank. House of Iron - Blank. Capitalists - Merchant, Banker. Warrior Elite - Warlord. Laborers - Revolutionary.
+* Rings that identify the ones in charge of the Dwarves as well as the Goblins? Maybe even rings for each of the Houses? It might make sense to have a special signet ring for each of the factions, but some other object that denotes seniority within the faction might make sense. The workers and the warriors basically just serve the state, though in different ways, and the capitalists serve themselves, so those factions may have nominal leadership but not a unique factional authority.
+* Conquered Goblin Horde becomes a colonized people?
 * Timed turns with a day/night cycle, though indoors, so mostly a workday cycle.
 * Start with erodible democratic institutions like a Senate and a Council.
 * Coal, Steel, Gold, Treasure, Labor, Time -- the economy.
