@@ -1,7 +1,8 @@
 # Unique Characters
-King
-Heir
-Warlord
+### Royal House
+* King
+* Heir
+* Warlord
 
 
 # Locations
