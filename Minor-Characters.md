@@ -1,5 +1,10 @@
-# Locations
+# Unique Characters
+King
+Heir
+Warlord
 
+
+# Locations
 * Government seat
 * Hospital
 * Church
