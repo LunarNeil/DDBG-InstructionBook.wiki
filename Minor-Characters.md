@@ -1,9 +1,19 @@
-# Unique Characters
+# Unique Characters and Character Factions
 ### Royal House
 * King
 * Heir
 * Warlord
 
+### House of Stone
+* Sage
+
+### House of Gold
+* Chancellor
+
+### The People
+* Merchant
+* Banker
+* Revolutionary
 
 # Locations
 * Government seat
