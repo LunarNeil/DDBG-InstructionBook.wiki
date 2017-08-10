@@ -51,10 +51,10 @@ This reinforces player agency but keeps people from losing control of portions o
 * 2- Laborers with Pickaxes
 * 3- Warrior Elite
 * 4- Capitalists
-* 5- Noble House of Iron (Greys)
+* 5- Noble House of Gold (Greys)
 * 6- Noble House of Stone (Hastings)
-* 7- Noble House of Gold (King's House)
-* Faction breakdown: House of Gold - King, Heir, Warlord. House of Stone - Blank. House of Iron - Blank. Capitalists - Merchant, Banker. Warrior Elite - Warlord. Laborers - Revolutionary.
+* 7- Noble House of Iron (King's House)
+* Faction breakdown: House of Iron - King, Heir, Warlord. House of Stone - Sage. House of Gold - Chancellor. Capitalists - Merchant, Banker. Warrior Elite - Warlord. Laborers - Revolutionary.
 * Rings that identify the ones in charge of the Dwarves as well as the Goblins? Maybe even rings for each of the Houses? It might make sense to have a special signet ring for each of the factions, but some other object that denotes seniority within the faction might make sense. The workers and the warriors basically just serve the state, though in different ways, and the capitalists serve themselves, so those factions may have nominal leadership but not a unique factional authority.
 * Conquered Goblin Horde becomes a colonized people?
 * Timed turns with a day/night cycle, though indoors, so mostly a workday cycle.
