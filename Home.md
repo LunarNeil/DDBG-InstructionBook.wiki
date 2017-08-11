@@ -55,11 +55,13 @@ This reinforces player agency but keeps people from losing control of portions o
 * 6- Noble House of Stone (Hastings)
 * 7- Noble House of Iron (King's House)
 * Faction breakdown: House of Iron - King, Heir, Warlord. House of Stone - Sage. House of Gold - Chancellor. Capitalists - Merchant, Banker. Warrior Elite - Warlord. Laborers - Revolutionary.
+* Free Laborers go where they can find work, not where placed. Workers that have been contracted as employees are placed. Upkeep phase frees all labor to return to their camps. Employees return to their player's hand and free labor heads to the tavern or the shanty town.
+* Three Phases per Day. Workers are paid in Gold and Toil. Certain ratio of Toil to Resource required to produce resources. Modernization can reduce Toiling. Toil depresses workers, which is good for reducing their mobility and activity.
 * Rings that identify the ones in charge of the Dwarves as well as the Goblins? Maybe even rings for each of the Houses? It might make sense to have a special signet ring for each of the factions, but some other object that denotes seniority within the faction might make sense. The workers and the warriors basically just serve the state, though in different ways, and the capitalists serve themselves, so those factions may have nominal leadership but not a unique factional authority.
 * Conquered Goblin Horde becomes a colonized people?
 * Timed turns with a day/night cycle, though indoors, so mostly a workday cycle.
 * Start with erodible democratic institutions like a Senate and a Council.
-* Coal, Steel, Gold, Treasure, Labor, Time -- the economy.
+* Coal, Steel, Gold, Treasure, Labor, Time, Toil -- the economy and resources.
 * Iron, Blood, Gold, Fire, Honor -- the attributes
 
 
