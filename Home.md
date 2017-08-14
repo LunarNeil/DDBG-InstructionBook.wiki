@@ -60,6 +60,8 @@ This reinforces player agency but keeps people from losing control of portions o
 * Rings that identify the ones in charge of the Dwarves as well as the Goblins? Maybe even rings for each of the Houses? It might make sense to have a special signet ring for each of the factions, but some other object that denotes seniority within the faction might make sense. The workers and the warriors basically just serve the state, though in different ways, and the capitalists serve themselves, so those factions may have nominal leadership but not a unique factional authority.
 * Conquered Goblin Horde becomes a colonized people?
 * Timed turns with a day/night cycle, though indoors, so mostly a workday cycle.
+* Misery Meter that measures the total aggregate misery and anger of the workforce. Also a Toil/Stability Gauge which measures if the workforce receives a "shock" that creates a sudden increase or decrease in misery, which lowers stability.
+* Combat Results Table that actually is a Labor Results Table. Two vectors are "Number of Workers" and "Production Quota" with the intersection saying how much Toil is generated and if any events need to be rolled. This is not a very pretty system, but allows for a flexible labor v toil relationship that still gives a graduated series of output levels to be hit. May end up being too clunky, but not a bad place to start.
 * Start with erodible democratic institutions like a Senate and a Council.
 * Coal, Steel, Gold, Treasure, Labor, Time, Toil -- the economy and resources.
 * Iron, Blood, Gold, Fire, Honor -- the attributes
