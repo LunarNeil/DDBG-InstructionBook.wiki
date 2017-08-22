@@ -65,8 +65,9 @@ This reinforces player agency but keeps people from losing control of portions o
 * Misery Meter that measures the total aggregate misery and anger of the workforce. Also a Toil/Stability Gauge which measures if the workforce receives a "shock" that creates a sudden increase or decrease in misery, which lowers stability.
 * Combat Results Table that actually is a Labor Results Table. Two vectors are "Number of Workers" and "Production Quota" with the intersection saying how much Toil is generated and if any events need to be rolled. This is not a very pretty system, but allows for a flexible labor v toil relationship that still gives a graduated series of output levels to be hit. May end up being too clunky, but not a bad place to start.
 * Start with erodible democratic institutions like a Senate and a Council.
-* Coal, Steel, Gold, Treasure, Labor, Time, Toil -- the economy and resources.
 * Iron, Blood, Gold, Fire, Honor -- the attributes
+* Possible resource list: Iron (ore) - Coal (fuel) - Steel (worked) - Gold (treasure) - Gear (made) - Food (and beer) - Time (of course).
+* 
 
 
 
