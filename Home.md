@@ -66,8 +66,7 @@ This reinforces player agency but keeps people from losing control of portions o
 * Combat Results Table that actually is a Labor Results Table. Two vectors are "Number of Workers" and "Production Quota" with the intersection saying how much Toil is generated and if any events need to be rolled. This is not a very pretty system, but allows for a flexible labor v toil relationship that still gives a graduated series of output levels to be hit. May end up being too clunky, but not a bad place to start.
 * Start with erodible democratic institutions like a Senate and a Council.
 * Iron, Blood, Gold, Fire, Honor -- the attributes
-* Possible resource list: Iron (ore) - Coal (fuel) - Steel (worked) - Gold (treasure) - Gear (made) - Food (and beer) - Time (of course).
-* 
+* Possible resource list: Iron (ore) - Coal (fuel) - Wood (fuel) - Steel (worked) - Gold (treasure) - Gear (made) - Food (mainteance) - Whiskey (booze) - Time (of course).
 
 
 
