@@ -1,3 +1,14 @@
+# Tile Elements
+* Control Points (ie leader squares)
+* Worker Place Squares
+* Resource Stockpile
+* Condition Tracker
+* Morale Gauge
+* Attitude Compass
+* Passages
+* Trade Routes
+* Construction Rubble
+
 # Map Tiles: The Map of the Outside
 * Green Fields
 * Fortifications
