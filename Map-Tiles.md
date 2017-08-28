@@ -1,13 +1,26 @@
+Begin Day -> Draw Event Card -> Start Work Timer -> Place Elites in Positions -> Place Workers in Work -> Allocate Free Labor -> Conduct Day Business -> Timer Runs Out -> Begin Evening -> Move Elites -> Optional: Declare Overtime -> Cash Out Labor -> Allocate Free Labor to Rest -> Resolve Upkeep -> Begin Night -> Move Elites -> Allocate All Labor to Lodgings -> Resolve the Darkness -> Begin Day
+
+# Working Class Upkeep Tiles
+* Healing Church (healing, alms, religion, free food)
+* Tavern (food, drink, organizing)
+* Slum Lodging (rest)
+* Streets (free rest)
+* Slum Fountain (free drink)
+
+# Elite Class Upkeep Tiles
+* 
+* Town Lodging
+
 # Tile Elements
+* New Construction Placeholder
 * Control Points (ie leader squares)
 * Worker Place Squares
 * Resource Stockpile
-* Condition Tracker
-* Morale Gauge
-* Attitude Compass
-* Passages
+* Conditions Tracker
+* Labor Class Revolt Tracker
+* Elite Class Loyalty Tracker
+* Connecting Passages
 * Trade Routes
-* Construction Rubble
 
 # Map Tiles: The Map of the Outside
 * Green Fields
