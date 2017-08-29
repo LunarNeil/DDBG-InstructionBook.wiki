@@ -10,11 +10,11 @@
 * Position Security Forces
 * Move Elites
 * In Session: House of Commoners
-* Resolve Day Business: Collect Production -> Cash Out Labor -> Pay Upkeep -> Draw Scheme Cards 
+* Resolve Day Business: Tally Production -> Cash Out Labor -> Pay Upkeep -> Draw Scheme Cards 
 * **Begin Night Phase**
 * Position Security Forces
 * Move Elites
-* Resolve the Darkness: Return Labor to Lodgings -> Tally Morale -> Place Scheme Cards
+* Resolve the Darkness: Return Labor to Lodgings -> Adjust Morale Trackers -> Place Scheme Cards
 * Reveal Enemy Movement
 
 # Working Class Upkeep Tiles
