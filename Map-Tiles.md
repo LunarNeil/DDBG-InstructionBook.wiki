@@ -1,17 +1,21 @@
 ## Turn Flow
 * **Begin Day Phase**
-* Optional: Position Security Forces
-* Optional: Move Elites
+* Interrupt: Declare Royal Edict
+* Position Security Forces
+* Move Elites
+* In Session: House of Lords
 * Conduct Day Business: Start Work Timer -> Draw Event Card -> Place Employees -> Allocate Free Labor
 * **Begin Evening Phase**
-* Optional: Position Security Forces
-* Optional: Move Elites
-* Optional: Declare Overtime
-* Resolve Day Business: Collect Production -> Cash Out Labor -> Allocate Free Labor to Rest -> Resolve Upkeep 
+* Interrupt: Declare Labor Overtime
+* Position Security Forces
+* Move Elites
+* In Session: House of Commoners
+* Resolve Day Business: Collect Production -> Cash Out Labor -> Pay Upkeep -> Draw Scheme Cards 
 * **Begin Night Phase**
-* Optional: Position Security Forces
-* Optional: Move Elites
-* Allocate All Labor to Lodgings -> Resolve the Darkness -> Begin Day
+* Position Security Forces
+* Move Elites
+* Resolve the Darkness: Return Labor to Lodgings -> Tally Morale -> Place Scheme Cards
+* Reveal Enemy Movement
 
 # Working Class Upkeep Tiles
 * Healing Church (healing, alms, religion, free food)
