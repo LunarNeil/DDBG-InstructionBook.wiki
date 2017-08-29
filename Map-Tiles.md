@@ -1,4 +1,17 @@
-Begin Day -> Draw Event Card -> Start Work Timer -> Place Elites in Positions -> Place Workers in Work -> Allocate Free Labor -> Conduct Day Business -> Timer Runs Out -> Begin Evening -> Move Elites -> Optional: Declare Overtime -> Cash Out Labor -> Allocate Free Labor to Rest -> Resolve Upkeep -> Begin Night -> Move Elites -> Allocate All Labor to Lodgings -> Resolve the Darkness -> Begin Day
+## Turn Flow
+* **Begin Day Phase**
+* Optional: Position Security Forces
+* Optional: Move Elites
+* Conduct Day Business: Start Work Timer -> Draw Event Card -> Place Employees -> Allocate Free Labor
+* **Begin Evening Phase**
+* Optional: Position Security Forces
+* Optional: Move Elites
+* Optional: Declare Overtime
+* Resolve Day Business: Collect Production -> Cash Out Labor -> Allocate Free Labor to Rest -> Resolve Upkeep 
+* **Begin Night Phase**
+* Optional: Position Security Forces
+* Optional: Move Elites
+* Allocate All Labor to Lodgings -> Resolve the Darkness -> Begin Day
 
 # Working Class Upkeep Tiles
 * Healing Church (healing, alms, religion, free food)
