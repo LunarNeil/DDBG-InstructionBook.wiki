@@ -33,7 +33,7 @@ It may be that some sites cannot be placed on naked table, and must replace exis
 
 The downside is that it completely separates the slum from the town, which is a questionable mechanic and may lead to an obviously artificial division.
 
-### Option: Gentrification and Site Clearing Mechanics
+## (Other Options: Gentrification and Site Clearing Mechanics)
 One method for steering development would be to encourage structures to follow a pattern of gentrification, which is to say, that expensive structures would be built on top of less expensive ones and cause the relocation of the labor classes as the town develops.
 
 This could be done in two ways. First, all development would follow this pattern, causing a Town Sprawl effect that spreads from the wealthy center. Second, town development alone could follow this pattern, causing the early game "slums" to be gradually replaced until the elite structures press up against the city walls and the labor class only exists outside.
