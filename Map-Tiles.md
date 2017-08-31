@@ -40,6 +40,11 @@ This could be done in two ways. First, all development would follow this pattern
 
 The second method is the most interesting, but is more labor intensive. The first is a simple method of forcing elites to cannibalize the labor class structures, but creates a level of unnecessary book-keeping that may not even do anything at all.
 
+## Destroying Tiles
+Tiles are generally immune from damage, but in some situations it may be reasonable to have them destroyed (discarded) or replaced (temporarily or permanently) by another tile. This is not a core concept, but there may be some enemies or events which suggest map disruption as a logical consequence.
+
+It may also be that single hex "damage tokens" can be placed on hexes to represent damage taken, to prohibit workers from laboring that hex, or to bar it as a passageway. One example would be a "rubble pile" token that bars dwarf passage but allows The Darkness or Goblins to pass through normally. This might happen after a cave-in, or it might be placed on top of a "wall" to represent a section of it being compromised. 
+
 ## Turn Flow
 * **Begin Day Phase**
 * Interrupt: Declare Royal Edict
