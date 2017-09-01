@@ -1,3 +1,29 @@
+# Map Tile Features
+## Tile Shape
+## Construction Cost
+## Adjacency Limits
+## Connections
+## Places (Work Square)
+## Places (Control Square)
+## Places (Upgrade Square)
+## Control Bonus
+## Labor Conversion
+## Status Tracker
+## Banner Pole
+
+## Resource Stockpile
+## 
+
+New Construction Placeholder
+Control Points (ie leader squares)
+Worker Place Squares
+Resource Stockpile
+Conditions Tracker
+Labor Class Revolt Tracker
+Elite Class Loyalty Tracker
+Connecting Passages
+Trade Routes
+
 # Map Tile Placement Mechanic
 Tiles are placed to set up the starting board, this is considered part of the **_Expedition Phase_** that opens the game. Once the expedition phase ends and the game begins properly, tiles are placed on the board following a _Construction Job_ or as an Event result. Sometimes the two can be conjoined -- routine construction of a new section of the iron mine can breach a hidden passage, resulting in several additional tiles being added to the board.
 
