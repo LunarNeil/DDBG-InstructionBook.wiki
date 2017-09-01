@@ -8,11 +8,9 @@
 ## Places (Upgrade Square)
 ## Control Bonus
 ## Labor Conversion
+## Resource Stockpile
 ## Status Tracker
 ## Banner Pole
-
-## Resource Stockpile
-## 
 
 New Construction Placeholder
 Control Points (ie leader squares)
