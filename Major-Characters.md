@@ -1,3 +1,5 @@
+# Full Character List
+
 * K **The King** (_the king_)
 * W **The Warrior** (_the duke_)
 * H **The Heir** (_the prince/ess_)
@@ -7,6 +9,43 @@
 * M **The Merchant** (_the merchant_)
 * R **The Revolutionary** (_the philosopher_)
 * T **The Thief** (_the philosopher_)
+
+# The Primary Characters
+These are the characters around which the game is based. They have the most expansive portfolios, the broadest power base, and the most paths to victory. Each of these characters helps to manage an important game sub-system. None of them are essential, but these are the most important characters for the sake of balance and design.
+
+#### **The King** (_the king_)
+The King is the King, and it's good to be the King. Except in this game, where the ailing King starts off at the strongest point they will be for the rest of the game. Normally automated, the King could also be played, and in either case the goal of the King is to remain in power and defeat the darkness that haunts the mine. Success in this quest would lift his curse and bring greatness back to his rule.
+
+#### **The Warrior** (_the duke_)
+The Warrior is a warlord, and probably a relative to the King, such as a brother. They are a strong leader, but maybe a bit too strong, as they naturally skew toward autocracy and not democracy. Their capability for warfare makes them essential for the defense of the realm while also being a major destabilizing influence in the politics of the mountain kingdom. Natural faction leader of the "Iron" favoring voters.
+
+The Warrior manages the combat system as a whole and has personal control over the **War Deck**, which determines the outcome of combat encounters. This allows the Warrior to reduce the impartiality of the combat system, which makes them an even more successful general than they would be normally.
+
+#### **The Heir** (_the prince/ess_)
+The Heir is the natural heir to the throne, but is also young and inexperienced. They are probably also female in an implicit patriarchy, which makes them have a legal right to rule despite carrying a cultural handicap in the fight for the throne. The Heir has all the natural gifts needed to be a great ruler, but must gain experience before they reveal themselves. They will be lucky if they survive to do so. Natural faction leader of the "Blood" favoring voters.
+
+The Heir manages the 
+
+#### **The Mage** (_the bastard_)
+The Mage always begins as the adviser to the king, and is a schemer and spymaster. While it would be sensible to call them the "Rogue" that could create a degree of overlap with the "Thief" character, and it diminishes the bureaucratic strategics that this character is meant to perform from the chancellorship. The Mage sits just outside legitimacy, and has no obvious faction alliances beyond the King, but is too powerful a vote-manipulator to simply cast out of the administration for the crime of being sneaky and creepy.
+
+The Mage manages
+
+#### **The Cleric** (_the priest_)
+The Cleric is the voice of tradition and the law, and by extension an advocate for the power structure that the King rests atop. In fact, they begin the game as literally the advocate to the king, which is basically a legal scholar or lawyer position that works within the court system. This puts them in competition with the Mage for chancellery duties, but unaligned in the political faction wars. They are however directly opposed to the Revolutionary in the culture wars, and pull double duty as the religious and cultural propaganda minister for whomever they decide to serve.
+
+The Cleric manages the courts and legal system.
+
+#### **The Banker** (_the banker_)
+
+#### **The Revolutionary** (_the philosopher_)
+
+# The Secondary Characters
+These are core character variants that add competition for the existing portfolios, which complicates the consolidation of power. For this reason, secondary characters are often hybrids that can rise through the ranks and gain power from multiple portfolios.
+
+#### **The Adventurer** (_the mercenary_) -- hybrid of warlord and heir
+#### **The Merchant** (_the merchant_) -- hybrid of banker and revolutionary
+#### **The Thief** (_expansion_) -- hybrid of mage and cleric
 
 ## The Warlord (_the duke_)
 Description
