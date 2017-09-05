@@ -48,8 +48,8 @@ The Banker manages the economy and upkeep system and has personal control over t
 # The Secondary Characters
 These are core character variants that add competition for the existing portfolios, which complicates the consolidation of power. For this reason, secondary characters are often hybrids that can rise through the ranks and gain power from multiple portfolios.
 
-#### **The Adventurer** (_the mercenary_) -- hybrid of warlord and heir
 #### **The Merchant** (_the merchant_) -- hybrid of banker and revolutionary
+#### **The Adventurer** (_the mercenary_) -- hybrid of warlord and heir
 #### **The Thief** (_expansion_) -- hybrid of mage and cleric
 
 ## The Warlord (_the duke_)
