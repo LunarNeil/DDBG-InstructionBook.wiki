@@ -72,6 +72,7 @@ This reinforces player agency but keeps people from losing control of portions o
 
 ## Printable Box Breakdown
 * [[Heroes]]
+* [[Major Characters]]
 * [[Minor Characters]]
 * [[Rule Books]]
 * [[Card Decks]]
