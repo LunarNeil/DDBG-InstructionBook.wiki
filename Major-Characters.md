@@ -21,7 +21,7 @@ The King manages the __.
 #### **The Warrior** (_the duke_)
 The Warrior is a warlord, and probably a relative to the King, such as a brother. They are a strong leader, but maybe a bit too strong, as they naturally skew toward autocracy and not democracy. Their capability for warfare makes them essential for the defense of the realm while also being a major destabilizing influence in the politics of the mountain kingdom. Natural faction leader of the "Iron" favoring voters.
 
-The Warrior manages the combat system as a whole and has personal control over the **Book of War**, which determines the outcome of combat encounters. This allows the Warrior to reduce the impartiality of the combat system, which makes them an even more successful general than they would be normally.
+The Warrior manages the combat system as a whole and has personal control over the **Book of Iron**, which determines the outcome of combat encounters. This allows the Warrior to reduce the impartiality of the combat system, which makes them an even more successful general than they would be normally.
 
 #### **The Heir** (_the prince/ess_)
 The Heir is the natural heir to the throne, but is also young and inexperienced. They are probably also female in an implicit patriarchy, which makes them have a legal right to rule despite carrying a cultural handicap in the fight for the throne. The Heir has all the natural gifts needed to be a great ruler, but must gain experience before they reveal themselves. They will be lucky if they survive to do so. Natural faction leader of the "Blood" favoring voters.
@@ -33,11 +33,6 @@ The Mage always begins as the adviser to the king, and is a schemer and spymaste
 
 The Mage manages __.
 
-#### **The Cleric** (_the priest_)
-The Cleric is the voice of tradition and the law, and by extension an advocate for the power structure that the King rests atop. In fact, they begin the game as literally the advocate to the king, which is basically a legal scholar or lawyer position that works within the court system. This puts them in competition with the Mage for chancellery duties, but unaligned in the political faction wars. They are however directly opposed to the Revolutionary in the culture wars, and pull double duty as the religious and cultural propaganda minister for whomever they decide to serve.
-
-The Cleric manages the courts and legal system.
-
 #### **The Banker** (_the banker_)
 The Banker is a wealthy member of the vaguely defined middle class, financing the expedition to retake the mountain in exchange for property and titles. This is done during the expedition phase, and the other players can "buy" gold by discarding titles and properties from their lists. These are inherited by the Banker, who adds them to their substantial starting wealth and may become a member of the ruling aristocracy right from the start. They have no specific role in government, though they would make a good choice for the Chancellorship and are well suited for a seat on the Treasury Council.
 
@@ -48,9 +43,15 @@ The Banker manages the economy and upkeep system and has personal control over t
 # The Secondary Characters
 These are core character variants that add competition for the existing portfolios, which complicates the consolidation of power. For this reason, secondary characters are often hybrids that can rise through the ranks and gain power from multiple portfolios.
 
-#### **The Merchant** (_the merchant_) -- hybrid of banker and revolutionary
-#### **The Adventurer** (_the mercenary_) -- hybrid of warlord and heir
-#### **The Thief** (_expansion_) -- hybrid of mage and cleric
+#### **The Cleric** (_the priest_)
+The Cleric is the voice of tradition, with an audience and a pulpit to preach from. Despite sharing the victory path of a noble, their power stems from the ability to agitate the peasants in response to cultural shifts. These abilities overlap with functions of the legal system, and the Cleric will fit quite naturally into the role of Judge (and jury) with their ability to manipulate the votes of the common class and steer them toward action. They do have a narrow path to victory as an ally of the common people, but their fundamental commitment to tradition makes it difficult to subvert the power structure too much. Much easier is to insert yourself into it.
+
+The Cleric has no portfolio to manage, but they create additional hazard for breaking the legal system.
+
+#### **The Merchant** (_the merchant_)
+
+#### **The Adventurer** (_the mercenary_)
+#### **The Thief** (_expansion_)
 
 ## The Warlord (_the duke_)
 Description
