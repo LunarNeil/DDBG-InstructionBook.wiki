@@ -74,6 +74,7 @@ This reinforces player agency but keeps people from losing control of portions o
 * [[Heroes]]
 * [[Major Characters]]
 * [[Minor Characters]]
+* [[Titles]]
 * [[Rule Books]]
 * [[Card Decks]]
 * [[Tokens]]
