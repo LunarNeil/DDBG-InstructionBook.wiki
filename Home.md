@@ -1,3 +1,22 @@
+* Plot Deck: **_The Fall_** of the King (Expedition Setup)
+**REJECTED** --What is the Plot Deck for? This is a deck for setting up the base state of the board. This seems like a waste of cards, and could be relegated to expansion materials for a playable King. Instead, the expedition phase could be an actual phase of the game, without the need for extra cards. The "Choose Your Own Adventure" start can be saved for The House.
+
+* Plot Deck: **_The Storybook_** of the Heir (Progression to Dragonfire Lose State)
+**REJECTED** --This is an interesting "progression until the game over" mechanic that may not be necessary. The Darkness might be a more interesting core antagonist than a Dragon. It is the perfect low-budget monster as well since it needs no model and can justify all manner of crazy shenanigans. Removing the Dragonfire Deck means that there's no "progress to the end" deck, but such a job can be done by a similar (but more flexible) Dark Deck that covers all kinds of calamities and mountain events.
+
+* Plot Deck: **_The Manifesto_** of the Revolutionary (Progression to Uprising Lose State)
+**APPROVED** -- This is useful for giving the Uprising a verbose feel to its progression, with several states between complacency and open rebellion. But I think it is most valuable for handling the AI of the lower classes for those times when there is no labor-class representative, which would be often, so that the upper classes are not hit with a game-ending rebellion that comes from nowhere. This could be the **Book of Fire** and would work both as an "event deck" for the lower classes and as a tracker to move them further and further toward rebellion.
+ 
+* Rulebook: The Book of War (Combat Rules)
+* Rulebook: The Great Codex (Game Rules and Laws of Tradition)
+* Event Deck: The Book of Secrets (Random Events and Puzzles)
+* Event Deck: Goblin Drums (AI Deck for Goblin)
+* Event Deck: Fires From Below (AI Deck for Dragon)
+* Gear Deck: Dark Curses (Plot Twists applied to individual Characters)
+* Gear Deck: Glittering Treasures (Value-Add Treasures)
+* Gear Deck: Expendable Items or Equipment Upgrades
+
+
 The World Is Too Much With Us
 
 Welcome to the DDBG-InstructionBook wiki!
@@ -83,17 +102,7 @@ This reinforces player agency but keeps people from losing control of portions o
 * [[Map Tiles]]
 
 #### List of Mechanisms (card decks, rulebooks, meeple boards)
-* Plot Deck: **_The Fall_** of the King (Expedition Setup)
-* Plot Deck: **_The Storybook_** of the Heir (Progression to Dragonfire Lose State)
-* Plot Deck: **_The Manifesto_** of the Revolutionary (Progression to Uprising Lose State)
-* Rulebook: The Book of War (Combat Rules)
-* Rulebook: The Great Codex (Game Rules and Laws of Tradition)
-* Event Deck: The Book of Secrets (Random Events and Puzzles)
-* Event Deck: Goblin Drums (AI Deck for Goblin)
-* Event Deck: Fires From Below (AI Deck for Dragon)
-* Gear Deck: Dark Curses (Plot Twists applied to individual Characters)
-* Gear Deck: Glittering Treasures (Value-Add Treasures)
-* Gear Deck: Expendable Items or Equipment Upgrades
+* INSERT DECK LIST
 * Map Tiles: The Map of the Town
 * Map Tiles: The Map of the Mines
 * Map Tiles: The Map of the Dungeons
