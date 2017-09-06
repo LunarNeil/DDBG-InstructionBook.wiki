@@ -1,9 +1,26 @@
 * Plot Deck: **_The Fall_** of the King (Expedition Setup)
+* **REJECTED** --What is the Plot Deck for? This is a deck for setting up the base state of the board. This seems like a waste of cards, and could be relegated to expansion materials for a playable King. Instead, the expedition phase could be an actual phase of the game, without the need for extra cards. The "Choose Your Own Adventure" start can be saved for The House.
+
 * Plot Deck: **_The Storybook_** of the Heir (Progression to Dragonfire Lose State)
-* Plot Deck: **_The Newspaper** of the Revolutionary (Progression to Uprising Lose State)
+* **REJECTED** --This is an interesting "progression until the game over" mechanic that may not be necessary. The Darkness might be a more interesting core antagonist than a Dragon. It is the perfect low-budget monster as well since it needs no model and can justify all manner of crazy shenanigans. Removing the Dragonfire Deck means that there's no "progress to the end" deck, but such a job can be done by a similar (but more flexible) Dark Deck that covers all kinds of calamities and mountain events.
+
+* Plot Deck: **_The Manifesto_** of the Revolutionary (Progression to Uprising Lose State)
+* **APPROVED** -- This is useful for giving the Uprising a verbose feel to its progression, with several states between complacency and open rebellion. But I think it is most valuable for handling the AI of the lower classes for those times when there is no labor-class representative, which would be often, so that the upper classes are not hit with a game-ending rebellion that comes from nowhere. This could be the **Book of Fire** and would work both as an "event deck" for the lower classes and as a tracker to move them further and further toward rebellion.
+ 
+* Rulebook: The Book of War (Combat Rules)
+* **REVISED** -- Having a combat deck makes strategic combat possible. It also helps reduce the number of dice needed, possibly removing the need for dice at all. This deck could even be shared between combatants, so each side picks some cards from the war deck and resolves the battle quickly, then returns them to the deck. The single war deck could also be divided into two decks, allowing people to "create a maneuver" by combining one card from the Styles deck and one from the Moves deck. It may be easier, however, to combine a "leader" card with a "move" card and simplify matters a bit.
+
+* Rulebook: The Great Codex (Game Rules and Laws of Tradition)
+* **APPROVED** -- This is useful for giving the Uprising a verbose feel to its progression, with several states between complacency and open rebellion. But I think it is most valuable for handling the AI of the lower classes for those times when there is no labor-class representative, which would be often, so that the upper classes are not hit with a game-ending rebellion that comes from nowhere. This could work both as an "event deck" for the lower classes and as a tracker to move them further and further toward rebellion.
+
 * Event Deck: The Book of Secrets (Random Events and Puzzles)
-* Event Deck: Goblin Drums (AI Deck for Goblin)
 * Event Deck: Fires From Below (AI Deck for Dragon)
-* Event Deck: Motives (AI Deck for Townsfolk)
+* Gear Deck: Dark Curses (Plot Twists applied to individual Characters)
+* **REVISED** -- It makes a lot of sense to have a "bad news" deck to separate the calamities from the everyday occurrences, but we can even do better by combining this with the dragon deck and the curse deck. The result would be a deck of darkness, and it could put "The Darkness" into the forefront as our core antagonist. We can combine mysterious events, terrible consequences, and deliberate antagonism by the darkness itself together into a wonderful haunted mountain deck that doesn't so much count down toward doom as it does inevitably push the mountain into madness and revolt.
+
+* Event Deck: Goblin Drums (AI Deck for Goblin)
+* **APPROVED** -- The real question here isn't if we have an AI deck, which we need, but if the AI deck is designed to run the Goblins as a recurring threat or as a boss monster. I think there's certainly something to be said for either, and perhaps the best solution is to have the goblins come in an expansion. This would let us market the goblin horde as a new threat rather than the core threat, with new map tiles and expansion regions to explore, and it would give space to develop them into a unique opponent that says something different about how the goblins fit into a haunted mountain.
+
 * Gear Deck: Glittering Treasures (Value-Add Treasures)
 * Gear Deck: Expendable Items or Equipment Upgrades
+* **UNCONFIRMED** -- Gear decks would make sense for aiding in combat or while adventuring, and they could work similar to the combat deck. This would change gear from a currency to an "action" or modifier or consumable effect. This is not a bad way to handle gear, and it reduces the amount of necessary book-keeping when done this way. There is a big question, though, given how minimal the daily effect of gear might be: does it make sense to have gear at all, in any manner, other than circular little tokens that say (+1) and add a bonus to your attack or such? If it does, a gear deck is a good idea. If not, then tokens are good enough.
