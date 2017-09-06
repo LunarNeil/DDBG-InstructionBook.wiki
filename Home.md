@@ -3,6 +3,15 @@ Welcome to the DDBG-InstructionBook wiki!
 
 The World Is Too Much With Us
 
+## Game Overview
+Players control influential individuals within a society on the brink of collapse. The goal of the game is to ascend to supremacy (and potentially end the external threats to the society). Stresses come from the class struggles, economic hardships, and existential threats of the cursed mountain.
+
+Play is simultaneous but timed, with multiple phases per turn and a need to resolve crises before too much time passes to get done the other business of the day. Players take on administrative roles in the game, which helps speed play, but also leads to natural competition for power. Worker placement (mostly worker attraction) drives a complex economy that "filters up" through state-sharing hexes to create complicated resource-trading and influence-selling market dynamics, combined with a daily chance of disaster or invasion.
+
+The goal of all players is to do their job well enough to remain in it, undermine the efforts of others so that they themselves may be promoted, and to swell their power and influence to the point that they can force the "legal system" of the game to remove barriers to their ascension. Honor is a metric to measure cultural success, but the game uses a complex "victory scenario" model rather than points to determine when someone has managed to align the stars so that they can strike and emerge victorious.
+
+The main cycle of the game is driven by the independent but interconnected needs of the varying classes and power niches within the game all striving for the same ultimate goal of Kingship. Capitalists make money to buy influence and power, Nobles peddle influence for the money it takes to create legitimacy while Royalty try to undermine the nobility without becoming too obvious, and the lower classes are mostly powerless with the exception of the Union efforts that seek to undermine the entire economic model the society rests upon.
+
 ## Printable Box Breakdown
 * [[Heroes]]
 * [[Major Characters]]
@@ -14,6 +23,8 @@ The World Is Too Much With Us
 * [[Figures]]
 * [[Boards]]
 * [[Map Tiles]]
+
+
 
 Abilities for the Heroic Representatives have to exist beyond the Representatives because it's possible a game won't have all six of the Representatives.  Guilds without representation will still be present, but have no leadership and organization, and so must be able to get controlled via the Town structures.  But when those representatives are present then those structures must also be there, so the players own them, manage their economy, and posses special abilities to make them better or more efficient.
 
