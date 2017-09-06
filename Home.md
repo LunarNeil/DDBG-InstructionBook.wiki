@@ -23,7 +23,10 @@ The main cycle of the game is driven by the independent but interconnected needs
 * [[Tokens]]
 * [[Figures]]
 * [[Boards]]
+* [[Economic Pipelines]]
 * [[Map Tiles]]
+* [[Upkeep]]
+* [[Feedback Mechanisms]]
 
 
 
