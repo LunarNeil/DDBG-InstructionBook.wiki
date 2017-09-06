@@ -17,6 +17,7 @@ The main cycle of the game is driven by the independent but interconnected needs
 * [[Major Characters]]
 * [[Minor Characters]]
 * [[Titles]]
+* [[Laws and Traditions]]
 * [[Rule Books]]
 * [[Card Decks]]
 * [[Tokens]]
