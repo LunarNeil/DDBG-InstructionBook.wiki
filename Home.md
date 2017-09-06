@@ -1,3 +1,6 @@
+
+Welcome to the DDBG-InstructionBook wiki!
+
 The World Is Too Much With Us
 
 ## Printable Box Breakdown
@@ -11,8 +14,6 @@ The World Is Too Much With Us
 * [[Figures]]
 * [[Boards]]
 * [[Map Tiles]]
-
-Welcome to the DDBG-InstructionBook wiki!
 
 Abilities for the Heroic Representatives have to exist beyond the Representatives because it's possible a game won't have all six of the Representatives.  Guilds without representation will still be present, but have no leadership and organization, and so must be able to get controlled via the Town structures.  But when those representatives are present then those structures must also be there, so the players own them, manage their economy, and posses special abilities to make them better or more efficient.
 
