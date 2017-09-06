@@ -1,5 +1,17 @@
 The World Is Too Much With Us
 
+## Printable Box Breakdown
+* [[Heroes]]
+* [[Major Characters]]
+* [[Minor Characters]]
+* [[Titles]]
+* [[Rule Books]]
+* [[Card Decks]]
+* [[Tokens]]
+* [[Figures]]
+* [[Boards]]
+* [[Map Tiles]]
+
 Welcome to the DDBG-InstructionBook wiki!
 
 Abilities for the Heroic Representatives have to exist beyond the Representatives because it's possible a game won't have all six of the Representatives.  Guilds without representation will still be present, but have no leadership and organization, and so must be able to get controlled via the Town structures.  But when those representatives are present then those structures must also be there, so the players own them, manage their economy, and posses special abilities to make them better or more efficient.
@@ -67,20 +79,6 @@ This reinforces player agency but keeps people from losing control of portions o
 * Start with erodible democratic institutions like a Senate and a Council.
 * Iron, Blood, Gold, Fire, Honor -- the attributes
 * Possible resource list: Iron (ore) - Coal (fuel) - Wood (fuel) - Steel (worked) - Gold (treasure) - Gear (made) - Food (mainteance) - Whiskey (booze) - Time (of course).
-
-
-
-## Printable Box Breakdown
-* [[Heroes]]
-* [[Major Characters]]
-* [[Minor Characters]]
-* [[Titles]]
-* [[Rule Books]]
-* [[Card Decks]]
-* [[Tokens]]
-* [[Figures]]
-* [[Boards]]
-* [[Map Tiles]]
 
 #### List of Mechanisms (card decks, rulebooks, meeple boards)
 * INSERT DECK LIST
