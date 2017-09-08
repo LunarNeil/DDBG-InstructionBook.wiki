@@ -14,6 +14,7 @@ The main cycle of the game is driven by the independent but interconnected needs
 
 ## Printable Box Breakdown
 * [[Heroes]]
+* [[Factions]]
 * [[Major Characters]]
 * [[Minor Characters]]
 * [[Titles]]
