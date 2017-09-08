@@ -1,5 +1,7 @@
 Players take control of one of several small factions when they play this game. Each faction has several leaders, often one primary leader or **Hero** with a possible claim to the throne and two or more subordinates. The goal of the player is to elevate their faction to supremacy. This can be done by inheriting the crown through the laws of succession, claiming it by the right of strength, or seizing it after a popular uprising that replaces the monarchy with a republic.
 
+Factions are distinct from the player and from the characters in one important fashion: the specific resources, properties, or titles of one character are not freely shared with the faction, nor owned by the player. Characters that are awarded titles link those titles directly to that character, not to the broader faction. Characters that generate revenue will collect this revenue individually on their own cards and properties, not in a shared faction bank. Once resources have been deposited in this manner they may (generally) be shared between characters or placed into a bank, but that in-between step allows for character behavior (such as greed) that forbids transfers, or complicates coordination.
+
 ## Faction Assets
 Each faction will have a few assets associated with them. These include exclusive assets, like their faction leaders, but will also include reserved assets, like card decks or map tiles. These are assets which a player would control if they were playing that faction, but which are treated like a group asset if nobody is running that faction.
 
@@ -25,6 +27,25 @@ Faction Leaders have attribute rankings like all characters, and will often have
 When a leader is killed their character stand is removed from the board and their power card is discarded. Privileges and titles applied to that leader are returned to the King (or whomever) and in some case properties may as well, depending on the strength of the other faction leader's claim and the whims of the ruler. This is always a major blow to their faction.
 
 If all the characters in that faction have been eliminated then the player must discard any remaining faction elements, such as honor cards, and revert owned elements back to the control of the King. Property and value assets, such as employment contracts, may be put to an auction or returned to the property of the crown. This is a somber moment for everyone, but unlikely to occur unless the player has made his faction a nuisance or the game is in the later stages and everyone is on the brink of collapse.
+
+### Power Cards
+For lack of a better term, the Power Card is the character sheet of a faction leader. Like the "Commoner Cards" that you use to generate recruitable NPCs in the noble and labor classes, the Power Cards list attribute ratings, upkeep requirements, and any special abilities of the leader.
+
+There's no functional difference between the two, except that it's unclear yet if a single card will be able to handle all the necessary data. Card Game design has gotten advanced enough that it may be possible, but there may still be the need to use real "Power" cards that sit alongside the leaders and give additional special power information.
+
+In such a case the power card could be something tangible or shareable like a piece of gear, or it could be an abstract ability like Charismatic Speech that cannot be transferred to another character. The natural inclination is to include these power cards in a deck-building or action-card playing mechanic that fully utilizes them.
+
+This is tempting, but unexplored. Playing and discarding cards could be an interesting way of adding extra "game" feel to the game. But it could also distract from the overall "talk and barter" focus. However, at the very least, it would simplify the concept of "special abilities" and would add precedence to hidden information being represented by cards face-down on the table.
+
+### Honor Cards
+These may be a coat of arms or some other thing, but the Honor Card is basically a combination of three different Honor resource mechanics: a bank card for faction honor, a set of behavior guidelines, and a "Power Card" that activates based on Honor accumulation.
+
+The use of Honor as a resource is in flux. It may be that when Honor is granted to a faction leader, for some deed or another, they may either claim the honor themselves or send it to the faction bank. Or it may be that honor is always accumulated by factions as a whole, with individual honor ratings being a "reputation bonus" applied to that character's interactions. It may even be that characters or factions start with an honor pile, but this residue of reputation could be obliterated entirely by ill deeds.
+
+One idea that seems sensible is to scale Honor down and put Blood more clearly into the forefront as the "nobility and legitimacy" attribute. If this were the case then Honor is most valuable as a comparative value, for determining who the society feels is most honorable, and blood is nobility. If honor confers nobility, or if nobility is meant to be honorable, then it may be that high honor confers higher blood, or there may be some rate of exchange between the two.
+
+Confusing but still in progress.
+
 
 # Full Faction List
 
