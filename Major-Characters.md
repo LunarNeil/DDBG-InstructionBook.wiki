@@ -1,3 +1,17 @@
+**Major Characters** are another term the _Heroes_ or _Playable Characters_ in the game. They are moved and used in the same manner as **Minor Characters** or **Generic Characters**, except that they also have a number of special abilities tied to the scoring chart on the player dashboard.
+
+Both minor and major characters have attribute rankings in the [[Five Elements System]] displayed on their card, allowing them to be placed in Command Squares in addition to the Work Squares that generic characters (workers) are moved to.
+
+Unlike other characters, a major character will never lose loyalty with the player, even if the player is unable to satisfy the upkeep demands of their character. Instead, failing to meet upkeep requirements will reduce character attribute rankings temporarily.
+
+Major characters can be damaged in combat or as a result of nefarious schemes, and may suffer injuries just like a minor character can, reducing their _Blood_ attribute in the same fashion. This is bad enough, but a major character can also be captured, imprisoned, or even killed, though most major characters have the benefit of high social status that reduces the likelihood of them suffering these fates.
+
+When the major character is held as a captive they must remain in captivity until freed, but may still use any abilities they meet the requirements for, and the player may use any other characters they control to continue acting as usual.
+
+When a major character is killed their stand is removed from the board and all powers are discarded. Privileges and titles are returned to the King (or whomever) and properties may as well, depending on the strength of the new leader's claim and the whims of the ruler. This is a major blow to their faction, though the organization will live on through any remaining minor characters, who now raise to the rank of faction leader.
+
+If all the characters in that faction have been eliminated then the player must discard their scoring sheet (disbanding their organization) and bring an unused character into the game and start fresh. This is a sad turn of events, but unlikely to occur unless the player has made his faction a nuisance or the game is in the later stages and everyone is on the brink of collapse.
+
 # Full Character List
 
 * K **The King** (_the king_)
