@@ -13,7 +13,7 @@ Factions commonly have several of the following types of assets in their possess
 * Honor Codes
 * Map Tiles
 
-### Faction Leaders
+#### Faction Leaders
 **Major Characters** are another term the _Heroes_ or _Playable Characters_ in the game. They are moved and used in the same manner as **Minor Characters** or **Generic Characters**, except that they also have a number of special abilities tied to the scoring chart on the player dashboard.
 
 Both minor and major characters have attribute rankings in the [[Five Elements System]] displayed on their card, allowing them to be placed in Command Squares in addition to the Work Squares that generic characters (workers) are moved to.
