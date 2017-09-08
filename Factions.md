@@ -1,11 +1,19 @@
 Players take control of one of several small factions when they play this game. Each faction has several leaders, often one primary leader or **Hero** with a possible claim to the throne and two or more subordinates. The goal of the player is to elevate their faction to supremacy. This can be done by inheriting the crown through the laws of succession, claiming it by the right of strength, or seizing it after a popular uprising that replaces the monarchy with a republic.
 
-## Faction Asset Breakdown
+## Faction Assets
 Each faction will have a few assets associated with them. These include exclusive assets, like their faction leaders, but will also include reserved assets, like card decks or map tiles. These are assets which a player would control if they were playing that faction, but which are treated like a group asset if nobody is running that faction.
 
 These reserved assets usually control some game mechanism or expand the scope of the game. The card deck reserved by the Labor faction, for example, gives instructions on how to manage the labor class. When nobody owns this deck it stays on the board and when players are cued to, like an event deck, cards are chosen at random to reveal what the labor response is. However, when owned by a labor player, the deck can be managed for the group. Furthermore, the labor player has the opportunity to choose the result, tailoring it to their needs or the situation at hand.
 
-## Faction Leaders
+## Faction Asset Breakdown
+Factions commonly have several of the following types of assets in their possession:
+
+* Leader Characters
+* Automation Decks
+* Honor Codes
+* Map Tiles
+
+### Faction Leaders
 **Major Characters** are another term the _Heroes_ or _Playable Characters_ in the game. They are moved and used in the same manner as **Minor Characters** or **Generic Characters**, except that they also have a number of special abilities tied to the scoring chart on the player dashboard.
 
 Both minor and major characters have attribute rankings in the [[Five Elements System]] displayed on their card, allowing them to be placed in Command Squares in addition to the Work Squares that generic characters (workers) are moved to.
