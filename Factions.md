@@ -18,19 +18,13 @@ Factions commonly have several of the following types of assets in their possess
 Some factions will have unique assets on a case-by-case basis. In addition to this, all factions begin with a number of generic resources, such as gold and honor.
 
 ### Faction Leaders
-**Major Characters** are another term the _Heroes_ or _Playable Characters_ in the game. They are moved and used in the same manner as **Minor Characters** or **Generic Characters**, except that they also have a number of special abilities tied to the scoring chart on the player dashboard.
+Faction Leaders are the leaders of the faction you choose to play. Players strategically deploy their leaders to gain influence, make money, and solve problems that threaten the society. Leaders can be hurt, captured, or even killed. Eliminated leaders, like other slain characters, are eliminated from the game permanently. Factions can endure so long as they have one of their leaders alive, on or off the board. But each faction has one leader, referred to here as the _Hero_ character, which is the senior leader, most useful character, and player avatar for that faction.
 
-Both minor and major characters have attribute rankings in the [[Five Elements System]] displayed on their card, allowing them to be placed in Command Squares in addition to the Work Squares that generic characters (workers) are moved to.
+Faction Leaders have attribute rankings like all characters, and will often have special abilities listed on their power card (their character card), which also lists any daily upkeep requirements for that leader. Some characters only require the dwarven bare necessities, but many of the more ambitious faction leaders demand luxury that exert a daily toll on the faction's finances. Failing to meet the upkeep requirements may lead to (often temporary) reductions in their attribute ratings, which can reduce their working potential, and it can even effect their special powers. 
 
-Unlike other characters, a major character will never lose loyalty with the player, even if the player is unable to satisfy the upkeep demands of their character. Instead, failing to meet upkeep requirements will reduce character attribute rankings temporarily.
+When a leader is killed their character stand is removed from the board and their power card is discarded. Privileges and titles applied to that leader are returned to the King (or whomever) and in some case properties may as well, depending on the strength of the other faction leader's claim and the whims of the ruler. This is always a major blow to their faction.
 
-Major characters can be damaged in combat or as a result of nefarious schemes, and may suffer injuries just like a minor character can, reducing their _Blood_ attribute in the same fashion. This is bad enough, but a major character can also be captured, imprisoned, or even killed, though most major characters have the benefit of high social status that reduces the likelihood of them suffering these fates.
-
-When the major character is held as a captive they must remain in captivity until freed, but may still use any abilities they meet the requirements for, and the player may use any other characters they control to continue acting as usual.
-
-When a major character is killed their stand is removed from the board and all powers are discarded. Privileges and titles are returned to the King (or whomever) and properties may as well, depending on the strength of the new leader's claim and the whims of the ruler. This is a major blow to their faction, though the organization will live on through any remaining minor characters, who now raise to the rank of faction leader.
-
-If all the characters in that faction have been eliminated then the player must discard their scoring sheet (disbanding their organization) and bring an unused character into the game and start fresh. This is a sad turn of events, but unlikely to occur unless the player has made his faction a nuisance or the game is in the later stages and everyone is on the brink of collapse.
+If all the characters in that faction have been eliminated then the player must discard any remaining faction elements, such as honor cards, and revert owned elements back to the control of the King. Property and value assets, such as employment contracts, may be put to an auction or returned to the property of the crown. This is a somber moment for everyone, but unlikely to occur unless the player has made his faction a nuisance or the game is in the later stages and everyone is on the brink of collapse.
 
 # Full Faction List
 
