@@ -35,7 +35,7 @@ This requires players to do their job well enough to remain in it, undermine the
 * [[Factions: Leader Cards]]
 * [[Factions: Action Cards]]
 * [[Factions: Setup Sheet]]
-* [[Factions: Headquarter Tiles]]
+* [[Factions: Headquarters Tiles]]
 * [[Dooms: Monster Minis]]
 * [[Dooms: Monster Cards]]
 * [[Dooms: Attack Cards]]
