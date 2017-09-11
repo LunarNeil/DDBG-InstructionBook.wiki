@@ -16,7 +16,7 @@ The main cycle of the game is driven by the independent but interconnected needs
 
 This requires players to do their job well enough to remain in it, undermine the efforts of others so that they themselves may be promoted, and to swell their power and influence to the point that they can force the "legal system" of the game to remove barriers to their ascension. Honor is a metric to measure cultural success, but the game uses a complex "victory scenario" model rather than points to determine when someone has managed to align the stars so that they can strike and emerge victorious.
 
-## Printable Box Breakdown
+## Rulebook Breakdown
 * [[Factions]]
 * [[Titles]]
 * [[Laws and Traditions]]
@@ -30,16 +30,43 @@ This requires players to do their job well enough to remain in it, undermine the
 * [[Upkeep]]
 * [[Feedback Mechanisms]]
 
+## Printable Box Breakdown
+* [[Factions: Leader Minis]]
+* [[Factions: Leader Cards]]
+* [[Factions: Action Cards]]
+* [[Factions: Setup Sheet]]
+* [[Factions: Headquarter Tiles]]
+* [[Dooms: Monster Minis]]
+* [[Dooms: Monster Cards]]
+* [[Dooms: Attack Cards]]
+* [[Dooms: Curse Cards]]
+* [[Dooms: Setup Sheet]]
+* [[Dooms: Monster Lair Tiles]]
+* [[Rules: Expedition Contract]]
+* [[Rules: Legal System]]
+* [[Rules: Traditions]]
+* [[Rules: Appointments]]
+* [[Rules: Deeds]]
+* [[Rules: Reference Document]]
+* [[Decks: Book of Fire (labor AI)]]
+* [[Decks: Book of Blood (noble AI)]]
+* [[Decks: Book of Gold (econ AI)]]
+* [[Decks: Book of Iron (combat)]]
+* [[Decks: Book of Honor (rules)]]
+* [[Decks: Book of Darkness (events)]]
+* [[Decks: Gear Bonus]]
+* [[Bits: Worker Minis]]
+* [[Bits: Gold Coins]]
+* [[Bits: Honor Seals]]
+* [[Bits: Resource - Wood]]
+* [[Bits: Resource - Iron]]
+* [[Map Tiles: Upper City]]
+* [[Map Tiles: Lower City]]
+* [[Map Tiles: Mine]]
+* [[Map Tiles: Cavern]]
+
 ## Feature Checklist
-* INSERT DECK LIST
-* Map Tiles: The Map of the Town
-* Map Tiles: The Map of the Mines
-* Map Tiles: The Map of the Dungeons
-* Map Tiles: The Map of the Caverns
-* Map Tiles: The Map of the Lair
-* Meeple Board: The Vault
-* Meeple Board: The Ledger
-* Meeple Board: Worker Morale
+* Worker Morale
 * Powerful central authority (King) has all the portfolios and vast powers.
 * Portfolios must be transferable.
 * Divide up the populace into Factional Interest groups.
