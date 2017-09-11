@@ -4,13 +4,17 @@ Welcome to the DDBG-InstructionBook wiki!
 The World Is Too Much With Us
 
 ## Game Overview
-Players control influential individuals within a society on the brink of collapse. The goal of the game is to ascend to supremacy (and potentially end the external threats to the society). Stresses come from the class struggles, economic hardships, and existential threats of the cursed mountain.
+Players control factions within a society on the brink of collapse. The goal of the game is to elevate your faction to supremacy, either by having one member appointed as the ruler or by controlling all the keys to power.
+
+Factions must cooperate to some degree, as the total breakdown of social order will trigger a violent uprising that sweeps the ruling classes from power, which includes all the playable factions. Order is not easy to maintain, however. Stresses come from the natural class struggles, random economic hardships, and general existential threat from the cursed mountain.
+
+Deep within the mountain is probably a Wish Granter entity as well. Not sure if it can be slain, but it's down there and causing problems.
 
 Play is simultaneous but timed, with multiple phases per turn and a need to resolve crises before too much time passes to get done the other business of the day. Players take on administrative roles in the game, which helps speed play, but also leads to natural competition for power. Worker placement (mostly worker attraction) drives a complex economy that "filters up" through state-sharing hexes to create complicated resource-trading and influence-selling market dynamics, combined with a daily chance of disaster or invasion.
 
-The goal of all players is to do their job well enough to remain in it, undermine the efforts of others so that they themselves may be promoted, and to swell their power and influence to the point that they can force the "legal system" of the game to remove barriers to their ascension. Honor is a metric to measure cultural success, but the game uses a complex "victory scenario" model rather than points to determine when someone has managed to align the stars so that they can strike and emerge victorious.
-
 The main cycle of the game is driven by the independent but interconnected needs of the varying classes and power niches within the game all striving for the same ultimate goal of Kingship. Capitalists make money to buy influence and power, Nobles peddle influence for the money it takes to create legitimacy while Royalty try to undermine the nobility without becoming too obvious, and the lower classes are mostly powerless with the exception of the Union efforts that seek to undermine the entire economic model the society rests upon.
+
+This requires players to do their job well enough to remain in it, undermine the efforts of others so that they themselves may be promoted, and to swell their power and influence to the point that they can force the "legal system" of the game to remove barriers to their ascension. Honor is a metric to measure cultural success, but the game uses a complex "victory scenario" model rather than points to determine when someone has managed to align the stars so that they can strike and emerge victorious.
 
 ## Printable Box Breakdown
 * [[Heroes]]
