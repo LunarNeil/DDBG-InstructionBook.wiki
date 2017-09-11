@@ -17,7 +17,6 @@ The main cycle of the game is driven by the independent but interconnected needs
 This requires players to do their job well enough to remain in it, undermine the efforts of others so that they themselves may be promoted, and to swell their power and influence to the point that they can force the "legal system" of the game to remove barriers to their ascension. Honor is a metric to measure cultural success, but the game uses a complex "victory scenario" model rather than points to determine when someone has managed to align the stars so that they can strike and emerge victorious.
 
 ## Printable Box Breakdown
-* [[Heroes]]
 * [[Factions]]
 * [[Major Characters]]
 * [[Minor Characters]]
