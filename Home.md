@@ -8,7 +8,7 @@ Players control factions within a society on the brink of collapse. The goal of 
 
 Factions must cooperate to some degree, as the total breakdown of social order will trigger a violent uprising that sweeps the ruling classes from power, which includes all the playable factions. Order is not easy to maintain, however. Stresses come from the natural class struggles, random economic hardships, and general existential threat from the cursed mountain.
 
-Deep within the mountain is probably a Wish Granter entity as well. Not sure if it can be slain, but it's down there and causing problems.
+Deep within the mountain is probably a Wish Granter entity as well. Not sure if it can be slain, but it's down there and causing problems. Likely there is a curse upon the royal family that prevents them from seizing power, so they want to go down there and smash it to bits. Once they do, they can ascend to the throne. But everyone else wants to stabilize the society and put themselves on top instead.
 
 Play is simultaneous but timed, with multiple phases per turn and a need to resolve crises before too much time passes to get done the other business of the day. Players take on administrative roles in the game, which helps speed play, but also leads to natural competition for power. Worker placement (mostly worker attraction) drives a complex economy that "filters up" through state-sharing hexes to create complicated resource-trading and influence-selling market dynamics, combined with a daily chance of disaster or invasion.
 
