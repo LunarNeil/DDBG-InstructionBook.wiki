@@ -98,6 +98,36 @@ The Cleric is the voice of tradition, with an audience and a pulpit to preach fr
 The Cleric has no portfolio to manage, but they create additional hazard for breaking the legal system.
 
 #### **The Merchant** (_the merchant_)
-
 #### **The Adventurer** (_the mercenary_)
 #### **The Thief** (_expansion_)
+
+# Locations
+* Government seat
+* Hospital
+* Church
+* Monastery
+* Fortifications
+* University
+* Offices
+* Baths
+* Vault
+* Bridge
+* Roofed Market
+* Shops
+* Foreign Merchant Housing
+* Guild Hall
+* Workshops, Mill
+* Workshops, Smithy
+* Workshops, Masonry
+* Workshops, Carpentry
+* Workshops, Baker
+* Workshops, Beer
+* Inn/Tavern
+* Tithe Barn
+* Warehouse 
+* Stables
+* Kennel
+* Foundry
+* Furnace
+* Factory
+* Almshouse
