@@ -18,8 +18,6 @@ This requires players to do their job well enough to remain in it, undermine the
 
 ## Printable Box Breakdown
 * [[Factions]]
-* [[Major Characters]]
-* [[Minor Characters]]
 * [[Titles]]
 * [[Laws and Traditions]]
 * [[Rule Books]]
