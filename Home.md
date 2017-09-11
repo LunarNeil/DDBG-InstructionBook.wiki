@@ -33,12 +33,16 @@ This requires players to do their job well enough to remain in it, undermine the
 * [[Upkeep]]
 * [[Feedback Mechanisms]]
 
-
-
-Abilities for the Heroic Representatives have to exist beyond the Representatives because it's possible a game won't have all six of the Representatives.  Guilds without representation will still be present, but have no leadership and organization, and so must be able to get controlled via the Town structures.  But when those representatives are present then those structures must also be there, so the players own them, manage their economy, and posses special abilities to make them better or more efficient.
-
-This reinforces player agency but keeps people from losing control of portions of the economy when there are fewer players.
-
+## Feature Checklist
+* INSERT DECK LIST
+* Map Tiles: The Map of the Town
+* Map Tiles: The Map of the Mines
+* Map Tiles: The Map of the Dungeons
+* Map Tiles: The Map of the Caverns
+* Map Tiles: The Map of the Lair
+* Meeple Board: The Vault
+* Meeple Board: The Ledger
+* Meeple Board: Worker Morale
 * Powerful central authority (King) has all the portfolios and vast powers.
 * Portfolios must be transferable.
 * Divide up the populace into Factional Interest groups.
@@ -62,21 +66,6 @@ This reinforces player agency but keeps people from losing control of portions o
 * Board created by tile placement.
 * Board shows the Game State.
 * Meeples placed on board like worker placement.
-
-## Principles of the Concentration of Wealth and Power
-* Reduce Democracy
-* Shape Ideology
-* Redesign the Economy
-* Shift the Burden
-* Attack Solidarity
-* Run the Regulators
-* Engineer Elections
-* Keep the Rabble in line
-* Manufacture Consent
-* Marginalize the Population
-* Increase Military Spending
-
-## Game Mechanics Box
 * Upkeep Phase that mulches money and checks status of workers and systems. Meeples on squares may level up, get paid, transform, or rebel. Rules dictating the placement of workers create a simulation of pressures on society.
 * Politicians/Leaders/Representatives whose votes can be purchased or influenced by money. Possibly a limited number of seats, which must be won, and that is where the influence of money comes in. Some politicians will be easy to pay off, some will be harder. Some will be more popular, some less. Some have strong views, some will have weaker views. Some will have a higher amount of loyalty, some less. This will naturally lead to the senate being filled primarily by those who are most advantageous to the people in power, or the people who have the money capable of getting them elected.
 * Meeples that identify class and affiliation. For example, the labor class is one group, but made up of two groups: Hammers and Pickaxed. So things that effect the labor class will effect both, but there's room to break up their solidarity. In addition to the generic members of each class are unique models that represent one of the important characters--the ones paired with AI cards that help to dictate their actions. These characters can be taken as player characters, and may be affiliated with a class or a faction, or they may be totally independent in some rare cases. Some are leaders of their factions and can swing opinion in the favor of those who maintain their loyalty.
@@ -101,16 +90,18 @@ This reinforces player agency but keeps people from losing control of portions o
 * Iron, Blood, Gold, Fire, Honor -- the attributes
 * Possible resource list: Iron (ore) - Coal (fuel) - Wood (fuel) - Steel (worked) - Gold (treasure) - Gear (made) - Food (mainteance) - Whiskey (booze) - Time (of course).
 
-#### List of Mechanisms (card decks, rulebooks, meeple boards)
-* INSERT DECK LIST
-* Map Tiles: The Map of the Town
-* Map Tiles: The Map of the Mines
-* Map Tiles: The Map of the Dungeons
-* Map Tiles: The Map of the Caverns
-* Map Tiles: The Map of the Lair
-* Meeple Board: The Vault
-* Meeple Board: The Ledger
-* Meeple Board: Worker Morale
+## Principles of the Concentration of Wealth and Power
+* Reduce Democracy
+* Shape Ideology
+* Redesign the Economy
+* Shift the Burden
+* Attack Solidarity
+* Run the Regulators
+* Engineer Elections
+* Keep the Rabble in line
+* Manufacture Consent
+* Marginalize the Population
+* Increase Military Spending
 
 ## Characters
 
