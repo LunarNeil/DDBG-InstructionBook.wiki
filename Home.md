@@ -59,7 +59,7 @@ This requires players to do their job well enough to remain in it, undermine the
 * [[Decks: Commoners]]
 * [[Bits: Worker Minis]]
 * [[Bits: Gold Coins]]
-* [[Bits: Honor Seals]]
+* [[Bits: Tokens]]
 * [[Bits: Resource - Wood]]
 * [[Bits: Resource - Iron]]
 * [[Bits: Resource - Booze]]
