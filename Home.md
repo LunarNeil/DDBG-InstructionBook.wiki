@@ -4,17 +4,11 @@ Welcome to the DDBG-InstructionBook wiki!
 The World Is Too Much With Us
 
 ## Game Overview
-Players control factions within a society on the brink of collapse. The goal of the game is to elevate your faction to supremacy, either by having one member appointed as the ruler or by controlling all the keys to power.
+Players control factions within a society on the brink of collapse. The goal of the game is to have your faction control a dominant share of societal power at the time when the game ends, while also avoiding revolution or death by monster. Power can change hands quickly, so the real trick of the win is knowing when to make your bid to end the game. The various resources may contribute to final power share, but it makes sense for the focus to rest on positional power share and not abstract resources.
 
-Factions must cooperate to some degree, as the total breakdown of social order will trigger a violent uprising that sweeps the ruling classes from power, which includes all the playable factions. Order is not easy to maintain, however. Stresses come from the natural class struggles, random economic hardships, and general existential threat from the cursed mountain.
+While factions compete for power they must cooperate to avoid societal breakdown. Order is not easy to maintain, however. Stresses come from the natural class struggles, random economic hardships, and general existential threat from the cursed mountain and the Wish Granter entity at the bottom of it all.
 
-Deep within the mountain is probably a Wish Granter entity as well. Not sure if it can be slain, but it's down there and causing problems. Likely there is a curse upon the royal family that prevents them from seizing power, so they want to go down there and smash it to bits. Once they do, they can ascend to the throne. But everyone else wants to stabilize the society and put themselves on top instead.
-
-Play is simultaneous but timed, with multiple phases per turn and a need to resolve crises before too much time passes to get done the other business of the day. Players take on administrative roles in the game, which helps speed play, but also leads to natural competition for power. Worker placement (mostly worker attraction) drives a complex economy that "filters up" through state-sharing hexes to create complicated resource-trading and influence-selling market dynamics, combined with a daily chance of disaster or invasion.
-
-The main cycle of the game is driven by the independent but interconnected needs of the varying classes and power niches within the game all striving for the same ultimate goal of Kingship. Capitalists make money to buy influence and power, Nobles peddle influence for the money it takes to create legitimacy while Royalty try to undermine the nobility without becoming too obvious, and the lower classes are mostly powerless with the exception of the Union efforts that seek to undermine the entire economic model the society rests upon.
-
-This requires players to do their job well enough to remain in it, undermine the efforts of others so that they themselves may be promoted, and to swell their power and influence to the point that they can force the "legal system" of the game to remove barriers to their ascension. Honor is a metric to measure cultural success, but the game uses a complex "victory scenario" model rather than points to determine when someone has managed to align the stars so that they can strike and emerge victorious.
+Play is simultaneous but timed. When a crisis emerges players will need to divide their limited time between negotiating for a solution and conducting their other daily business, much of which revolves around the worker placement economy and the collection of funds that allow players to buy influence or solve problems.
 
 ## Rulebook Breakdown
 * [[Factions]]
