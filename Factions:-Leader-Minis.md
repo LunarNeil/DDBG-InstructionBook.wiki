@@ -1,7 +1,6 @@
 Description Text
 
-# The King 
-### Royalty Faction
+## The King --    Royalty Faction
 
 ## The Warrior -- Security Forces Faction
 
