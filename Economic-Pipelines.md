@@ -9,9 +9,14 @@ There are three types of pipelines:
 ## Industry Pipelines
 ## Finance Pipelines
 ## Military Pipelines
-Wealth can be extracted directly from the map when you employ a military capable of capturing gold coins and returning them to your treasuries. Defeating a monster and returning with the treasure can net you a tremendous windfall in pure currency, but it requires you to raise an army and someone to lead them. This is easy for the state to do, and harder for a lone individual, but possible:
+Wealth can be extracted directly from the map when you employ a military capable of capturing gold coins and returning them to your treasuries. Defeating a monster and returning with the treasure can net you a tremendous windfall in pure currency, but it requires you to raise an army and someone to lead them.
+
+Retaining a military leader is straightforward, but hiring an army requires attracting laborers to a military job. This is easy for the state to do, as they can conscript workers to form a militia, but independent financiers of military adventures need to rely on setting a cash sum high enough to offset the potential for death.
+
+This is similar to attracting workers to other high-risk occupations, except more-so. The quality of leader will have a lot to do with the willingness of soldiers to sign up, otherwise expect to pay a large proportion of the spoils as inducement to get conscripts on-board.
 
     Dungeon Run
-    Req: Military Leader, Laborers, Treasure Monster
-    (1: Military Leader) -> (2: Conscription) -> (3: Equip Army) -> (4: Conduct Combat) -> (5: Collect Spoils)
+    Req: Military Leader, Laborers, Monster
+    Site: Monster Lair
+    (1: Create Mil Job) -> (2: Fill Labor) -> (Opt: Equip Army) -> (4: Combat) -> (5: Cash Out Labor)
 
