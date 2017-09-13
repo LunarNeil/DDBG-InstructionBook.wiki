@@ -4,9 +4,11 @@ Welcome to the DDBG-InstructionBook wiki!
 The World Is Too Much With Us
 
 ## Game Overview
-Players control factions within a society on the brink of collapse. The goal of the game is to have your faction control a dominant share of societal power at the time when the game ends, while also avoiding revolution or death by monster. Power can change hands quickly, so the real trick of the win is knowing when to make your bid to end the game. The various resources may contribute to final power share, but it makes sense for the focus to rest on positional power share and not abstract resources.
+Players control factions within a society on the brink of collapse. The goal of the game is to have your faction control a dominant share of societal power at the time when the game ends, while also avoiding revolution or death by monster. Scheming to accumulate power is not enough though, as the King is erratic and power can change hands quickly. Gold must also be accumulated to buy and maintain the loyalty of noble retainers, insulating you from the shifting whims of the monarch. Labor must also be controlled so that your industrial ties flourish, and so that the simmering revolutionary spirit does not overtake the working class and lead to a peasant rebellion.
 
-While factions compete for power they must cooperate to avoid societal breakdown. Order is not easy to maintain, however. Stresses come from the natural class struggles, random economic hardships, and general existential threat from the cursed mountain and the Wish Granter entity at the bottom of it all.
+So the real trick of the win is knowing when to make your bid to end the game, securing as many small advantages as you can and then ending the game with a decisive coup.
+
+While factions compete for influence in the court they must cooperate to avoid societal breakdown. Order is not easy to maintain, however. Stresses come from the natural class struggles, random economic hardships, and general existential threat from the cursed mountain and the Wish Granter entity at the bottom of it all.
 
 Play is simultaneous but timed. When a crisis emerges players will need to divide their limited time between negotiating for a solution and conducting their other daily business, much of which revolves around the worker placement economy and the collection of funds that allow players to buy influence or solve problems.
 
