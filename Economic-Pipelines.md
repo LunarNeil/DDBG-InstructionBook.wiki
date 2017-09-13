@@ -31,6 +31,24 @@ This means that an emerging capitalist class will need to juggle a number of fac
     Site: Monster
     Process = (1: Create Mil Job) -> (2: Fill Labor) -> (Opt: Equip Army) -> (4: Combat) -> (5: Cash Out Labor)
 
+### -- _Shearing Wool_
+    Reqs: Military Leader
+    Mats: Laborers, Iron Gear (optional)
+    Site: Monster
+    Process = (1: Create Mil Job) -> (2: Fill Labor) -> (Opt: Equip Army) -> (4: Combat) -> (5: Cash Out Labor)
+
+### -- _Chopping Logs_
+    Reqs: Military Leader
+    Mats: Laborers, Iron Gear (optional)
+    Site: Monster
+    Process = (1: Create Mil Job) -> (2: Fill Labor) -> (Opt: Equip Army) -> (4: Combat) -> (5: Cash Out Labor)
+
+### -- _Quarry Stone_
+    Reqs: Military Leader
+    Mats: Laborers, Iron Gear (optional)
+    Site: Monster
+    Process = (1: Create Mil Job) -> (2: Fill Labor) -> (Opt: Equip Army) -> (4: Combat) -> (5: Cash Out Labor)
+
 ## Finance Pipelines
 Banking and investment can create vast amounts of wealth without actually doing anything, or at least anything productive for the economy. Finance pipelines are essentially gambles involving intangibles, such as shares of future profits. Well run banks can be a real asset to the economy, but a badly run investment bank can cause a tremendous amount of damage in the case of a crash.
 
