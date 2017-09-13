@@ -16,7 +16,8 @@ Retaining a military leader is straightforward, but hiring an army requires attr
 This is similar to attracting workers to other high-risk occupations, except more-so. The quality of leader will have a lot to do with the willingness of soldiers to sign up, otherwise expect to pay a large proportion of the spoils as inducement to get conscripts on-board.
 
 ### -- _Dungeon Run_
-    Req: Military Leader, Laborers, Monster
-    Site: Monster Lair
-    (1: Create Mil Job) -> (2: Fill Labor) -> (Opt: Equip Army) -> (4: Combat) -> (5: Cash Out Labor)
+    Reqs: Military Leader
+    Mats: Laborers, Iron Gear (optional)
+    Site: Monster
+    Process = (1: Create Mil Job) -> (2: Fill Labor) -> (Opt: Equip Army) -> (4: Combat) -> (5: Cash Out Labor)
 
