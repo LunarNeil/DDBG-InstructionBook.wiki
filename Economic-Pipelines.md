@@ -7,7 +7,35 @@ There are three types of pipelines:
 * Military Pipelines (which create wealth through combat and conquest)
 
 ## Industry Pipelines
+### -- _Dungeon Run_
+    Reqs: Military Leader
+    Mats: Laborers, Iron Gear (optional)
+    Site: Monster
+    Process = (1: Create Mil Job) -> (2: Fill Labor) -> (Opt: Equip Army) -> (4: Combat) -> (5: Cash Out Labor)
+
+### -- _Dungeon Run_
+    Reqs: Military Leader
+    Mats: Laborers, Iron Gear (optional)
+    Site: Monster
+    Process = (1: Create Mil Job) -> (2: Fill Labor) -> (Opt: Equip Army) -> (4: Combat) -> (5: Cash Out Labor)
+
 ## Finance Pipelines
+Banking and investment can create vast amounts of wealth without actually doing anything, or at least anything productive for the economy. Finance pipelines are essentially gambles involving intangibles, such as shares of future profits. Well run banks can be a real asset to the economy, but a badly run investment bank can cause a tremendous amount of damage in the case of a crash.
+
+The two financial pipelines are Investment and Speculation. The real difference between the two is mostly academic, but the mechanical difference comes from the way they interact with the legal structure. Investing is done with a sealed contract that guarantees repayment, whereas speculation is done on the open market through the trading of debt and assets in a fluid manner. Speculation is little more than wishful trading until it starts to inflate the value of investments or becomes interwoven with banking, which is where the real fun happens.
+
+### -- _Investment_
+    Reqs: Military Leader
+    Mats: Laborers, Iron Gear (optional)
+    Site: Monster
+    Process = (1: Create Mil Job) -> (2: Fill Labor) -> (Opt: Equip Army) -> (4: Combat) -> (5: Cash Out Labor)
+
+### -- _Speculation_
+    Reqs: Military Leader
+    Mats: Laborers, Iron Gear (optional)
+    Site: Monster
+    Process = (1: Create Mil Job) -> (2: Fill Labor) -> (Opt: Equip Army) -> (4: Combat) -> (5: Cash Out Labor)
+
 ## Military Pipelines
 Wealth can be extracted directly from the map when you employ a military capable of capturing gold coins and returning them to your treasuries. Defeating a monster and returning with the treasure can net you a tremendous windfall in pure currency, but it requires you to raise an army and someone to lead them.
 
