@@ -4,13 +4,17 @@ Welcome to the DDBG-InstructionBook wiki!
 The World Is Too Much With Us
 
 ## Game Overview
-Players control factions within a society on the brink of collapse. The goal of the game is to have your faction control a dominant share of societal power at the time when the game ends, while also avoiding revolution or death by monster. Scheming to accumulate power is not enough though, as the King is erratic and power can change hands quickly. Gold must also be accumulated to buy and maintain the loyalty of noble retainers, insulating you from the shifting whims of the monarch. Labor must also be controlled so that your industrial ties flourish, and so that the simmering revolutionary spirit does not overtake the working class and lead to a peasant rebellion.
+Players control factions within a society suffering from a great crisis. The exact scenario is likely to be determined by the most likely cause is a Mad King and his war against the cursed mountain and it's vast wealth.
 
-So the real trick of the win is knowing when to make your bid to end the game, securing as many small advantages as you can and then ending the game with a decisive coup.
+The stated way to "Win" the game is to seize the keys to power and end the crisis, allowing your faction to reign supreme over the society. You must do this despite the efforts of your allies, the movements of the cursed mountain, or the increasing resentment of your oppressed working class.
 
-While factions compete for influence in the court they must cooperate to avoid societal breakdown. Order is not easy to maintain, however. Stresses come from the natural class struggles, random economic hardships, and general existential threat from the cursed mountain and the Wish Granter entity at the bottom of it all.
+Factions can accumulate power in many ways, but the most powerful key to power is the support of the aristocracy. These nobles serve as leaders of the military, vote on proposals, and decide matters of law. Furthermore, while each noble has a personal bias that helps determine where they cast their vote, nearly all of them are willing to sell their vote for a large enough sum.
 
-Play is simultaneous but timed. When a crisis emerges players will need to divide their limited time between negotiating for a solution and conducting their other daily business, much of which revolves around the worker placement economy and the collection of funds that allow players to buy influence or solve problems.
+This reality forces players to generate a tremendous amount of money if they want to take and keep a position of power in government. Paying for votes isn't the only thing you need coins for either, as there are a great many economic and social demands that each individual must concern themselves with. This pressures players to take risks, get greedy, and extend their holdings across the board.
+
+This would be difficult enough if you didn't need to worry about the dangers of the cursed mountain and the growing resentment of the working class. As your miners dig into the mountain they have a chance of uncovering ancient abominations that will burst forth and slaughter the living. This not only ruins the economic output of that region of the mine, it also creates a horrific morale problem that exacerbates the tensions between the upper and lower classes in the society. The only solution is to draft an army and defeat the monster, further perpetuating a cycle of misery and death that grinds up the poor for the profit of the powerful. Push them too far and the workers will strike, or the conscripts will mutiny. Push them farther than that and you're flirting with the possibility of a peasant revolt that will sweep the whole of the upper class from power.
+
+This makes winning the game an exercise in brinksmanship, where you and your fellow players struggle for power and advance your interests, knowing all the while that any one player could push their luck too far and doom the entire kingdom. This is, of course, forgetting about the Mad King--whose actions will almost certainly doom the society. At some point, someone is going to have to get rid of the King for the good of the Kingdom, and then figure out what to do about his heir.
 
 ## Rulebook Breakdown
 * [[Factions]]
