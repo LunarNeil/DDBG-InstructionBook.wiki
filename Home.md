@@ -16,6 +16,10 @@ This would be difficult enough if you didn't need to worry about the dangers of 
 
 This makes winning the game an exercise in socio-economic brinkmanship, where you and your fellow players struggle for power and advance your interests despite the shared cost that individual greed carries, and knowing all the while that any one player could push their luck too far and doom the entire kingdom. This is, of course, forgetting about the Mad King--whose actions will almost certainly doom the society. At some point, someone is going to have to get rid of the King for the good of the Kingdom, and then figure out what to do about his child heir.
 
+At first glance a winning move would be to hoard resources until a critical moment, then spend everything on an incredibly risky gambit that sweeps you into power. But remaining on the outside of power means you get no influence in deciding how justice is administered, or where the army goes, or which laws are repealed. Players will begin the game with a number of restrictions on their activities, but can have these laws removed to make it easier for them to expand their economic or political influence. They can also institute new laws and transform the very nature of the state.
+
+This forms the grand arc of the game. First it is a squabble to decide who becomes the successor to the throne, and then a battle to crush all opposition and craft the state into a weapon that you can wield against your enemies. The game ends when you crown the new King and cement your power, or when someone knocks you off your throne and does the same.
+
 ## Rulebook Breakdown
 * [[Factions]]
 * [[Titles]]
