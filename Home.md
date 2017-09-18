@@ -3,6 +3,14 @@ Welcome to the DDBG-InstructionBook wiki!
 
 The World Is Too Much With Us
 
+The King has gone mad, and is carving a fortress into the cursed mountain to conquer it and the riches within. He has commanded his greatest lords to aid him in this quest, demanding their abilities, resources, and their men-at-arms to serve his war against the dark creatures of the mountain.
+
+Play begins with the new expeditionary mining having just begun and the King laying the foundation for his new fortress capitol. There is very little infrastructure and the pool of deployable nobles is limited to the King's knights and retainers. The King will generate demands and the players must satisfy them, working together in their individual capacities to generate wealth, build up the fortress, direct the war effort, or manage the state according to the whims of the King.
+
+Players begin with a pile of wealth and resources they can drawn from their estate, but must rush to set up their own local infrastructure while the King continues to demand more money, more resources, more troops, and more construction. Depleting their own resources will leave them weakened and locked into a narrow range of options, so each player must rush to accumulate power and wealth in the mine itself, and use that power to position themselves for the inevitable coup that will knock the King out of power.
+
+Even with the King removed the lords are not free to leave, if they want any say in who becomes King that is. If the Heir is alive but unable to press their claim then a regency will begin. The players will remain to stake their own claims to be regent, and then to support a successor to the throne. Only when one faction is positioned to hold the keys to power will the game end, with that player either as the King or in control of their own puppet monarch.
+
 ## Game Overview
 Players control factions within a society suffering from a great crisis. The exact scenario is likely to be determined by the most likely cause is a Mad King and his war against the cursed mountain and it's vast wealth.
 
