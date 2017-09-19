@@ -1,0 +1,9 @@
+Action Cards operate like the Event Cards from other games, presenting players with a list of possible events, one assured event, or one actionable event if a player can satisfy the criteria. Some are "sticky" and remain on the board until you activate them. Some will be permanent "state of the game" cards that are only bumped from the board by another major permanent state change, if at all.
+
+Action Cards are associated with certain factions. When those factions are not in play their action decks are also removed from play, reducing the possibilities of the game. This can be seen as a weakness, but the excluding of certain Action Cards serves to speed play and focus the game on the kinds of solutions the players actually have.
+
+In addition to the action deck is a Dark Deck representing the actions of the Mountain and possibly of the King. Otherwise, the King and the Mountain will be controlled by different decks. This could end up being a rather substantial pile of cards.
+
+But the upside to all these cards is that the adventure changes to challenge players where they are strongest, so there is no harm in picking the faction you enjoy the most. No matter how "good" or "bad" the faction is, their action deck helps to balance their strengths and weaknesses and give players an opportunity to shape the story of the game.
+
+There is a need for AI in the game, to some degree, to generate events for the Court to respond to. If the action decks are shelved when those players aren't there, then those decks cannot automate the related events. It may be that each action deck will need to be deployed no matter what, just to keep things moving. It may also be that the "automation" will be boiled down to a series of states that can be tracked without the need for an action deck at all, and these can rest in the box when not in use.
