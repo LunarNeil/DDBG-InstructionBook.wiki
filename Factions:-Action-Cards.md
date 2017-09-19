@@ -1,3 +1,5 @@
+**Through the Ages** also uses a player-populated event deck, and it divides them into the "current events" deck and then a deck of "future events" that will happen later. Doing something similar would be very possible, and may ease the shuffling of new cards into a stack of old cards.
+
 Action Cards operate like the Event Cards from other games, presenting players with a list of possible events, one assured event, or one actionable event if a player can satisfy the criteria. Some are "sticky" and remain on the board until you activate them. Some will be permanent "state of the game" cards that are only bumped from the board by another major permanent state change, if at all.
 
 Action Cards are associated with certain factions. When those factions are not in play their action decks are also removed from play, reducing the possibilities of the game. This can be seen as a weakness, but the excluding of certain Action Cards serves to speed play and focus the game on the kinds of solutions the players actually have.
