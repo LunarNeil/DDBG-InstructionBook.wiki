@@ -59,7 +59,7 @@ This forms the grand arc of the game. First it is a squabble to decide who becom
 * [[Factions: Action Cards]]
 * [[Factions: Setup Sheet]]
 * [[Factions: Crest Token]]
-* [[Factions: Headquarters Tiles]]
+* [[Factions: Construction Tiles]]
 * [[Dooms: Monster Minis]]
 * [[Dooms: Monster Cards]]
 * [[Dooms: Attack Cards]]
