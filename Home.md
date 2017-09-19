@@ -1,3 +1,13 @@
+King -- Stalin
+Heir -- The Son
+Warrior -- The General
+Spymaster -- The Spymaster
+Priest -- The Politician
+Councillor -- The Deputy
+Banker
+Merchant
+Revolutionary
+Adventurer
 
 Welcome to the DDBG-InstructionBook wiki!
 
