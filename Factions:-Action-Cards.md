@@ -1,6 +1,6 @@
 Okay, these cards may not really be useful for much. They're not super important for city-wide events (as a specific faction deck will never be as good at that as an event deck would) and there may not be a lot of tasks that require a faction deck, especially not a faction deck interesting enough to handle and scheme with.
 
-Instead, other doodads (wipe-erase cards) might be more fun to include and the cards that do exist might be best as shared resources that include icons that trigger the single-sheet AI Cards that run the factions, which may be (if nothing else) the appointees of various positions or a leader card you stick there instead.
+Instead, other doodads (wipe-erase cards) might be more fun to include and the cards that do exist might be best as shared resources that include icons that trigger the single-sheet AI Cards that run the factions, which may be a leader, or a job, or some other thing that sits there and drives the game.
 
 ***
 
