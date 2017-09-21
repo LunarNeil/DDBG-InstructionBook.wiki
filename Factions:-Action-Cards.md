@@ -1,3 +1,11 @@
+Okay, these cards may not really be useful for much. They're not super important for city-wide events (as a specific faction deck will never be as good at that as an event deck would) and there may not be a lot of tasks that require a faction deck, especially not a faction deck interesting enough to handle and scheme with.
+
+Instead, other doodads (wipe-erase cards) might be more fun to include and the cards that do exist might be best as shared resources that include icons that trigger the single-sheet AI Cards that run the factions, which may be (if nothing else) the appointees of various positions or a leader card you stick there instead.
+
+***
+
+**Action Cards** are your personal events and intrigues deck, full of individual moments in the larger story of your faction on their way to supremacy or embarrassment. Each deck of action cards works as automation when nobody is playing that faction, but when in the hands of a player they become the focus of bargaining, scheming, and negotiation.
+
 **Through the Ages** also uses a player-populated event deck, and it divides them into the "current events" deck and then a deck of "future events" that will happen later. Doing something similar would be very possible, and may ease the shuffling of new cards into a stack of old cards.
 
 Action Cards operate like the Event Cards from other games, presenting players with a list of possible events, one assured event, or one actionable event if a player can satisfy the criteria. Some are "sticky" and remain on the board until you activate them. Some will be permanent "state of the game" cards that are only bumped from the board by another major permanent state change, if at all.
