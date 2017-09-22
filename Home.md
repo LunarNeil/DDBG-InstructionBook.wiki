@@ -1,15 +1,14 @@
-King -- Stalin
-Heir -- The Son
-Warrior -- The General
-Spymaster -- The Spymaster
-Priest -- The Politician
-Councillor -- The Deputy
-Banker
-Merchant
-Revolutionary
-Adventurer
-
-The Priest as a Rasputin-like figure.
+* King (AI)
+* Monsters (AI)
+* Heir
+* Duke
+* Spymaster
+* Priest
+* Banker
+* Merchant
+* Revolutionary
+* Mobster
+* Adventurer
 
 Welcome to the DDBG-InstructionBook wiki!
 
