@@ -9,6 +9,8 @@ Merchant
 Revolutionary
 Adventurer
 
+The Priest as a Rasputin-like figure.
+
 Welcome to the DDBG-InstructionBook wiki!
 
 The World Is Too Much With Us
