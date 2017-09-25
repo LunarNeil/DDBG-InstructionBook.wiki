@@ -51,9 +51,13 @@ The goal of the game is to win, and you win by accumulating the most Honor, typi
 
 Each player controls one Leader with stats and unique special abilities, passive or usable as an action.
 
-The game is played over the course of rounds, and each round has three phases: the Work phase, when the laborers and nobles are moved to their tasks, the Scoring phase, when the laborers and nobles retire for the evening and daily tasks are resolved, and the Dark phase, in which the minions of darkness push the fortress closer to ruin.
+The game is played over the course of rounds, and each round has three phases: the Work phase, when the laborers and nobles are moved to their tasks, the Upkeep phase, when the laborers and nobles retire for the evening and daily tasks are resolved, and the Darkness phase, in which the minions of darkness push the fortress closer to ruin.
 
-During the work phase, starting with the King and proceeding by rank, each leader performs up to--
+During the Work phase, starting with the King and proceeding by rank, each leader... ...once every leader has ?, the Upkeep phase begins.
+
+Starting with the King and continuing by rank, each leader resolves their work orders, assignments, and combats... ...once every player has resolved their upkeep, it's time for the Darkness phase.
+
+Draw a card from the Darkness deck and resolve it. There are three types of Darkness cards: green, yellow, and blue... honestly you'd think they'd find some better iconography for these these.
 
 ------------------
 
