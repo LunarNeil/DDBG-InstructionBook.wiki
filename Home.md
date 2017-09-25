@@ -2,10 +2,10 @@
 * Monsters (AI)
 * Heir
 * Duke
+* Merchant
 * Spymaster
 * Priest
 * Banker
-* Merchant
 * Revolutionary
 * Mobster
 * Adventurer
@@ -58,6 +58,8 @@ This forms the grand arc of the game. First it is a squabble to decide who becom
 * [[Factions: Leader Cards]]
 * [[Factions: Commoner Cards]]
 * [[Factions: Action Cards]]
+* [[Factions: Event Cards]] -- Character-specific Special Events
+* [[Factions: Influence Cards]] -- Shared pile of Secret Influences and Roles
 * [[Factions: Setup Sheet]]
 * [[Factions: Crest Token]]
 * [[Factions: Construction Tiles]]
