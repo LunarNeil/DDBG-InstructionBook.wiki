@@ -22,7 +22,8 @@ Players begin with a pile of wealth and resources they can drawn from their esta
 
 Even with the King removed the lords are not free to leave, if they want any say in who becomes King that is. If the Heir is alive but unable to press their claim then a regency will begin. The players will remain to stake their own claims to be regent, and then to support a successor to the throne. Only when one faction is positioned to hold the keys to power will the game end, with that player either as the King or in control of their own puppet monarch.
 
-## Game Overview
+AND...
+
 Players control factions within a society suffering from a great crisis. The exact scenario is likely to be determined by the most likely cause is a Mad King and his war against the cursed mountain and it's vast wealth.
 
 The stated way to "Win" the game is to seize the keys to power and end the crisis, allowing your faction to reign supreme over the society. You must do this despite the efforts of your allies, the movements of the cursed mountain, or the increasing resentment of your oppressed working class.
@@ -38,6 +39,27 @@ This makes winning the game an exercise in socio-economic brinkmanship, where yo
 At first glance a winning move would be to hoard resources until a critical moment, then spend everything on an incredibly risky gambit that sweeps you into power. But remaining on the outside of power means you get no influence in deciding how justice is administered, or where the army goes, or which laws are repealed. Players will begin the game with a number of restrictions on their activities, but can have these laws removed to make it easier for them to expand their economic or political influence. They can also institute new laws and transform the very nature of the state.
 
 This forms the grand arc of the game. First it is a squabble to decide who becomes the successor to the throne, and then a battle to crush all opposition and craft the state into a weapon that you can wield against your enemies. The game ends when you crown the new King and cement your power, or when someone knocks you off your throne and does the same.
+
+## Game Overview
+Delve Deeper is a Semi-Cooperative Social Strategy Game of Ambition, Politics, and Mis-Management for 5 to 10 players.
+
+In Delve Deeper, you and your friends play influential lords and leaders of a Dwarf Kingdom at war with a cursed mountain. The King has gone mad and embarked on a quest to slay the source of evil deep below the mountain, and summoned all his nobles to aid the war effort. Nobles vote to allocate resources, enact policies, and pay workers to meet the demands of your King and handle crises as they arise. They also vote to assign members of their ranks to complete these tasks, earning Honor if successful.
+
+Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters. These characters also vote, and will vote according to their preferences, but players can sway their votes or even buy their loyalty to form alliances.
+
+The goal of the game is to win, and you win by accumulating the most Honor, typically earned from satisfying the whims of the King and holding powerful titles within the court. 
+
+Each player controls one Leader with stats and unique special abilities, passive or usable as an action.
+
+The game is played over the course of rounds, and each round has three phases: the Work phase, when the laborers and nobles are moved to their tasks, the Scoring phase, when the laborers and nobles retire for the evening and daily tasks are resolved, and the Dark phase, in which the minions of darkness push the fortress closer to ruin.
+
+During the work phase, starting with the King and proceeding by rank, each leader performs up to--
+
+------------------
+
+Should the King die for any reason before he can complete his quest, a new King will be needed to lead the Kingdom. Succession follows a strict set of rules, but a player who seizes the keys to power will be poised to claim the crown and finish the quest, winning the game with no need for an honor tally.
+
+However, some or all of the players will have the opportunity to choose a secret Destiny card at the beginning of the game. Destinies are special end game conditions that allow their holder to win at any time, if they can satisfy the conditions on the card.
 
 ## Rulebook Breakdown
 * [[Factions]]
