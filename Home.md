@@ -55,12 +55,6 @@ So to recap:
 
 Each player chooses a character. These characters are influential leaders of a Kingdom of Dwarves, ruled by a Mad King at war with a cursed mountain. Play is conducted over a series of timed turns. Each turn will have a Work Phase, an Upkeep Phase, and a Darkness Phase. You win if you are King when the center of the mountain is reached and the evil there is destroyed, or if you complete the special conditions of your secret destiny card, and you lose if the Citadel is destroyed.
 
-------------------
-
-Should the King die for any reason before he can complete his quest, a new King will be needed to lead the Kingdom. Succession follows a strict set of rules, but a player who seizes the keys to power will be poised to claim the crown and finish the quest, winning the game with no need for an honor tally.
-
-However, some or all of the players will have the opportunity to choose a secret Destiny card at the beginning of the game. Destinies are special end game conditions that allow their holder to win at any time, if they can satisfy the conditions on the card.
-
 ## Rulebook Breakdown
 * [[Factions]]
 * [[Titles]]
