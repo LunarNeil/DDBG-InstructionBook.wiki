@@ -1,15 +1,3 @@
-* King (AI)
-* Monsters (AI)
-* Heir
-* Duke
-* Merchant
-* Spymaster
-* Priest
-* Banker
-* Revolutionary
-* Mobster
-* Adventurer
-
 Welcome to the DDBG-InstructionBook wiki!
 
 The World Is Too Much With Us
