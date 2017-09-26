@@ -1,3 +1,16 @@
+* King (AI)
+* Monsters (AI)
+* Heir
+* Duke
+* Merchant
+* Spymaster
+* Priest
+* Banker
+* Revolutionary
+* Mobster
+* Adventurer
+
+
 Players take control of one of several small factions when they play this game. Each faction has several leaders, often one primary leader or **Hero** with a possible claim to the throne and two or more subordinates. The goal of the player is to elevate their faction to supremacy. This can be done by inheriting the crown through the laws of succession, claiming it by the right of strength, or seizing it after a popular uprising that replaces the monarchy with a republic.
 
 Factions are distinct from the player and from the characters in one important fashion: the specific resources, properties, or titles of one character are not freely shared with the faction, nor owned by the player. Characters that are awarded titles link those titles directly to that character, not to the broader faction. Characters that generate revenue will collect this revenue individually on their own cards and properties, not in a shared faction bank. Once resources have been deposited in this manner they may (generally) be shared between characters or placed into a bank, but that in-between step allows for character behavior (such as greed) that forbids transfers, or complicates coordination.
