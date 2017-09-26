@@ -27,15 +27,15 @@ The goal of the game is to win, and you win by being the King when the evil at t
 
 Each player controls one Leader with stats and unique special abilities, passive or usable as an action.
 
-The game is played over the course of rounds, and each round has three phases: the **Legislation** phase, when decisions are made and the laborers and nobles are allocated to their tasks, the **Resolution** phase, when the tasks for the day are scored and laborers and nobles retire for the evening, and the **Mountain** phase, when tiles are placed, the forces of darkness act, and combat is resolved.
+The game is played over the course of rounds, and each round has three phases: the **Planning** phase, when decisions are made and the laborers and nobles are allocated to their tasks, the **Action** phase, when the tasks for the day are scored and laborers and nobles retire for the evening, and the **Mountain** phase, when tiles are placed, the forces of darkness act, and combat is resolved.
 
-During the Work phase the nobles must work together to allocate resources, staff appointments, and fill necessary labor pools so that the King can proceed and the fortress does not suffer from an ongoing crisis. However, royal assets are limited, so competition between players is inevitable. The Kingdom has established series of Royal Councils to reduce infighting, giving small groups of players final authority over the distribution of funds, resources, and labor assets. Councils will hear proposals, make their own determinations, and vote on a course of action or to wait reconvene the following day.
+During the **Planning** phase the players prepare actions to be resolved during the **Action** phase. In addition to their personal actions, nobles must cooperate to allocate resources, staff appointments, and fill necessary labor pools so that state business can proceed the fortress does not suffer from an ongoing crisis. However, royal assets are limited, so competition between players to address their concerns is inevitable. To ease this, the Kingdom has established series of Royal Councils with authority to oversee segments of royal policy, giving small groups of players voting rights over their council's portfolio of funds, resources, and labor assets. Councils will receive dispatches, hear proposals, discuss options, and then submit a policy to be voted on during the **Action** phase or reconvene to discuss the matter tomorrow.
 
-When the timer rings, the Work phase ends, and the round continues to the Upkeep phase.
+When the timer rings, the **Action** phase ends and no more actions can be planned, and the round continues to the **Action** phase.
 
-Starting with the King and continuing by rank, each leader resolves the actions of the Work phase. Laborers are removed from jobs, generating resources in exchange for payment, and moved to lodgings for the night. Nobles complete their assignments for the day, moving the task closer to completion. Soldiers engaged in combat resolve that combat, leading to success or failure, and either continue fighting or bivouac for the night. Players must work together to resolve public upkeep tasks, but private upkeep is each player's individual responsibility.
+Starting with the King and continuing by rank, each leader resolves the actions of the Work phase. Laborers are removed from jobs, generating resources in exchange for payment, and moved to lodgings for the night. Nobles complete their assignments for the day, moving the task closer to completion. Completed tasks are scored and returned to their card pile, and all resolved crises are discarded. Make adjustments to the Unrest and Loyalty trackers. 
 
-When the timer rings again, the Upkeep phase ends, and the Darkness phase begins.
+When all upkeep tasks have been finished the **Action** phase is over and the **Mountain** phase begins.
 
 Draw a card from the Event deck and reveal it. Check the top of the Event Card and resolve the Darkness Phase effects as listed. If there are other Event cards in play, resolve those next in draw order.
 
