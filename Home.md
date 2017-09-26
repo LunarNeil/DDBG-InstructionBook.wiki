@@ -14,31 +14,7 @@ Welcome to the DDBG-InstructionBook wiki!
 
 The World Is Too Much With Us
 
-The King has gone mad, and is carving a fortress into the cursed mountain to conquer it and the riches within. He has commanded his greatest lords to aid him in this quest, demanding their abilities, resources, and their men-at-arms to serve his war against the dark creatures of the mountain.
-
-Play begins with the new expeditionary mining having just begun and the King laying the foundation for his new fortress capitol. There is very little infrastructure and the pool of deployable nobles is limited to the King's knights and retainers. The King will generate demands and the players must satisfy them, working together in their individual capacities to generate wealth, build up the fortress, direct the war effort, or manage the state according to the whims of the King.
-
-Players begin with a pile of wealth and resources they can drawn from their estate, but must rush to set up their own local infrastructure while the King continues to demand more money, more resources, more troops, and more construction. Depleting their own resources will leave them weakened and locked into a narrow range of options, so each player must rush to accumulate power and wealth in the mine itself, and use that power to position themselves for the inevitable coup that will knock the King out of power.
-
-Even with the King removed the lords are not free to leave, if they want any say in who becomes King that is. If the Heir is alive but unable to press their claim then a regency will begin. The players will remain to stake their own claims to be regent, and then to support a successor to the throne. Only when one faction is positioned to hold the keys to power will the game end, with that player either as the King or in control of their own puppet monarch.
-
-AND...
-
-Players control factions within a society suffering from a great crisis. The exact scenario is likely to be determined by the most likely cause is a Mad King and his war against the cursed mountain and it's vast wealth.
-
-The stated way to "Win" the game is to seize the keys to power and end the crisis, allowing your faction to reign supreme over the society. You must do this despite the efforts of your allies, the movements of the cursed mountain, or the increasing resentment of your oppressed working class.
-
-Factions can accumulate power in many ways, but the most powerful key to power is the support of the aristocracy. These nobles serve as leaders of the military, vote on proposals, and decide matters of law. Furthermore, while each noble has a personal bias that helps determine where they cast their vote, nearly all of them are willing to sell their vote for a large enough sum.
-
-This reality forces players to generate a tremendous amount of money if they want to take and keep a position of power in government. Paying for votes isn't the only thing you need coins for either, as there are a great many economic and social demands that each individual must concern themselves with. This pressures players to take risks, get greedy, and extend their holdings across the board.
-
-This would be difficult enough if you didn't need to worry about the dangers of the cursed mountain and the growing resentment of the working class. As your miners dig into the mountain they have a chance of uncovering ancient abominations that will burst forth and slaughter the living. This not only ruins the economic output of that region of the mine, it also creates a horrific morale problem that exacerbates the tensions between the upper and lower classes in the society. If the situation gets bad enough you'll eventually see strikes, mutinies, and eventually, an armed uprising of the peasants with the intention of sweeping the nobles out of power entirely.
-
-This makes winning the game an exercise in socio-economic brinkmanship, where you and your fellow players struggle for power and advance your interests despite the shared cost that individual greed carries, and knowing all the while that any one player could push their luck too far and doom the entire kingdom. This is, of course, forgetting about the Mad King--whose actions will almost certainly doom the society. At some point, someone is going to have to get rid of the King for the good of the Kingdom, and then figure out what to do about his child heir.
-
-At first glance a winning move would be to hoard resources until a critical moment, then spend everything on an incredibly risky gambit that sweeps you into power. But remaining on the outside of power means you get no influence in deciding how justice is administered, or where the army goes, or which laws are repealed. Players will begin the game with a number of restrictions on their activities, but can have these laws removed to make it easier for them to expand their economic or political influence. They can also institute new laws and transform the very nature of the state.
-
-This forms the grand arc of the game. First it is a squabble to decide who becomes the successor to the throne, and then a battle to crush all opposition and craft the state into a weapon that you can wield against your enemies. The game ends when you crown the new King and cement your power, or when someone knocks you off your throne and does the same.
+[[Text Dump for Game Overview]]
 
 ## Game Overview
 Delve Deeper is a Semi-Cooperative Social Strategy Game of Ambition, Politics, and Mis-Management for 5 to 10 players.
@@ -51,13 +27,33 @@ The goal of the game is to win, and you win by accumulating the most Honor, typi
 
 Each player controls one Leader with stats and unique special abilities, passive or usable as an action.
 
-The game is played over the course of rounds, and each round has three phases: the Work phase, when the laborers and nobles are moved to their tasks, the Upkeep phase, when the laborers and nobles retire for the evening and daily tasks are resolved, and the Darkness phase, in which the minions of darkness push the fortress closer to ruin.
+The game is played over the course of rounds, and each round has three phases: the Work phase, when the laborers and nobles are moved to their tasks, the Upkeep phase, when the laborers and nobles retire for the evening and daily tasks are resolved, and the Darkness phase, in which the minions of darkness push the fortress closer to ruin. Be careful though, each round is timed, so players will need to hurry to accomplish their daily tasks before time runs out and the next day begins.
 
-During the Work phase, starting with the King and proceeding by rank, each leader... ...once every leader has ?, the Upkeep phase begins.
+During the Work phase the nobles must work together to allocate resources, staff appointments, and fill necessary labor pools so that the King can proceed and the fortress does not suffer from an ongoing crisis. However, royal assets are limited, so competition between players is inevitable. The Kingdom has established series of Royal Councils to reduce infighting, giving small groups of players final authority over the distribution of funds, resources, and labor assets. Councils will hear proposals, make their own determinations, and vote on a course of action or to wait reconvene the following day. When the timer rings, the Work phase ends, and the round continues to the Upkeep phase.
 
-Starting with the King and continuing by rank, each leader resolves their work orders, assignments, and combats... ...once every player has resolved their upkeep, it's time for the Darkness phase.
+Starting with the King and continuing by rank, each leader resolves the actions of the Work phase. Laborers are removed from jobs, generating resources in exchange for payment, and moved to lodgings for the night. Nobles complete their assignments for the day, moving the task closer to completion. Soldiers engaged in combat resolve that combat, leading to success or failure, and either continue fighting or bivouac for the night. Players must work together to resolve public upkeep tasks, but private upkeep is each player's individual responsibility When the timer rings again, the Upkeep phase ends, and the Darkness phase begins.
 
-Draw a card from the Darkness deck and resolve it. There are three types of Darkness cards: green, yellow, and blue... honestly you'd think they'd find some better iconography for these these.
+Draw a card from the Event deck and reveal it. Check the top of the Event Card and resolve the Darkness Phase effects as listed. If there are other Event cards in play, resolve those next in draw order.
+
+There are three types of Event cards: reports, crises, and portents.
+
+Reports immediately modify the state of the board. Read the text of the dispatch, resolve the effect text at the bottom, and then discard the report.
+
+Crises introduce a new challenge. Usually a crisis creates a special encounter that must be completed before a certain time, or else the Kingdom suffers terrible consequences.
+
+Portents permanently increase the power of the cursed mountain and add passive effects for the players to contend with. Events, monsters, or even player activities can trigger the effect of a portent.
+
+When all the Event card Darkness effects have been resolved, that's a round. Start the timer and begin the next Work phase.
+
+If at any time the center of the mountain is reached and the evil there defeated, the (current) King wins the game!
+
+But beware, if at any time you need to draw another Event card, but cannot, all players lose. And if monsters ever successfully topple the Citadel, the game is over, and all players lose. If rioting workers topple the Citadel then all players lose as well, except if one of those players controls the Worker faction Leader, in which case that player wins!
+
+Each player also has their own special victory condition they drew at the beginning of the game. At any point a player may reveal this card and make their claim. Most of these cards require something that delays their victory long enough for other players to respond. If any player is able to reveal and satisfy the conditions of their special victory card, the game is over and that player wins the game!
+
+So to recap:
+
+Each player chooses a character. These characters are influential leaders of a Kingdom of Dwarves, ruled by a Mad King at war with a cursed mountain. Play is conducted over a series of timed turns. Each turn will have a Work Phase, an Upkeep Phase, and a Darkness Phase. You win if you are King when the center of the mountain is reached and the evil there is destroyed, or if you complete the special conditions of your secret destiny card, and you lose if the Citadel is destroyed.
 
 ------------------
 
