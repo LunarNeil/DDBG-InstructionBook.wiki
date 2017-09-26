@@ -27,7 +27,7 @@ The goal of the game is to win, and you win by being the King when the evil at t
 
 Each player controls one Leader with stats and unique special abilities, passive or usable as an action.
 
-The game is played over the course of rounds, and each round has three phases: the Work phase, when the laborers and nobles are moved to their tasks, the Upkeep phase, when the laborers and nobles retire for the evening and daily tasks are resolved, and the Darkness phase, in which the minions of darkness push the fortress closer to ruin. Be quick, as the Work and Upkeep rounds are timed, so players will need to hurry to accomplish their tasks before time runs out and the Darkness phase begins.
+The game is played over the course of rounds, and each round has three phases: the **Legislation** phase, when decisions are made and the laborers and nobles are allocated to their tasks, the **Resolution** phase, when the tasks for the day are scored and laborers and nobles retire for the evening, and the **Mountain** phase, when tiles are placed, the forces of darkness act, and combat is resolved.
 
 During the Work phase the nobles must work together to allocate resources, staff appointments, and fill necessary labor pools so that the King can proceed and the fortress does not suffer from an ongoing crisis. However, royal assets are limited, so competition between players is inevitable. The Kingdom has established series of Royal Councils to reduce infighting, giving small groups of players final authority over the distribution of funds, resources, and labor assets. Councils will hear proposals, make their own determinations, and vote on a course of action or to wait reconvene the following day.
 
