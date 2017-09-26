@@ -19,19 +19,23 @@ The World Is Too Much With Us
 ## Game Overview
 Delve Deeper is a Semi-Cooperative Social Strategy Game of Ambition, Politics, and Mis-Management for 5 to 10 players.
 
-In Delve Deeper, you and your friends play influential lords and leaders of a Dwarf Kingdom at war with a cursed mountain. The King has gone mad and embarked on a quest to slay the source of evil deep below the mountain, and summoned all his nobles to aid the war effort. Nobles vote to allocate resources, enact policies, and pay workers to meet the demands of your King and handle crises as they arise. They also vote to assign members of their ranks to complete these tasks, earning Honor if successful.
+In Delve Deeper, you and your friends play influential lords and leaders of a Dwarf Kingdom at war with a cursed mountain. The King has gone mad and embarked on a quest to slay the source of evil deep below the mountain, and summoned all his nobles to aid the war effort. Nobles vote to allocate resources, enact policies, and pay workers to meet the demands of your King and handle crises as they arise.
 
 Many of the player characters are especially ambitious and influential nobles, but most of the nobility are non-player characters. These characters also vote, and will vote according to their preferences, but players can sway their votes or even buy their loyalty to form alliances.
 
-The goal of the game is to win, and you win by accumulating the most Honor, typically earned from satisfying the whims of the King and holding powerful titles within the court. 
+The goal of the game is to win, and you win by being the King when the evil at the center of the mountain is destroyed, or completing the special victory conditions contained on a secret destiny card drawn at the beginning of the game.
 
 Each player controls one Leader with stats and unique special abilities, passive or usable as an action.
 
-The game is played over the course of rounds, and each round has three phases: the Work phase, when the laborers and nobles are moved to their tasks, the Upkeep phase, when the laborers and nobles retire for the evening and daily tasks are resolved, and the Darkness phase, in which the minions of darkness push the fortress closer to ruin. Be careful though, each round is timed, so players will need to hurry to accomplish their daily tasks before time runs out and the next day begins.
+The game is played over the course of rounds, and each round has three phases: the Work phase, when the laborers and nobles are moved to their tasks, the Upkeep phase, when the laborers and nobles retire for the evening and daily tasks are resolved, and the Darkness phase, in which the minions of darkness push the fortress closer to ruin. Be quick, as the Work and Upkeep rounds are timed, so players will need to hurry to accomplish their tasks before time runs out and the Darkness phase begins.
 
-During the Work phase the nobles must work together to allocate resources, staff appointments, and fill necessary labor pools so that the King can proceed and the fortress does not suffer from an ongoing crisis. However, royal assets are limited, so competition between players is inevitable. The Kingdom has established series of Royal Councils to reduce infighting, giving small groups of players final authority over the distribution of funds, resources, and labor assets. Councils will hear proposals, make their own determinations, and vote on a course of action or to wait reconvene the following day. When the timer rings, the Work phase ends, and the round continues to the Upkeep phase.
+During the Work phase the nobles must work together to allocate resources, staff appointments, and fill necessary labor pools so that the King can proceed and the fortress does not suffer from an ongoing crisis. However, royal assets are limited, so competition between players is inevitable. The Kingdom has established series of Royal Councils to reduce infighting, giving small groups of players final authority over the distribution of funds, resources, and labor assets. Councils will hear proposals, make their own determinations, and vote on a course of action or to wait reconvene the following day.
 
-Starting with the King and continuing by rank, each leader resolves the actions of the Work phase. Laborers are removed from jobs, generating resources in exchange for payment, and moved to lodgings for the night. Nobles complete their assignments for the day, moving the task closer to completion. Soldiers engaged in combat resolve that combat, leading to success or failure, and either continue fighting or bivouac for the night. Players must work together to resolve public upkeep tasks, but private upkeep is each player's individual responsibility When the timer rings again, the Upkeep phase ends, and the Darkness phase begins.
+When the timer rings, the Work phase ends, and the round continues to the Upkeep phase.
+
+Starting with the King and continuing by rank, each leader resolves the actions of the Work phase. Laborers are removed from jobs, generating resources in exchange for payment, and moved to lodgings for the night. Nobles complete their assignments for the day, moving the task closer to completion. Soldiers engaged in combat resolve that combat, leading to success or failure, and either continue fighting or bivouac for the night. Players must work together to resolve public upkeep tasks, but private upkeep is each player's individual responsibility.
+
+When the timer rings again, the Upkeep phase ends, and the Darkness phase begins.
 
 Draw a card from the Event deck and reveal it. Check the top of the Event Card and resolve the Darkness Phase effects as listed. If there are other Event cards in play, resolve those next in draw order.
 
