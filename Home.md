@@ -1,9 +1,5 @@
 Welcome to the DDBG-InstructionBook wiki!
 
-The World Is Too Much With Us
-
-[[Text Dump for Game Overview]]
-
 ## Game Overview
 Delve Deeper is a Semi-Cooperative Social Strategy Game of Ambition, Politics, and Mis-Management for 5 to 10 players.
 
@@ -194,3 +190,5 @@ The Merchant is also a representative, and is more broadly understandable as a k
 
 #### The Revolutionary -- (#5 the Revolutionaries) -- *The Manifesto* : workers, civic disasters, morale
 The Revolutionary is the leader of a labor movement with grand political aspirations. They start out as a tough but otherwise unremarkable member of the conscripted footmen and are obligated to do what the nobility and the labor bosses say until they can break the shackles of their servitude. This happens when the town phase begins and conscripts become laborers, allowing the Revolutionary to join the labor pool and spend their idle time converting followers to their causes. The Revolutionary gains strength as inequality grows and worker morale drops, allowing them to gain access to new powers to command the labor force and compel the other players to grant additional worker protections. These protections improve morale, which hurts the progress towards revolution, but do grant increasing legitimacy to the Revolutionary. Eventually they become an actual player at the table. Their path to victory is long and arduous, and their portfolio of civic disasters makes them an unwelcome face at the table, as they can only win if they help steer the status quo into complete oblivion and secure a popular uprising--which is normally a failure state for the rest of the players.
+
+[[Text Dump for Game Overview]]
